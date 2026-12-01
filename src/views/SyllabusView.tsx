@@ -4,6 +4,7 @@ import { useProgress } from "@/lib/progress/provider";
 import { topicKey } from "@/lib/stats";
 import type { Exam, SyllabusTopic } from "@/lib/content/types";
 import { Cover } from "@/components/Art";
+import { notesHref } from "@/lib/notes/links";
 
 export function SyllabusView({ exam, syllabus, practiced }: { exam: Exam; syllabus: SyllabusTopic[]; practiced: string[] }) {
   const { progress, update, touchDay, toast } = useProgress();
@@ -21,7 +22,7 @@ export function SyllabusView({ exam, syllabus, practiced }: { exam: Exam; syllab
       <section className="hero">
         <p className="eyebrow">{exam.name}</p>
         <h1>Syllabus tracker</h1>
-        <p className="muted">Tick a topic when you have studied it. Topics with notes have a quick revision summary.</p>
+        <p className="muted">Tick a topic when you have studied it. Open the full notes for a topic, or practise its questions.</p>
       </section>
       <div>
         {[...groups.entries()].map(([subject, topics]) => {
@@ -41,6 +42,7 @@ export function SyllabusView({ exam, syllabus, practiced }: { exam: Exam; syllab
               {topics.map((t, i) => {
                 const k = topicKey(exam.id, subject, t.topic);
                 const id = `tp-${exam.id}-${slug}-${i}`;
+                const notes = notesHref(exam.id, t.topic);
                 return (
                   <div className="topic" key={t.topic}>
                     <input type="checkbox" id={id} checked={!!progress.done[k]} onChange={(e) => toggle(k, e.target.checked)} />
@@ -51,6 +53,7 @@ export function SyllabusView({ exam, syllabus, practiced }: { exam: Exam; syllab
                       )}
                       {t.note && <div className="note">{t.note}</div>}
                     </div>
+                    {notes && <Link className="linkbtn notes-link" href={notes} aria-label={`Notes on ${t.topic}`}>Notes</Link>}
                     {hasQ.has(t.topic) && (
                       <Link className="linkbtn" href={`/practice?topic=${encodeURIComponent(t.topic)}`} aria-label={`Practise ${t.topic}`}>Practise</Link>
                     )}

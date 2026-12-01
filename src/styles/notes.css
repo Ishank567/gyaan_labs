@@ -1,0 +1,42 @@
+/* Shared notes chrome: the wider page, breadcrumbs and the notes home. The three notes designs
+   (notes-gs.css, notes-epw.css, notes-sci.css) are scoped to their own roots. */
+main.wrap:has(.nb-wide){max-width:1180px;grid-template-columns:minmax(0,1fr)}
+main.wrap:has(.nb-wide)>*,.nb-wide{min-width:0}
+/* "ol" in each selector outranks the notes designs' own link colours */
+.crumbs{margin:0 0 var(--s3);font-size:var(--t-sm)}
+.crumbs ol{list-style:none;margin:0;padding:0;display:flex;flex-wrap:wrap;align-items:center;gap:2px 6px}
+.crumbs ol li{display:flex;align-items:center;gap:6px;color:var(--muted)}
+.crumbs ol li+li::before{content:"›";color:var(--muted);opacity:.7}
+.crumbs ol a{color:var(--muted);display:inline-flex;align-items:center;min-height:var(--tap);text-decoration:none;font-weight:500}
+.crumbs ol a:hover{color:var(--ink);text-decoration:underline}
+.crumbs ol [aria-current]{color:var(--ink);font-weight:600}
+
+.nh-sets{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:var(--s3);margin-top:var(--s4)}
+@media (max-width:860px){.nh-sets{grid-template-columns:minmax(0,1fr)}}
+.nh-set{position:relative;display:flex;flex-direction:column;background:var(--surface);border:1px solid var(--line);border-radius:16px;overflow:hidden;color:var(--ink);text-decoration:none;transition:transform .2s cubic-bezier(.2,.8,.2,1),box-shadow .2s,border-color .2s}
+.nh-set img{display:block;width:100%;height:auto;aspect-ratio:16/9;object-fit:cover;background:var(--accent-soft)}
+.nh-set .nh-b{display:grid;gap:6px;padding:var(--s3)}
+.nh-set h2{font-size:var(--t-lg)}
+.nh-set p{margin:0;color:var(--muted);font-size:var(--t-sm);line-height:1.5}
+.nh-set .nh-k{display:flex;flex-wrap:wrap;gap:6px;margin-top:4px}
+.nh-set .nh-k span{font-size:var(--t-xs);font-weight:600;padding:3px 10px;border-radius:999px;background:var(--accent-soft);color:var(--indigo)}
+.nh-set .nh-go{margin-top:auto;padding:0 var(--s3) var(--s3);font-weight:600;color:var(--indigo);font-size:var(--t-sm)}
+.nh-set:focus-visible{outline:3px solid var(--indigo);outline-offset:3px}
+@media (hover:hover){.nh-set:hover{transform:translateY(-3px);border-color:var(--indigo);box-shadow:0 18px 40px -24px color-mix(in srgb,var(--accent) 70%,transparent)}}
+@media (prefers-reduced-motion:reduce){.nh-set{transition:none}.nh-set:hover{transform:none}}
+
+.nh-h{margin:var(--s5) 0 var(--s2);font-size:var(--t-xl)}
+.nh-subjects{display:grid;grid-template-columns:repeat(auto-fill,minmax(230px,1fr));gap:10px}
+.nh-subjects a{display:flex;align-items:center;gap:12px;min-height:64px;padding:10px 14px;background:var(--surface);border:1px solid var(--line);border-radius:12px;color:var(--ink);text-decoration:none}
+.nh-subjects a b{display:block;font-family:var(--f-display);font-size:var(--t-md)}
+.nh-subjects a small{color:var(--muted);font-size:var(--t-xs)}
+.nh-subjects a:focus-visible{outline:3px solid var(--indigo);outline-offset:2px}
+@media (hover:hover){.nh-subjects a:hover{border-color:var(--indigo)}}
+.nh-src{margin-top:var(--s4);font-size:var(--t-xs);color:var(--muted);max-width:75ch}
+
+/* Notes link on each syllabus topic */
+.topic .notes-link{font-weight:600}
+
+/* Screen-reader text is absolutely positioned. Inside a sideways-scrolling strip it must be contained by its
+   link, or it pokes out of the strip and makes the whole page wider on phones. */
+.nb-gs .n-toc a,.nb-gs .n-act,.nb-epw .n-done,.nb-sci .n-done,.nb-gs .n-done{position:relative}

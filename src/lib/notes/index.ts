@@ -1,0 +1,19 @@
+import "server-only";
+import gsJson from "@content/notes/gs.json";
+import epwJson from "@content/notes/epw.json";
+import scienceJson from "@content/notes/science.json";
+import type { EpwNotes, GsNotes, SciNotes } from "./types";
+
+/* Server-only: these files are large, so they stay out of client bundles. Pages render them
+   on the server (or at build time for the Android app) and send plain HTML. */
+export const GS = gsJson as GsNotes;
+export const EPW = epwJson as EpwNotes;
+export const SCIENCE = scienceJson as SciNotes;
+
+export const gsSubject = (slug: string) => GS.subjects.find((s) => s.id === slug) ?? null;
+export const notesCounts = () => ({
+  gsTopics: GS.subjects.reduce((n, s) => n + s.topics.length, 0),
+  gsSubjects: GS.subjects.length,
+  epwTopics: EPW.papers.reduce((n, p) => n + p.topics.length, 0),
+  sciTopics: SCIENCE.units.reduce((n, u) => n + u.topics.length, 0),
+});

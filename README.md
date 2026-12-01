@@ -1,6 +1,6 @@
 # Gyaan Labs
 
-**Padho · Samjho · Selection pao.** A mobile-first web app (PWA) for SSC CGL and UPSC Prelims: syllabus tracker with revision notes, practice questions with solutions, timed mock tests with negative marking and an OMR answer sheet, a daily current affairs digest, and saved questions for revision.
+**Padho · Samjho · Selection pao.** A mobile-first web app (PWA) for SSC CGL and UPSC Prelims: syllabus tracker with revision notes, full study notes (UPSC GS, EPW current affairs, science and tech), practice questions with solutions, timed mock tests with negative marking and an OMR answer sheet, a daily current affairs digest, and saved questions for revision.
 
 Built with Next.js 16, React 19, TypeScript and Supabase. Animation uses Motion, anime.js and three.js (a 3D study desk on the home screen), with reduced-motion fallbacks throughout.
 
@@ -50,6 +50,7 @@ Use `'editor'` for people who should add and review content but nothing else. Th
 - New questions land in **Needs review**. A second person checks the facts and the answer, then publishes. Record a source for each question.
 - Current affairs explainers are written in our own words from official sources (PIB, ministries, RBI) and link to the source.
 - Write original material only. Books, coaching notes and PYQ papers are references for facts, not text to copy.
+- Study notes live in `content/notes/` (`gs.json`, `epw.json`, `science.json`) with images under `public/media/notes/`. They ship with the app (web and Android) and are not stored in Supabase. `links.json` maps each syllabus topic to its notes; `npm test` checks it stays in sync, that every image exists and that the notes HTML only uses `n-` classes. Each notes page has its own scoped stylesheet in `src/styles/`.
 - Published changes appear on the site within seconds (the content cache is revalidated on every admin save).
 
 ## Quality checks
@@ -67,10 +68,10 @@ GitHub Actions runs all of these on every pull request.
 ## Project layout
 
 ```
-content/            bundled exam data (fallback and seed source)
+content/            bundled exam data (fallback and seed source); content/notes/ holds the study notes
 public/             icons, Open Graph image, service worker
 scripts/            seed generator
-src/app/            routes (Today, syllabus, practice, mock, affairs, saved, login, account, admin, legal pages)
+src/app/            routes (Today, syllabus, notes, practice, mock, affairs, saved, login, account, admin, legal pages)
 src/components/     header, intro tour, 3D hero, charts, question card, illustrations
 src/lib/            content loading, scoring, stats, progress sync, Supabase clients
 src/views/          client screens
@@ -80,7 +81,7 @@ tests/, e2e/        Vitest and Playwright suites
 
 ## Android app
 
-`android/` is a Capacitor project that wraps an **offline build** of the app: all screens, bundled questions and progress stored on the phone, no server needed.
+`android/` is a Capacitor project that wraps an **offline build** of the app: all screens, bundled questions and notes, and progress stored on the phone, no server needed.
 
 - `npm run build:mobile` makes the static bundle in `out/` (only `*.mobile.tsx` route files are used in that build).
 - `npx cap sync android` copies it into the Android project; open `android/` in Android Studio to run it on a device.
