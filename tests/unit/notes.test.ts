@@ -5,12 +5,15 @@ import gsJson from "@content/notes/gs.json";
 import epwJson from "@content/notes/epw.json";
 import sciJson from "@content/notes/science.json";
 import linksJson from "@content/notes/links.json";
+import studyJson from "@content/notes/gs-study.json";
+import pyqJson from "@content/notes/gs-pyq.json";
 import { SYLLABUS } from "@/lib/content/bundled";
 import { notesHref } from "@/lib/notes/links";
-import type { EpwNotes, GsNotes, NotesLinks, SciNotes } from "@/lib/notes/types";
+import type { EpwNotes, GsNotes, GsPyq, GsStudy, NotesLinks, SciNotes } from "@/lib/notes/types";
 
 /* The notes are bundled with the app (web and Android), so these checks guard what ships. */
 const GS = gsJson as GsNotes, EPW = epwJson as EpwNotes, SCI = sciJson as SciNotes, LINKS = linksJson as NotesLinks;
+const STUDY = studyJson as GsStudy, PYQ = pyqJson as GsPyq;
 
 const gsPages = GS.subjects.map((s) => ({ name: `gs/${s.id}`, html: [s.intro, s.trend ?? "", ...s.topics.map((t) => t.html), ...s.extras].join("\n"), ids: s.topics.map((t) => t.id) }));
 const overview = [GS.overview.intro, GS.overview.donut, GS.overview.heatmap, GS.infographicsIntro].join("\n");
@@ -105,6 +108,37 @@ describe("notes content", () => {
       const chunks = p.html.split('<div class="n-qq">').slice(1).map((c) => c.split('class="n-qscore"')[0]);
       for (const c of chunks) expect((c.match(/data-ok="1"/g) ?? []).length, p.name).toBe(1);
     }
+  });
+
+  it("every GS topic has a full study layer with valid quiz answers", () => {
+    const ids = GS.subjects.flatMap((s) => s.topics.map((t) => t.id));
+    expect(Object.keys(STUDY.topics).sort()).toEqual([...ids].sort());
+    for (const [id, s] of Object.entries(STUDY.topics)) {
+      expect(s.recap.length, id).toBeGreaterThanOrEqual(3);
+      expect(s.asks.length, id).toBeGreaterThan(20);
+      expect(s.mains.paper, id).toMatch(/^GS[1-4]$/);
+      expect(s.mains.frame.length, id).toBe(4);
+      expect(s.quiz.length, id).toBeGreaterThanOrEqual(2);
+      for (const q of s.quiz) {
+        expect(new Set(q.options).size, q.q).toBe(q.options.length);
+        expect(q.answer, q.q).toBeGreaterThanOrEqual(0);
+        expect(q.answer, q.q).toBeLessThan(q.options.length);
+        expect(q.why, q.q).toBeTruthy();
+      }
+    }
+    expect(STUDY.source.length).toBeGreaterThan(80);
+  });
+
+  it("most-asked themes point at real topics in their own subject", () => {
+    for (const [subj, themes] of Object.entries(PYQ.subjects)) {
+      const s = GS.subjects.find((x) => x.id === subj);
+      expect(s, subj).toBeTruthy();
+      for (const t of themes) {
+        expect(s!.topics.map((x) => x.id), `${subj}: ${t.theme}`).toContain(t.topic);
+        expect(t.n).toBeGreaterThan(0);
+      }
+    }
+    expect(PYQ.source.length).toBeGreaterThan(80);
   });
 
   it("records its sources", () => {

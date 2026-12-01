@@ -178,3 +178,7 @@
 /* The orange brand word needs a darker shade to read on the light background */
 @media (prefers-color-scheme: light){:root:not([data-theme="dark"]) .nb-sci .n-brand b{color:#A34F00}}
 :root[data-theme="light"] .nb-sci .n-brand b{color:#A34F00}
+
+/* Syllabus labels in the rail need more contrast on the light theme */
+@media (prefers-color-scheme: light){:root:not([data-theme="dark"]) .nb-sci .n-rail a small{color:var(--fill)}}
+:root[data-theme="light"] .nb-sci .n-rail a small{color:var(--fill)}

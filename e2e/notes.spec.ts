@@ -62,6 +62,37 @@ test("science: filter, search and the El Niño diagram", async ({ page }) => {
   await expect(fc).toHaveAttribute("aria-pressed", "true");
 });
 
+test("GS: recap, topic quiz, Mains frame and quick revision mode", async ({ page }) => {
+  await prepare(page);
+  await page.goto("/notes/gs/polity");
+  const topic = page.locator("article#p4");
+  await expect(topic.locator(".n-recap li")).toHaveCount(4);
+  await expect(page.locator(".n-pyq li").first()).toBeVisible();
+  await topic.locator("details.n-mains summary").click();
+  await expect(topic.locator(".n-frame li").first()).toBeVisible();
+  const tq = topic.locator(".n-tq .n-qq").first();
+  await tq.locator('.n-qo[data-ok="0"]').first().click();
+  await expect(tq.locator(".n-qo.n-wrong")).toHaveCount(1);
+  await expect(tq.locator(".n-qe")).toBeVisible();
+  await expect(topic.locator(".n-tq .n-qscore")).toContainText("0 of 1");
+
+  await page.getByRole("button", { name: "Quick revision" }).click();
+  await expect(page.locator("#nb-gs")).toHaveAttribute("data-rev", "1");
+  await expect(topic.locator(".n-traps")).toBeVisible();
+  await expect(topic.locator("details.n-mains")).toBeHidden();
+  await expect(topic.locator(".n-tbody .n-vis").first()).toBeHidden();
+  await page.getByRole("button", { name: "Larger text" }).click();
+  await expect(page.locator("#nb-gs")).toHaveAttribute("data-size", "l");
+  await page.reload();
+  await expect(page.locator("#nb-gs")).toHaveAttribute("data-rev", "1");
+  await expect(page.getByRole("button", { name: "Quick revision" })).toHaveAttribute("aria-pressed", "true");
+  await settle(page);
+  const axe = await new AxeBuilder({ page }).withTags(["wcag2a", "wcag2aa", "wcag21aa"]).analyze();
+  expect(axe.violations.map((v) => v.id)).toEqual([]);
+  await page.getByRole("button", { name: "Full notes" }).click();
+  await expect(topic.locator("details.n-mains")).toBeVisible();
+});
+
 test("GS: the infographic opens in a viewer and a subject quiz scores", async ({ page }) => {
   await prepare(page);
   await page.goto("/notes/gs");

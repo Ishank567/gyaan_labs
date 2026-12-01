@@ -377,3 +377,47 @@
   .nb-gs .n-toc li{flex:none}
   .nb-gs .n-toc a{white-space:nowrap;border:1px solid var(--line);border-radius:999px;min-height:44px;padding:0 12px}
 }
+
+/* Exam layer on each topic: 30-second recap, how UPSC asks, Mains answer frame, topic quiz */
+.nb-gs .n-recap{position:relative;display:grid;gap:10px;padding:16px 18px 16px 20px;border-radius:14px;background:linear-gradient(135deg,var(--indigo-soft),color-mix(in srgb,var(--accent-soft) 55%,var(--surface)));border:1px solid color-mix(in srgb,var(--indigo) 22%,transparent);overflow:hidden}
+.nb-gs .n-recap::before{content:"";position:absolute;inset:0 auto 0 0;width:5px;background:linear-gradient(var(--indigo),var(--accent))}
+.nb-gs .n-recap h3{display:flex;align-items:center;gap:8px;font-size:13px;letter-spacing:.07em;text-transform:uppercase;color:var(--indigo)}
+.nb-gs .n-rcicon{display:inline-grid;place-items:center;width:24px;height:24px;border-radius:50%;background:var(--surface);font-size:13px;letter-spacing:0}
+.nb-gs .n-recap ol{margin:0;padding:0;list-style:none;display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,260px),1fr));gap:8px;counter-reset:rc}
+.nb-gs .n-recap li{counter-increment:rc;position:relative;padding:9px 12px 9px 40px;background:var(--surface);border-radius:10px;font-size:14.5px;line-height:1.5;box-shadow:0 1px 2px rgba(24,33,58,.06)}
+.nb-gs .n-recap li::before{content:counter(rc);position:absolute;left:10px;top:9px;width:22px;height:22px;border-radius:50%;display:grid;place-items:center;font:600 12px var(--f-mono);background:var(--indigo);color:#fff}
+.nb-gs .n-asks{margin:0;font-size:14px;color:var(--ink)}
+.nb-gs .n-asks b{color:var(--ink)}
+
+.nb-gs details.n-mains{border:1px solid var(--line);border-radius:14px;background:var(--surface);overflow:hidden}
+.nb-gs details.n-mains summary{display:flex;align-items:center;gap:10px;min-height:44px;padding:10px 44px 10px 14px;cursor:pointer;list-style:none;position:relative;font-weight:600;font-size:14.5px}
+.nb-gs details.n-mains summary::-webkit-details-marker{display:none}
+.nb-gs details.n-mains summary::after{content:"";position:absolute;right:18px;top:50%;width:9px;height:9px;border-right:2px solid var(--muted);border-bottom:2px solid var(--muted);transform:translateY(-70%) rotate(45deg)}
+.nb-gs details.n-mains[open] summary::after{transform:translateY(-30%) rotate(-135deg)}
+.nb-gs details.n-mains summary:focus-visible{outline:2px solid var(--indigo);outline-offset:-2px}
+.nb-gs .n-mtag{flex:none;padding:3px 10px;border-radius:999px;background:var(--warn-soft);color:var(--warn);font-size:12px;letter-spacing:.03em}
+.nb-gs .n-mq{line-height:1.4}
+.nb-gs .n-frame{list-style:none;margin:0;padding:4px 14px 6px;display:grid;gap:0;position:relative}
+.nb-gs .n-frame li{position:relative;padding:8px 0 12px 30px;font-size:14.5px;display:grid;gap:2px}
+.nb-gs .n-frame li::before{content:"";position:absolute;left:7px;top:14px;width:10px;height:10px;border-radius:50%;background:var(--surface);border:2px solid var(--accent)}
+.nb-gs .n-frame li:not(:last-child)::after{content:"";position:absolute;left:12px;top:28px;bottom:-6px;width:2px;background:var(--line)}
+.nb-gs .n-frame b{font-family:var(--f-display);font-size:12.5px;letter-spacing:.06em;text-transform:uppercase;color:var(--warn)}
+.nb-gs .n-mnote{margin:0;padding:10px 14px 14px;font-size:13px;color:var(--muted);border-top:1px dashed var(--line)}
+@media (hover:hover){.nb-gs details.n-mains summary:hover{background:var(--indigo-soft)}}
+
+.nb-gs .n-vis.n-quiz.n-tq{gap:8px}
+.nb-gs .n-tq .n-cap{color:var(--indigo)}
+
+/* Most-asked Prelims themes for the subject */
+.nb-gs .n-pyq{background:var(--surface);border:1px solid var(--line);border-radius:14px;padding:16px;display:grid;gap:10px}
+.nb-gs .n-pyq h2{font-size:15px;letter-spacing:.04em;text-transform:uppercase;color:var(--muted)}
+.nb-gs .n-pyq ol{list-style:none;margin:0;padding:0;display:grid;gap:2px}
+.nb-gs .n-pyq a{display:grid;grid-template-columns:minmax(0,1.3fr) minmax(60px,1fr) 34px;align-items:center;gap:12px;min-height:44px;padding:4px 8px;border-radius:8px;color:var(--ink);text-decoration:none;font-size:14px}
+.nb-gs .n-pyq a b{font-family:var(--f-mono);font-size:13px;text-align:right}
+.nb-gs .n-pyqbar{height:10px;border-radius:999px;background:var(--indigo-soft);overflow:hidden}
+.nb-gs .n-pyqbar i{display:block;height:100%;border-radius:inherit;background:linear-gradient(90deg,var(--indigo),var(--accent));transform-origin:0 50%}
+.nb-gs .n-pyqsrc{margin:0;font-size:12px;color:var(--muted)}
+@media (hover:hover){.nb-gs .n-pyq a:hover{background:var(--indigo-soft)}}
+@media (max-width:520px){.nb-gs .n-pyq a{grid-template-columns:minmax(0,1fr) 34px}.nb-gs .n-pyqbar{grid-column:1/-1;grid-row:2}}
+.nb-gs .n-pill.n-pyqpill{background:var(--good-soft);color:var(--good)}
+.nb-gs[data-rev] .n-pyq{display:none}

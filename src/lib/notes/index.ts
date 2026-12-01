@@ -2,13 +2,19 @@ import "server-only";
 import gsJson from "@content/notes/gs.json";
 import epwJson from "@content/notes/epw.json";
 import scienceJson from "@content/notes/science.json";
-import type { EpwNotes, GsNotes, SciNotes } from "./types";
+import studyJson from "@content/notes/gs-study.json";
+import pyqJson from "@content/notes/gs-pyq.json";
+import type { EpwNotes, GsNotes, GsPyq, GsStudy, SciNotes } from "./types";
 
 /* Server-only: these files are large, so they stay out of client bundles. Pages render them
    on the server (or at build time for the Android app) and send plain HTML. */
 export const GS = gsJson as GsNotes;
 export const EPW = epwJson as EpwNotes;
 export const SCIENCE = scienceJson as SciNotes;
+export const GS_STUDY = studyJson as GsStudy;
+export const GS_PYQ = pyqJson as GsPyq;
+/** Prelims questions on the themes a topic covers, summed. */
+export const pyqCount = (subject: string, topicId: string) => (GS_PYQ.subjects[subject] ?? []).filter((t) => t.topic === topicId).reduce((n, t) => n + t.n, 0);
 
 export const gsSubject = (slug: string) => GS.subjects.find((s) => s.id === slug) ?? null;
 export const notesCounts = () => ({

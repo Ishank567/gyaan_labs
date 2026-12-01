@@ -6,6 +6,7 @@ import { notesKey } from "@/lib/notes/links";
 import { ReviseToggle } from "@/components/notes/Toggles";
 import { EpwBar } from "@/components/notes/EpwBar";
 import { EpwEnhancer } from "@/components/notes/EpwEnhancer";
+import { ReadingTools } from "@/components/notes/ReadingTools";
 import { Crumbs } from "./Crumbs";
 
 const html = (h: string) => ({ __html: h });
@@ -39,6 +40,7 @@ export function EpwView() {
       </header>
 
       <EpwBar tabs={tabs} keys={keys} rootId="nb-epw" />
+      <div className="n-wrap"><ReadingTools rootId="nb-epw" revNote="Quick revision: key points, keywords and Prelims hooks only." /></div>
 
       <div className="n-wrap" id="epw-notes">
         {EPW.papers.map((p, i) => (

@@ -82,3 +82,20 @@ export interface NotesLinks {
   topics: Record<string, { s: string; id: string }>;
   ssc: Record<string, string>;
 }
+
+export interface McQ { q: string; options: string[]; answer: number; why: string }
+/** Exam layer for one GS topic, from content/notes/gs-study.json. Plain text, rendered by React. */
+export interface GsStudyTopic {
+  /** Four must-know lines for a 30-second revision. */
+  recap: string[];
+  /** How UPSC usually frames questions on the topic. */
+  asks: string;
+  /** A Gyaan practice Mains question and a four-step answer frame. */
+  mains: { paper: string; q: string; frame: string[] };
+  quiz: McQ[];
+}
+export interface GsStudy { source: string; topics: Record<string, GsStudyTopic> }
+
+/** Prelims question counts by theme, from content/notes/gs-pyq.json. */
+export interface PyqTheme { theme: string; n: number; topic: string }
+export interface GsPyq { source: string; years: string; subjects: Record<string, PyqTheme[]> }

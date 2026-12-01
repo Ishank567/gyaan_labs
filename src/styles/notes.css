@@ -40,3 +40,34 @@ main.wrap:has(.nb-wide)>*,.nb-wide{min-width:0}
 /* Screen-reader text is absolutely positioned. Inside a sideways-scrolling strip it must be contained by its
    link, or it pokes out of the strip and makes the whole page wider on phones. */
 .nb-gs .n-toc a,.nb-gs .n-act,.nb-epw .n-done,.nb-sci .n-done,.nb-gs .n-done{position:relative}
+
+/* Reading tools shared by the three note sets: full or quick-revision mode, and text size. */
+.nb-gs{--rt-ink:var(--ink);--rt-on:var(--indigo);--rt-on-ink:var(--surface)}
+.nb-epw{--rt-ink:var(--ink);--rt-on:var(--violet);--rt-on-ink:var(--surface)}
+.nb-sci{--rt-ink:var(--fg);--rt-on:var(--fill);--rt-on-ink:#fff}
+.n-rtools{display:flex;flex-wrap:wrap;align-items:center;gap:10px;margin:0 0 18px}
+.nb-epw .n-rtools{margin:16px 0 0}
+.nb-sci .n-rtools{margin:14px 0 4px}
+.n-rseg{display:inline-flex;background:var(--surface);border:1px solid var(--line);border-radius:999px;padding:3px;gap:2px}
+.n-rseg button{min-height:44px;min-width:44px;border:0;background:none;color:var(--muted);font:inherit;font-size:14px;font-weight:600;padding:0 16px;border-radius:999px;cursor:pointer}
+.n-rseg button small{font-size:12px;margin-left:1px}
+.n-rseg button[aria-pressed="true"]{background:var(--rt-on);color:var(--rt-on-ink)}
+.n-rseg button:disabled{opacity:.4;cursor:default}
+.n-rseg button:focus-visible{outline:2px solid var(--rt-on);outline-offset:2px}
+@media (hover:hover){.n-rseg button:not(:disabled):not([aria-pressed="true"]):hover{color:var(--rt-ink)}}
+.n-rnote{margin:0;font-size:13px;color:var(--muted)}
+.n-rnote:empty{display:none}
+@media (prefers-reduced-motion:no-preference){.n-rseg button{transition:background .2s,color .2s}}
+
+/* Text size scales the topic cards only, so bars and navigation keep their touch targets */
+[data-size="s"] :is(article.n-topic,.n-topic){zoom:.92}
+[data-size="l"] :is(article.n-topic,.n-topic){zoom:1.14}
+
+/* Quick revision: keep what you revise from, hide long explanations and diagrams */
+.nb-gs[data-rev] .n-tbody>:not(.n-lede,.n-traps,.n-hook),
+.nb-gs[data-rev] .n-mains,.nb-gs[data-rev] .n-trend{display:none}
+.nb-gs[data-rev] article.n-topic{gap:12px;padding-block:18px}
+.nb-epw[data-rev] .n-topic .n-vis,.nb-epw[data-rev] .n-t-img{display:none}
+.nb-epw[data-rev] .n-topic{grid-template-columns:minmax(0,1fr)}
+.nb-sci[data-rev] .n-topic .n-viz,.nb-sci[data-rev] .n-photo,.nb-sci[data-rev] .n-tbl,.nb-sci[data-rev] .n-news,.nb-sci[data-rev] .n-mains{display:none}
+.nb-sci[data-rev] .n-topic{grid-template-columns:minmax(0,1fr)}
