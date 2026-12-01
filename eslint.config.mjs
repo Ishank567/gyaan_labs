@@ -4,6 +4,6 @@ import ts from "eslint-config-next/typescript";
 const config = [
   ...next,
   ...ts,
-  { ignores: [".next/**", "node_modules/**", "playwright-report/**", "test-results/**", "next-env.d.ts"] },
+  { ignores: [".next/**", "out/**", "android/**", "node_modules/**", "playwright-report/**", "test-results/**", "next-env.d.ts"] },
 ];
 export default config;

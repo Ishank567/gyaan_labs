@@ -1,10 +1,9 @@
 "use client";
 import Link from "next/link";
 import Image from "next/image";
-import { usePathname, useRouter } from "next/navigation";
-import { useTransition } from "react";
-import { setExam } from "@/app/actions/exam";
+import { usePathname } from "next/navigation";
 import type { ExamId } from "@/lib/content/types";
+import { useExam } from "@/lib/exam/context";
 import { useProgress } from "@/lib/progress/provider";
 import { hasSupabase } from "@/lib/supabase/env";
 
@@ -17,10 +16,9 @@ const TABS = [
   { href: "/saved", label: "Saved" },
 ];
 
-export function Header({ exam }: { exam: ExamId }) {
+export function Header() {
   const path = usePathname();
-  const router = useRouter();
-  const [pending, start] = useTransition();
+  const { exam, setExam, pending } = useExam();
   const { toast, user } = useProgress();
   const active = (href: string) => (href === "/" ? path === "/" : path.startsWith(href));
 
@@ -30,10 +28,7 @@ export function Header({ exam }: { exam: ExamId }) {
       toast("Submit or finish the test first");
       return;
     }
-    start(async () => {
-      await setExam(id);
-      router.refresh();
-    });
+    setExam(id);
   };
 
   return (

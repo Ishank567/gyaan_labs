@@ -1,0 +1,82 @@
+name: Android APK
+on:
+  push:
+    branches: [main]
+    tags: ["v*"]
+    paths:
+      - "android/**"
+      - "capacitor.config.ts"
+      - "src/**"
+      - "content/**"
+      - "public/**"
+      - "package.json"
+      - "package-lock.json"
+      - "next.config.ts"
+      - ".github/workflows/android.yml"
+      - ".github/release-notes.md"
+  pull_request:
+    paths:
+      - "android/**"
+      - "capacitor.config.ts"
+      - "src/**"
+      - "content/**"
+      - "public/**"
+      - "package.json"
+      - "package-lock.json"
+      - "next.config.ts"
+      - ".github/workflows/android.yml"
+      - ".github/release-notes.md"
+  release:
+    types: [published]
+  workflow_dispatch:
+permissions:
+  contents: read
+concurrency:
+  group: android-${{ github.ref }}
+  cancel-in-progress: true
+jobs:
+  apk:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+      - run: npm ci
+      - name: Build the offline app bundle
+        run: npm run build:mobile
+      - uses: actions/setup-java@v4
+        with:
+          distribution: temurin
+          java-version: 21
+          cache: gradle
+      - run: npx cap sync android
+      - name: Build APK
+        working-directory: android
+        run: chmod +x gradlew && ./gradlew assembleDebug --no-daemon --stacktrace
+      - name: Name the APK and pick the release
+        run: |
+          VERSION=$(sed -n 's/.*versionName "\(.*\)".*/\1/p' android/app/build.gradle)
+          if [ "$GITHUB_REF_TYPE" = "tag" ]; then TAG="$GITHUB_REF_NAME"; NAME="${TAG#v}";
+          elif [ "$GITHUB_REF" = "refs/heads/main" ]; then TAG="v$VERSION"; NAME="$VERSION";
+          else TAG=""; NAME="dev-${GITHUB_SHA::7}"; fi
+          cp android/app/build/outputs/apk/debug/app-debug.apk "gyaan-labs-$NAME.apk"
+          echo "APK=gyaan-labs-$NAME.apk" >> "$GITHUB_ENV"
+          echo "TAG=$TAG" >> "$GITHUB_ENV"
+      - uses: actions/upload-artifact@v4
+        with:
+          name: ${{ env.APK }}
+          path: ${{ env.APK }}
+          retention-days: 14
+      # On main, a release is created once per versionName in android/app/build.gradle; bump it to ship a new APK.
+      - name: Attach the APK to the GitHub release
+        if: env.TAG != ''
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          gh release view "$TAG" >/dev/null 2>&1 || gh release create "$TAG" --target "$GITHUB_SHA" --title "Gyaan Labs $TAG" --notes-file .github/release-notes.md
+          gh release upload "$TAG" "$APK" --clobber
