@@ -2,6 +2,8 @@ name: Android APK
 on:
   push:
     tags: ["v*"]
+  release:
+    types: [published]
   pull_request:
     paths:
       - "android/**"
@@ -52,8 +54,10 @@ jobs:
           name: ${{ env.APK }}
           path: ${{ env.APK }}
           retention-days: 14
-      - name: Publish GitHub release
+      - name: Attach the APK to the GitHub release
         if: github.ref_type == 'tag'
         env:
           GH_TOKEN: ${{ github.token }}
-        run: gh release create "$GITHUB_REF_NAME" "$APK" --title "Gyaan Labs $GITHUB_REF_NAME" --notes-file .github/release-notes.md
+        run: |
+          gh release view "$GITHUB_REF_NAME" >/dev/null 2>&1 || gh release create "$GITHUB_REF_NAME" --title "Gyaan Labs $GITHUB_REF_NAME" --notes-file .github/release-notes.md
+          gh release upload "$GITHUB_REF_NAME" "$APK" --clobber
