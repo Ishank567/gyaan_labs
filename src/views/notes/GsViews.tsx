@@ -7,6 +7,9 @@ import { Cover } from "@/components/Art";
 import { StudyToggle } from "@/components/notes/Toggles";
 import { GsEnhancer } from "@/components/notes/GsEnhancer";
 import { ReadingTools } from "@/components/notes/ReadingTools";
+import { GuidedStudy } from "@/components/notes/GuidedStudy";
+import { ReviewQueue } from "@/components/notes/ReviewQueue";
+import { reviewItems } from "@/lib/notes/review";
 import { PyqThemes, StudyMains, StudyQuiz, StudyRecap } from "./GsStudy";
 import { Crumbs } from "./Crumbs";
 
@@ -39,8 +42,9 @@ export function GsOverviewView() {
           </div>
           <div className="n-ovgrid" dangerouslySetInnerHTML={html(GS.overview.donut + GS.overview.heatmap)} />
         </section>
+        <div className="n-overview"><ReviewQueue items={reviewItems()} /></div>
         <section className="n-overview" aria-labelledby="gs-subj">
-          <h2 id="gs-subj" className="n-tochd" style={{ padding: 0 }}>Nine subjects, {GS.subjects.reduce((n, s) => n + s.topics.length, 0)} topics</h2>
+          <h2 id="gs-subj" className="n-tochd" style={{ padding: 0 }}>{GS.subjects.length} subjects, {GS.subjects.reduce((n, s) => n + s.topics.length, 0)} topics</h2>
           <div className="n-subjects-grid">
             {GS.subjects.map((s) => (
               <Link key={s.id} href={`/notes/gs/${s.id}`}>
@@ -129,8 +133,9 @@ export function GsSubjectView({ slug }: { slug: string }) {
                     )}
                   </div>
                 </div>
+                {st && <GuidedStudy reviewKey={`gs|${s.id}|${t.id}`} subject={s.name} syllabusTopic={t.syllabusTopic} topicId={t.id} title={t.title} recap={st.recap} quiz={st.quiz} />}
                 {st && <StudyRecap id={t.id} s={st} />}
-                <div className="n-tbody" dangerouslySetInnerHTML={html(t.html)} />
+                <div className="n-tbody" id={`${t.id}-body`} dangerouslySetInnerHTML={html(t.html)} />
                 {st && <StudyMains s={st} />}
                 {st && <StudyQuiz id={t.id} title={t.title} s={st} />}
               </article>

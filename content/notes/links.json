@@ -7,6 +7,12 @@
    "count": 16
   },
   {
+   "slug": "gov",
+   "name": "Governance",
+   "title": "Governance and Social Development",
+   "count": 8
+  },
+  {
    "slug": "ancient",
    "name": "Ancient & Medieval History",
    "title": "Ancient & Medieval History",
@@ -119,6 +125,38 @@
   "Schedules, funds and governance": {
    "s": "polity",
    "id": "p16"
+  },
+  "Political theory and key concepts": {
+   "s": "gov",
+   "id": "gv1"
+  },
+  "Elections and the Representation of the People Acts": {
+   "s": "gov",
+   "id": "gv2"
+  },
+  "Fifth and Sixth Schedules and tribal rights": {
+   "s": "gov",
+   "id": "gv3"
+  },
+  "Rights issues and vulnerable sections": {
+   "s": "gov",
+   "id": "gv4"
+  },
+  "Government schemes: rural, farm and finance": {
+   "s": "gov",
+   "id": "gv5"
+  },
+  "Government schemes: health, education and food": {
+   "s": "gov",
+   "id": "gv6"
+  },
+  "Poverty, population and the census": {
+   "s": "gov",
+   "id": "gv7"
+  },
+  "Regulators, tribunals and dispute resolution": {
+   "s": "gov",
+   "id": "gv8"
   },
   "Sources of ancient history": {
    "s": "ancient",

@@ -329,6 +329,70 @@
  },
  {
   "exam": "upsc",
+  "subject": "Governance",
+  "topic": "Political theory and key concepts",
+  "note": "Negative liberty is freedom from interference; positive liberty is the capacity to act. Indian secularism means equal respect for all religions, not a wall between state and religion.",
+  "weight": "High",
+  "order": 0
+ },
+ {
+  "exam": "upsc",
+  "subject": "Governance",
+  "topic": "Elections and the Representation of the People Acts",
+  "note": "The RPA 1950 covers seats, constituencies and voter rolls; the RPA 1951 covers conduct of elections, disqualifications and disputes. Election petitions go to the High Court.",
+  "weight": "Medium",
+  "order": 1
+ },
+ {
+  "exam": "upsc",
+  "subject": "Governance",
+  "topic": "Fifth and Sixth Schedules and tribal rights",
+  "note": "The Sixth Schedule covers tribal areas in Assam, Meghalaya, Tripura and Mizoram through autonomous district councils. The Fifth Schedule covers Scheduled Areas in other states, with Tribes Advisory Councils.",
+  "weight": "Medium",
+  "order": 2
+ },
+ {
+  "exam": "upsc",
+  "subject": "Governance",
+  "topic": "Rights issues and vulnerable sections",
+  "note": "Key laws: SC/ST (Prevention of Atrocities) Act 1989, Rights of Persons with Disabilities Act 2016 (21 disabilities), Transgender Persons Act 2019, POCSO 2012, RTI 2005 and RTE 2009.",
+  "weight": "Medium",
+  "order": 3
+ },
+ {
+  "exam": "upsc",
+  "subject": "Governance",
+  "topic": "Government schemes: rural, farm and finance",
+  "note": "Know each scheme's ministry, beneficiaries and key number: PM-KISAN ₹6,000 a year; PMFBY premiums 2% kharif, 1.5% rabi, 5% commercial crops; PMSBY ₹20 a year for ₹2 lakh accident cover.",
+  "weight": "High",
+  "order": 4
+ },
+ {
+  "exam": "upsc",
+  "subject": "Governance",
+  "topic": "Government schemes: health, education and food",
+  "note": "Ayushman Bharat PM-JAY covers ₹5 lakh per family a year, and since 2024 everyone aged 70 or more. NFSA 2013 covers up to 75% of the rural and 50% of the urban population with 5 kg of grain per person a month.",
+  "weight": "High",
+  "order": 5
+ },
+ {
+  "exam": "upsc",
+  "subject": "Governance",
+  "topic": "Poverty, population and the census",
+  "note": "Census 2011: population 121.09 crore, sex ratio 943, literacy 74.04%. NITI Aayog's national MPI estimated about 24.8 crore people left multidimensional poverty between 2013-14 and 2022-23.",
+  "weight": "Medium",
+  "order": 6
+ },
+ {
+  "exam": "upsc",
+  "subject": "Governance",
+  "topic": "Regulators, tribunals and dispute resolution",
+  "note": "Tribunals come from Articles 323A and 323B (42nd Amendment). Lok Adalats work under the Legal Services Authorities Act, 1987; their awards are final, with no appeal and no court fee.",
+  "weight": "Medium",
+  "order": 7
+ },
+ {
+  "exam": "upsc",
   "subject": "Ancient & Medieval History",
   "topic": "Sources of ancient history",
   "note": "Literary sources (Vedas, Sangam texts, foreign accounts like Megasthenes' Indica) plus archaeology, coins and inscriptions. James Prinsep deciphered Brahmi in 1837.",

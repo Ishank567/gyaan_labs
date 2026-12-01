@@ -3,6 +3,8 @@ import Image from "next/image";
 import "@/styles/notes.css";
 import { GS, notesCounts } from "@/lib/notes";
 import { Cover } from "@/components/Art";
+import { ReviewQueue } from "@/components/notes/ReviewQueue";
+import { reviewItems } from "@/lib/notes/review";
 
 /* The notes shelf: three sets, then a shortcut to each GS subject. Card images are decorative,
    so each link is named by its title and summary alone. */
@@ -11,7 +13,7 @@ export function NotesHome() {
   const sets = [
     {
       href: "/notes/gs", title: "UPSC GS notes", img: "/media/notes/gs/ff-01-stupa.webp", w: 1200, h: 800,
-      text: "The whole Prelims GS syllabus with timelines, flowcharts, a 3D Earth, PYQ weightage and a quick quiz per subject.",
+      text: "The whole Prelims GS syllabus with guided study, spaced review, 30-second recaps, Mains answer frames and a quiz on every topic.",
       chips: [`${n.gsSubjects} subjects`, `${n.gsTopics} topics`, "9 animated infographics"],
     },
     {
@@ -45,6 +47,7 @@ export function NotesHome() {
           </Link>
         ))}
       </div>
+      <ReviewQueue items={reviewItems()} />
       <h2 className="nh-h">Jump to a GS subject</h2>
       <div className="nh-subjects">
         {GS.subjects.map((s) => (
