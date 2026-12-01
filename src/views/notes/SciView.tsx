@@ -6,6 +6,7 @@ import { notesKey } from "@/lib/notes/links";
 import { ReviseToggle } from "@/components/notes/Toggles";
 import { SciTools } from "@/components/notes/SciTools";
 import { SciEnhancer } from "@/components/notes/SciEnhancer";
+import { ReadingTools } from "@/components/notes/ReadingTools";
 import { Crumbs } from "./Crumbs";
 
 const html = (h: string) => ({ __html: h });
@@ -38,6 +39,7 @@ export function SciView() {
         </header>
 
         <SciTools keys={keys} rootId="nb-sci" />
+        <ReadingTools rootId="nb-sci" revNote="Quick revision: concepts and exam traps only, no diagrams." />
 
         <div className="n-grid">
           <nav className="n-rail" aria-label="Syllabus lines">

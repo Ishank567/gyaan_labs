@@ -1,0 +1,3230 @@
+{
+ "source": "Study layer written by Gyaan Labs in original words from the Constitution, government sources (PIB, RBI, MoSPI, ISRO, MoEFCC) and standard references used only for checking facts. Mains questions are Gyaan practice questions, not past papers.",
+ "topics": {
+  "p1": {
+   "recap": [
+    "Constituent Assembly formed under the Cabinet Mission Plan, 1946; first met 9 December 1946.",
+    "Adopted 26 November 1949 (Constitution Day); fully in force 26 January 1950.",
+    "Ambedkar chaired the Drafting Committee; Rajendra Prasad was the Assembly's president.",
+    "Nehru's Objectives Resolution (13 Dec 1946) became the basis of the Preamble."
+   ],
+   "asks": "Statement questions on the Assembly's composition and officers, and \"which provisions came into force on 26 November 1949\".",
+   "mains": {
+    "paper": "GS2",
+    "q": "The Constituent Assembly was not fully representative, yet its Constitution has lasted. Explain why.",
+    "frame": [
+     "Open with the Assembly's indirect election in 1946 and the limits of a restricted franchise.",
+     "Show how it still drew in diverse views: committees, long debate, members from many regions and groups.",
+     "Explain lasting features: flexible amendment, federal balance, rights with reasonable limits.",
+     "Conclude that consensus-building and adaptability gave it legitimacy beyond its electorate."
+    ]
+   },
+   "quiz": [
+    {
+     "q": "Who was the temporary president of the Constituent Assembly at its first meeting?",
+     "options": [
+      "Rajendra Prasad",
+      "Sachchidananda Sinha",
+      "B.R. Ambedkar",
+      "H.C. Mukherjee"
+     ],
+     "answer": 1,
+     "why": "Sachchidananda Sinha, the oldest member, was temporary president; Rajendra Prasad was elected permanent president on 11 December 1946."
+    },
+    {
+     "q": "The Constituent Assembly was set up under which plan?",
+     "options": [
+      "August Offer, 1940",
+      "Cripps Mission, 1942",
+      "Cabinet Mission Plan, 1946",
+      "Mountbatten Plan, 1947"
+     ],
+     "answer": 2,
+     "why": "The Cabinet Mission Plan of 1946 laid down how the Assembly would be formed, with members chosen by the provincial assemblies."
+    }
+   ]
+  },
+  "p2": {
+   "recap": [
+    "The Preamble has been amended once: the 42nd Amendment (1976) added \"socialist\", \"secular\" and \"integrity\".",
+    "Source of authority: \"We, the people of India\".",
+    "Kesavananda Bharati (1973) held the Preamble is part of the Constitution; LIC case (1995) reaffirmed it.",
+    "It is not enforceable in court, but it guides how the Constitution is read."
+   ],
+   "asks": "Order of words in the Preamble, which words were added later, and whether the Preamble is part of the Constitution.",
+   "mains": {
+    "paper": "GS2",
+    "q": "Discuss the significance of the Preamble in interpreting the Constitution.",
+    "frame": [
+     "Define the Preamble as the Constitution's statement of source, nature and goals.",
+     "Cite Berubari (1960) and Kesavananda Bharati (1973) on its status.",
+     "Show its use: basic structure, secularism (S.R. Bommai), and reading rights broadly.",
+     "Conclude that it is non-justiciable but central to constitutional values."
+    ]
+   },
+   "quiz": [
+    {
+     "q": "Which words were added to the Preamble by the 42nd Amendment?",
+     "options": [
+      "Sovereign, democratic, republic",
+      "Socialist, secular, integrity",
+      "Justice, liberty, equality",
+      "Fraternity, dignity, unity"
+     ],
+     "answer": 1,
+     "why": "The 42nd Amendment, 1976, added socialist, secular and integrity."
+    },
+    {
+     "q": "In which case did the Supreme Court first hold that the Preamble is NOT part of the Constitution, a view later overturned?",
+     "options": [
+      "Golaknath",
+      "Berubari Union",
+      "Minerva Mills",
+      "Maneka Gandhi"
+     ],
+     "answer": 1,
+     "why": "Berubari Union (1960) said the Preamble was not part of the Constitution; Kesavananda Bharati (1973) held that it is."
+    }
+   ]
+  },
+  "p3": {
+   "recap": [
+    "Part II, Articles 5 to 11; Article 11 lets Parliament make citizenship law.",
+    "Citizenship Act, 1955 sets five ways to acquire it: birth, descent, registration, naturalisation, incorporation of territory.",
+    "India has single citizenship; OCI is not dual citizenship and gives no voting right.",
+    "Citizenship (Amendment) Act, 2019 relaxed naturalisation for six minority groups from three neighbours who entered by 31 December 2014."
+   ],
+   "asks": "Modes of acquiring and losing citizenship, and what OCI cardholders can and cannot do.",
+   "mains": {
+    "paper": "GS2",
+    "q": "Examine the constitutional questions raised by linking citizenship to religion.",
+    "frame": [
+     "Set out Articles 5 to 11 and Parliament's power under Article 11.",
+     "Present the case for the 2019 Act: persecuted minorities, humanitarian aim.",
+     "Present the concerns: Article 14 equality, secularism, classification tests.",
+     "Conclude with the need for reasonable classification and judicial scrutiny."
+    ]
+   },
+   "quiz": [
+    {
+     "q": "Which Article empowers Parliament to regulate the right of citizenship by law?",
+     "options": [
+      "Article 5",
+      "Article 9",
+      "Article 11",
+      "Article 14"
+     ],
+     "answer": 2,
+     "why": "Article 11 gives Parliament power to make any provision on acquiring and ending citizenship."
+    },
+    {
+     "q": "Which of these is NOT a way to acquire Indian citizenship under the Citizenship Act, 1955?",
+     "options": [
+      "Registration",
+      "Naturalisation",
+      "Incorporation of territory",
+      "Deprivation"
+     ],
+     "answer": 3,
+     "why": "Deprivation is a way of losing citizenship, along with renunciation and termination."
+    }
+   ]
+  },
+  "p4": {
+   "recap": [
+    "Part III, Articles 12 to 35; six rights groups after the 44th Amendment removed property (now Article 300A).",
+    "Article 32 (Supreme Court) and 226 (High Courts) give five writs; Ambedkar called Article 32 the \"heart and soul\".",
+    "Articles 20 and 21 cannot be suspended even in a national emergency.",
+    "Fundamental Duties: Part IVA, Article 51A, 42nd Amendment on Swaran Singh Committee advice; 11 duties after the 86th Amendment."
+   ],
+   "asks": "Which rights are available only to citizens, which writ fits a situation, and the 11th duty (education of children 6 to 14).",
+   "mains": {
+    "paper": "GS2",
+    "q": "How has the Supreme Court widened the meaning of Article 21? Illustrate with cases.",
+    "frame": [
+     "Start with A.K. Gopalan's narrow reading and Maneka Gandhi's \"fair, just and reasonable\" test (1978).",
+     "List rights read into Article 21: livelihood, shelter, clean environment, speedy trial, privacy (Puttaswamy, 2017).",
+     "Note concerns: judicial overreach and weak enforcement.",
+     "Conclude that Article 21 has become the core of a rights-based Constitution."
+    ]
+   },
+   "quiz": [
+    {
+     "q": "Which writ is issued to stop a lower court from exceeding its jurisdiction while a case is pending?",
+     "options": [
+      "Mandamus",
+      "Prohibition",
+      "Quo warranto",
+      "Habeas corpus"
+     ],
+     "answer": 1,
+     "why": "Prohibition stops a pending proceeding; certiorari quashes an order already passed."
+    },
+    {
+     "q": "Which Fundamental Rights cannot be suspended during a national emergency?",
+     "options": [
+      "Articles 14 and 19",
+      "Articles 19 and 21",
+      "Articles 20 and 21",
+      "Articles 25 and 32"
+     ],
+     "answer": 2,
+     "why": "The 44th Amendment (1978) protected Articles 20 and 21 from suspension under Article 359."
+    }
+   ]
+  },
+  "p5": {
+   "recap": [
+    "Part IV, Articles 36 to 51; non-justiciable (Article 37) but \"fundamental in governance\".",
+    "Three idea groups: socialist, Gandhian and liberal-intellectual.",
+    "Uniform civil code is Article 44; panchayats Article 40; separate judiciary from executive Article 50.",
+    "Minerva Mills (1980): Fundamental Rights and DPSP must be balanced; neither overrides the other entirely."
+   ],
+   "asks": "Match an Article to its directive, classify directives as Gandhian or socialist, and the Rights versus Directives cases.",
+   "mains": {
+    "paper": "GS2",
+    "q": "Directive Principles are non-justiciable, yet they have shaped Indian law. Discuss.",
+    "frame": [
+     "Define DPSP and Article 37.",
+     "Give laws they inspired: land reform, MGNREGA, RTE, environment laws.",
+     "Trace the courts' approach from Champakam Dorairajan to Minerva Mills.",
+     "Conclude that they set the moral direction of the state."
+    ]
+   },
+   "quiz": [
+    {
+     "q": "Which Article directs the state to secure a uniform civil code?",
+     "options": [
+      "Article 39",
+      "Article 40",
+      "Article 44",
+      "Article 48"
+     ],
+     "answer": 2,
+     "why": "Article 44 asks the state to try to secure a uniform civil code for citizens throughout India."
+    },
+    {
+     "q": "Organising village panchayats is a directive of which type?",
+     "options": [
+      "Socialist",
+      "Gandhian",
+      "Liberal-intellectual",
+      "Economic"
+     ],
+     "answer": 1,
+     "why": "Article 40 on village panchayats reflects Gandhian ideas of local self-government."
+    }
+   ]
+  },
+  "p6": {
+   "recap": [
+    "Article 368, Part XX; three ways: simple majority (outside 368), special majority, special majority plus half the states.",
+    "Kesavananda Bharati (1973) created the basic structure doctrine.",
+    "No joint sitting for amendment bills; President must give assent (24th Amendment).",
+    "Minerva Mills (1980) and I.R. Coelho (2007) applied the doctrine to amendments and the Ninth Schedule."
+   ],
+   "asks": "Which changes need state ratification, and which features courts have named as basic structure.",
+   "mains": {
+    "paper": "GS2",
+    "q": "Has the basic structure doctrine strengthened or weakened Indian democracy?",
+    "frame": [
+     "Trace the line from Shankari Prasad to Golaknath to Kesavananda.",
+     "Strengthened: limited majoritarian overreach, protected judicial review and federalism.",
+     "Concerns: the doctrine is judge-made and has no fixed list.",
+     "Conclude that it works as a safety valve that keeps the Constitution's identity intact."
+    ]
+   },
+   "quiz": [
+    {
+     "q": "An amendment affecting the representation of states in Parliament needs:",
+     "options": [
+      "A simple majority",
+      "A special majority only",
+      "A special majority and ratification by half the states",
+      "A two-thirds majority in a joint sitting"
+     ],
+     "answer": 2,
+     "why": "Federal provisions, including representation of states, need ratification by at least half the state legislatures."
+    },
+    {
+     "q": "The basic structure doctrine was laid down in:",
+     "options": [
+      "Golaknath case, 1967",
+      "Kesavananda Bharati case, 1973",
+      "Indira Gandhi v Raj Narain, 1975",
+      "S.R. Bommai case, 1994"
+     ],
+     "answer": 1,
+     "why": "A 13-judge bench in Kesavananda Bharati (1973) held that Parliament cannot alter the Constitution's basic structure."
+    }
+   ]
+  },
+  "p7": {
+   "recap": [
+    "Three types: national (352), President's Rule (356), financial (360); financial emergency never used.",
+    "44th Amendment replaced \"internal disturbance\" with \"armed rebellion\" and needs written Cabinet advice.",
+    "National emergency is approved by special majority within one month; President's Rule by simple majority within two months.",
+    "S.R. Bommai (1994) made President's Rule open to judicial review."
+   ],
+   "asks": "Time limits and majorities for approval, and how the 44th Amendment changed Article 352.",
+   "mains": {
+    "paper": "GS2",
+    "q": "Discuss the misuse of Article 356 and the safeguards against it.",
+    "frame": [
+     "Explain the purpose of Article 356 and how often it was used.",
+     "Cite the Sarkaria and Punchhi Commissions' views.",
+     "Explain S.R. Bommai: floor test, judicial review, secularism as basic structure.",
+     "Conclude that use has dropped since 1994 and federal trust has grown."
+    ]
+   },
+   "quiz": [
+    {
+     "q": "Which ground for a national emergency was replaced by \"armed rebellion\"?",
+     "options": [
+      "War",
+      "External aggression",
+      "Internal disturbance",
+      "Financial instability"
+     ],
+     "answer": 2,
+     "why": "The 44th Amendment (1978) replaced \"internal disturbance\" with \"armed rebellion\"."
+    },
+    {
+     "q": "A proclamation of financial emergency must be approved by Parliament within:",
+     "options": [
+      "One month",
+      "Two months",
+      "Six months",
+      "One year"
+     ],
+     "answer": 1,
+     "why": "A financial emergency needs approval within two months by a simple majority, and then runs without a time limit."
+    }
+   ]
+  },
+  "p8": {
+   "recap": [
+    "President elected indirectly by elected MPs and elected MLAs (including Delhi and Puducherry), by single transferable vote.",
+    "Impeachment (Article 61) needs two-thirds of the total membership of each House.",
+    "Vice-President is elected by all MPs, elected and nominated; removed by a Rajya Sabha resolution agreed by the Lok Sabha.",
+    "Pocket veto exists; the President cannot veto a Constitution amendment bill."
+   ],
+   "asks": "Who votes in each election, the President's veto types, and the pardoning power under Article 72.",
+   "mains": {
+    "paper": "GS2",
+    "q": "Is the Indian President merely a rubber stamp? Discuss.",
+    "frame": [
+     "Explain Article 74 and the 42nd and 44th Amendments on binding advice.",
+     "Show real discretion: returning advice once, hung Parliament, pocket veto.",
+     "Give examples where Presidents shaped outcomes.",
+     "Conclude that the role is that of a constitutional guardian, not an executive head."
+    ]
+   },
+   "quiz": [
+    {
+     "q": "Which of these does NOT take part in the election of the President?",
+     "options": [
+      "Elected members of the Lok Sabha",
+      "Elected members of state assemblies",
+      "Nominated members of the Rajya Sabha",
+      "Elected members of the Delhi assembly"
+     ],
+     "answer": 2,
+     "why": "Nominated members of either House do not vote in the presidential election."
+    },
+    {
+     "q": "The President's power to pardon is in which Article?",
+     "options": [
+      "Article 61",
+      "Article 72",
+      "Article 123",
+      "Article 161"
+     ],
+     "answer": 1,
+     "why": "Article 72 covers the President's pardon power; Article 161 is the Governor's."
+    }
+   ]
+  },
+  "p9": {
+   "recap": [
+    "Article 74: Council of Ministers aids and advises the President; Article 75: collective responsibility to the Lok Sabha.",
+    "91st Amendment (2003) capped the Council at 15% of the Lok Sabha.",
+    "A non-member can be minister for six months only.",
+    "Cabinet is not in the original Constitution; the word came in Article 352 through the 44th Amendment."
+   ],
+   "asks": "The 15% cap, collective responsibility, and where the word \"Cabinet\" appears.",
+   "mains": {
+    "paper": "GS2",
+    "q": "Collective responsibility is the bedrock of parliamentary government. Explain.",
+    "frame": [
+     "Define Article 75(3) and its meaning.",
+     "Show how it works: no-confidence motion, Cabinet secrecy, single voice.",
+     "Discuss strains: coalitions, PMO dominance.",
+     "Conclude with its role in accountability."
+    ]
+   },
+   "quiz": [
+    {
+     "q": "The size of the Council of Ministers is capped at 15% of the Lok Sabha by which amendment?",
+     "options": [
+      "42nd",
+      "61st",
+      "91st",
+      "97th"
+     ],
+     "answer": 2,
+     "why": "The 91st Amendment (2003) set the 15% cap and also tightened anti-defection rules."
+    },
+    {
+     "q": "The Council of Ministers is collectively responsible to:",
+     "options": [
+      "The President",
+      "The Rajya Sabha",
+      "The Lok Sabha",
+      "Both Houses"
+     ],
+     "answer": 2,
+     "why": "Article 75(3) makes it collectively responsible to the House of the People."
+    }
+   ]
+  },
+  "p10": {
+   "recap": [
+    "Joint sitting (Article 108) is chaired by the Speaker; not available for Money Bills or amendment bills.",
+    "Money Bill (Article 110) is certified by the Speaker; Rajya Sabha can hold it only 14 days.",
+    "Rajya Sabha has two exclusive powers: Article 249 (state list law) and Article 312 (new all-India services).",
+    "Zero Hour is an Indian innovation and is not in the rules."
+   ],
+   "asks": "Money Bill versus Finance Bill, joint sitting rules, and motions (no-confidence, censure, adjournment).",
+   "mains": {
+    "paper": "GS2",
+    "q": "Parliament's role as a watchdog has weakened. Discuss with reasons and remedies.",
+    "frame": [
+     "Set out the tools: question hour, committees, debates, motions.",
+     "Cite signs of decline: fewer sitting days, bills passed with little debate, fewer committee referrals.",
+     "Suggest remedies: fixed calendar, more committee scrutiny, opposition time.",
+     "Conclude that a strong Parliament keeps the executive accountable."
+    ]
+   },
+   "quiz": [
+    {
+     "q": "Who presides over a joint sitting of the two Houses?",
+     "options": [
+      "President",
+      "Vice-President",
+      "Speaker of the Lok Sabha",
+      "Deputy Chairman of the Rajya Sabha"
+     ],
+     "answer": 2,
+     "why": "The Speaker presides; in their absence the Deputy Speaker, and then the Deputy Chairman."
+    },
+    {
+     "q": "For how long can the Rajya Sabha hold back a Money Bill?",
+     "options": [
+      "7 days",
+      "14 days",
+      "30 days",
+      "6 months"
+     ],
+     "answer": 1,
+     "why": "The Rajya Sabha must return a Money Bill within 14 days, with or without recommendations."
+    }
+   ]
+  },
+  "p11": {
+   "recap": [
+    "Supreme Court under Articles 124 to 147; judges retire at 65, High Court judges at 62.",
+    "Collegium system came from the Second (1993) and Third (1998) Judges cases; NJAC struck down in 2015.",
+    "Article 137 lets the Court review its own judgments; curative petitions came from Rupa Hurra (2002).",
+    "Article 142: power to do \"complete justice\"."
+   ],
+   "asks": "Original, appellate and advisory jurisdiction, judge removal, and the collegium cases.",
+   "mains": {
+    "paper": "GS2",
+    "q": "Discuss the case for and against the collegium system of appointing judges.",
+    "frame": [
+     "Trace the Judges cases and the NJAC judgment (2015).",
+     "For: protects independence from the executive.",
+     "Against: opaque, no written criteria, slow appointments.",
+     "Conclude with reforms: a memorandum of procedure, transparency, fixed timelines."
+    ]
+   },
+   "quiz": [
+    {
+     "q": "The advisory jurisdiction of the Supreme Court is under which Article?",
+     "options": [
+      "Article 131",
+      "Article 136",
+      "Article 143",
+      "Article 142"
+     ],
+     "answer": 2,
+     "why": "Article 143 lets the President ask the Supreme Court for its opinion; the opinion is not binding."
+    },
+    {
+     "q": "Disputes between the Centre and a state go to the Supreme Court under its:",
+     "options": [
+      "Appellate jurisdiction",
+      "Original jurisdiction",
+      "Advisory jurisdiction",
+      "Writ jurisdiction"
+     ],
+     "answer": 1,
+     "why": "Article 131 gives the Supreme Court exclusive original jurisdiction over federal disputes."
+    }
+   ]
+  },
+  "p12": {
+   "recap": [
+    "Governor is appointed by the President and holds office at the President's pleasure (Article 156).",
+    "Seventh Schedule: Union, State and Concurrent lists; residuary powers lie with the Centre (Article 248).",
+    "Six states have a legislative council; Article 169 lets Parliament create or abolish one.",
+    "Sarkaria (1988) and Punchhi (2010) Commissions studied Centre-state relations."
+   ],
+   "asks": "Which list a subject falls in, the Governor's discretion, and states with legislative councils.",
+   "mains": {
+    "paper": "GS2",
+    "q": "The office of Governor has become a flashpoint in Centre-state relations. Examine.",
+    "frame": [
+     "Describe the Governor's dual role as constitutional head and the Centre's link.",
+     "Issues: delays in assent, Article 356 reports, calling the floor test.",
+     "Cite Sarkaria, Punchhi and recent court rulings on assent timelines.",
+     "Conclude with reforms that restore the office's neutrality."
+    ]
+   },
+   "quiz": [
+    {
+     "q": "Residuary powers of legislation in India lie with:",
+     "options": [
+      "The states",
+      "Parliament",
+      "Both concurrently",
+      "The President"
+     ],
+     "answer": 1,
+     "why": "Article 248 and Entry 97 of the Union List give residuary powers to Parliament."
+    },
+    {
+     "q": "Which commission on Centre-state relations reported in 1988?",
+     "options": [
+      "Rajamannar Committee",
+      "Sarkaria Commission",
+      "Punchhi Commission",
+      "Venkatachaliah Commission"
+     ],
+     "answer": 1,
+     "why": "The Sarkaria Commission was set up in 1983 and reported in 1988."
+    }
+   ]
+  },
+  "p13": {
+   "recap": [
+    "73rd Amendment: Part IX, Eleventh Schedule, 29 subjects; 74th: Part IXA, Twelfth Schedule, 18 subjects.",
+    "One-third of seats reserved for women; many states now reserve half.",
+    "State Election Commission runs local polls; State Finance Commission every five years.",
+    "Balwantrai Mehta (1957) proposed three tiers; PESA (1996) extends panchayats to Fifth Schedule areas."
+   ],
+   "asks": "Schedule and subject counts, compulsory versus voluntary provisions, and the committees on panchayati raj.",
+   "mains": {
+    "paper": "GS2",
+    "q": "Three decades after the 73rd Amendment, panchayats remain weak. Why?",
+    "frame": [
+     "Recall the Amendment's promise of funds, functions and functionaries.",
+     "Explain gaps: little devolution, tied grants, staff shortages, proxy representation.",
+     "Give good practice, such as Kerala's people's plan campaign.",
+     "Conclude with steps: fiscal devolution, capacity building, social audits."
+    ]
+   },
+   "quiz": [
+    {
+     "q": "How many subjects are listed in the Eleventh Schedule?",
+     "options": [
+      "18",
+      "22",
+      "29",
+      "47"
+     ],
+     "answer": 2,
+     "why": "The Eleventh Schedule lists 29 subjects for panchayats; the Twelfth lists 18 for municipalities."
+    },
+    {
+     "q": "Which committee recommended a three-tier panchayati raj system in 1957?",
+     "options": [
+      "Ashok Mehta",
+      "Balwantrai Mehta",
+      "G.V.K. Rao",
+      "L.M. Singhvi"
+     ],
+     "answer": 1,
+     "why": "The Balwantrai Mehta Committee proposed the three-tier structure; Rajasthan adopted it first in 1959."
+    }
+   ]
+  },
+  "p14": {
+   "recap": [
+    "Tenth Schedule added by the 52nd Amendment, 1985.",
+    "The presiding officer decides disqualification; Kihoto Hollohan (1992) made that decision open to judicial review.",
+    "91st Amendment (2003) removed the one-third \"split\" exception; only a two-thirds merger is protected.",
+    "A nominated member who joins a party after six months is disqualified."
+   ],
+   "asks": "Grounds for disqualification and the merger exception.",
+   "mains": {
+    "paper": "GS2",
+    "q": "Has the anti-defection law achieved its purpose? Suggest reforms.",
+    "frame": [
+     "State its aim: stop floor-crossing for office.",
+     "Successes and failures: mass mergers, resort politics, Speaker delays.",
+     "Reforms: decide within a fixed time, hand the power to the Election Commission, limit to confidence votes.",
+     "Conclude with balancing party discipline and a member's freedom."
+    ]
+   },
+   "quiz": [
+    {
+     "q": "Who decides questions of disqualification under the Tenth Schedule?",
+     "options": [
+      "The President",
+      "The Election Commission",
+      "The presiding officer of the House",
+      "The Supreme Court"
+     ],
+     "answer": 2,
+     "why": "The Speaker or Chairman decides, subject to judicial review after Kihoto Hollohan."
+    },
+    {
+     "q": "A merger is protected from disqualification if it is supported by:",
+     "options": [
+      "One-third of the legislature party",
+      "Half of the legislature party",
+      "Two-thirds of the legislature party",
+      "All members of the party"
+     ],
+     "answer": 2,
+     "why": "Since the 91st Amendment, only a merger backed by two-thirds of the legislature party is protected."
+    }
+   ]
+  },
+  "p15": {
+   "recap": [
+    "Constitutional: Election Commission (324), UPSC (315), Finance Commission (280), CAG (148), Attorney General (76).",
+    "Statutory: NHRC (1993 Act), CVC (2003 Act). The CBI was set up by a 1963 government resolution and draws its powers from the DSPE Act, 1946.",
+    "NITI Aayog (2015) is an executive body, not constitutional or statutory.",
+    "GST Council is constitutional, under Article 279A."
+   ],
+   "asks": "Classify a body as constitutional, statutory or executive, and who appoints and removes its head.",
+   "mains": {
+    "paper": "GS2",
+    "q": "Discuss the role of the CAG in ensuring financial accountability.",
+    "frame": [
+     "Set out Article 148 to 151 and the CAG's security of tenure.",
+     "Explain audits: compliance, performance, and reports to the PAC.",
+     "Discuss limits: after-the-fact audit, no power to enforce.",
+     "Conclude with reforms: real-time audit and wider scope."
+    ]
+   },
+   "quiz": [
+    {
+     "q": "Which of these is a constitutional body?",
+     "options": [
+      "NITI Aayog",
+      "National Human Rights Commission",
+      "Finance Commission",
+      "Central Vigilance Commission"
+     ],
+     "answer": 2,
+     "why": "The Finance Commission is set up under Article 280; the others are executive or statutory bodies."
+    },
+    {
+     "q": "The GST Council was created under which Article?",
+     "options": [
+      "Article 246A",
+      "Article 269A",
+      "Article 279A",
+      "Article 280"
+     ],
+     "answer": 2,
+     "why": "The 101st Amendment (2016) added Article 279A for the GST Council."
+    }
+   ]
+  },
+  "p16": {
+   "recap": [
+    "12 Schedules; the Ninth (1951) shields land laws, the Tenth covers anti-defection.",
+    "Three accounts: Consolidated Fund (266), Contingency Fund (267), Public Account (266).",
+    "Annual Financial Statement is Article 112; \"budget\" is not used.",
+    "Charged expenditure, such as the President's salary, is not voted on."
+   ],
+   "asks": "Which Schedule holds what, and which fund needs Parliament's approval for withdrawal.",
+   "mains": {
+    "paper": "GS2",
+    "q": "Explain the stages of the budget in Parliament and the role of financial committees.",
+    "frame": [
+     "List stages: presentation, general discussion, departmental scrutiny, demands, appropriation, finance bill.",
+     "Explain the guillotine and cut motions.",
+     "Describe the Estimates, Public Accounts and Public Undertakings Committees.",
+     "Conclude with the need for deeper pre-budget scrutiny."
+    ]
+   },
+   "quiz": [
+    {
+     "q": "Which fund is placed at the disposal of the President to meet unforeseen expenses?",
+     "options": [
+      "Consolidated Fund",
+      "Public Account",
+      "Contingency Fund",
+      "National Investment Fund"
+     ],
+     "answer": 2,
+     "why": "The Contingency Fund (Article 267) is held by the President; Parliament approves the spending later."
+    },
+    {
+     "q": "Which Schedule lists the languages recognised by the Constitution?",
+     "options": [
+      "Seventh",
+      "Eighth",
+      "Ninth",
+      "Tenth"
+     ],
+     "answer": 1,
+     "why": "The Eighth Schedule lists 22 languages."
+    }
+   ]
+  },
+  "a1": {
+   "recap": [
+    "Two source types: literary (religious and secular) and archaeological (inscriptions, coins, monuments).",
+    "Ashoka's edicts were first read by James Prinsep in 1837; most are in Prakrit and Brahmi script.",
+    "Kharosthi was used in the north-west and is written right to left.",
+    "Foreign accounts: Megasthenes (Indica), Fa-Hien (Gupta age), Hiuen Tsang (Harsha's court)."
+   ],
+   "asks": "Match a text or traveller to a ruler, and name the script or language of a famous inscription.",
+   "mains": {
+    "paper": "GS1",
+    "q": "How do inscriptions and coins help reconstruct early Indian history?",
+    "frame": [
+     "Introduce epigraphy and numismatics as primary evidence.",
+     "Give examples: Ashokan edicts, Allahabad Pillar, Aihole inscription; punch-marked, Kushana and Gupta gold coins.",
+     "Note limits: royal bias, gaps, dating problems.",
+     "Conclude that they anchor dates and complement literary sources."
+    ]
+   },
+   "quiz": [
+    {
+     "q": "Who first deciphered the Brahmi script of Ashoka's edicts?",
+     "options": [
+      "Alexander Cunningham",
+      "James Prinsep",
+      "William Jones",
+      "John Marshall"
+     ],
+     "answer": 1,
+     "why": "James Prinsep deciphered Brahmi in 1837."
+    },
+    {
+     "q": "Which Chinese pilgrim visited India during the reign of Harsha?",
+     "options": [
+      "Fa-Hien",
+      "I-Tsing",
+      "Hiuen Tsang",
+      "Sung Yun"
+     ],
+     "answer": 2,
+     "why": "Hiuen Tsang (Xuanzang) came in Harsha's reign and studied at Nalanda."
+    }
+   ]
+  },
+  "a2": {
+   "recap": [
+    "Mature phase about 2600 to 1900 BCE; script undeciphered, written right to left.",
+    "Planned cities with grid streets, covered drains and baked bricks in a fixed 1:2:4 ratio.",
+    "Dholavira has water reservoirs; Lothal had a dockyard; Mohenjo-daro the Great Bath; Kalibangan ploughed fields.",
+    "No temples or palaces found; the horse is barely attested."
+   ],
+   "asks": "Which site has which find, and features the Harappans did or did not have.",
+   "mains": {
+    "paper": "GS1",
+    "q": "What does Harappan town planning tell us about its society?",
+    "frame": [
+     "Describe planning: citadel and lower town, grids, drains, standard bricks.",
+     "Infer: civic authority, standard weights, trade networks.",
+     "Discuss debates on decline: climate, river shifts, trade loss.",
+     "Conclude on its legacy in urban culture."
+    ]
+   },
+   "quiz": [
+    {
+     "q": "Which Harappan site is known for a dockyard?",
+     "options": [
+      "Kalibangan",
+      "Lothal",
+      "Banawali",
+      "Rakhigarhi"
+     ],
+     "answer": 1,
+     "why": "Lothal in Gujarat has a brick basin widely read as a dockyard."
+    },
+    {
+     "q": "Ploughed field remains of the Harappan period were found at:",
+     "options": [
+      "Kalibangan",
+      "Harappa",
+      "Chanhudaro",
+      "Surkotada"
+     ],
+     "answer": 0,
+     "why": "Kalibangan in Rajasthan shows furrows of a ploughed field."
+    }
+   ]
+  },
+  "a3": {
+   "recap": [
+    "Rigveda: 10 mandalas, 1,028 hymns; Gayatri Mantra is in mandala III.",
+    "Early Vedic society was pastoral and tribal; Later Vedic was settled, with iron and agriculture.",
+    "Sabha and samiti were assemblies; women attended them in the Early Vedic age.",
+    "Varna became rigid in the Later Vedic period; the Purusha Sukta (mandala X) describes the four varnas."
+   ],
+   "asks": "Early versus Later Vedic changes, and which text or mandala has which hymn.",
+   "mains": {
+    "paper": "GS1",
+    "q": "Trace the changes in society and economy from the Early to the Later Vedic period.",
+    "frame": [
+     "Set the time and place of each phase.",
+     "Economy: cattle to farming, iron tools (PGW culture).",
+     "Society and polity: tribe to kingdom, rise of varna, decline in women's status.",
+     "Conclude on how this set the stage for the sixth century BCE."
+    ]
+   },
+   "quiz": [
+    {
+     "q": "The Gayatri Mantra is found in which mandala of the Rigveda?",
+     "options": [
+      "I",
+      "III",
+      "VII",
+      "X"
+     ],
+     "answer": 1,
+     "why": "It is in mandala III, addressed to Savitri."
+    },
+    {
+     "q": "Which text is the oldest of the Vedas?",
+     "options": [
+      "Samaveda",
+      "Yajurveda",
+      "Rigveda",
+      "Atharvaveda"
+     ],
+     "answer": 2,
+     "why": "The Rigveda is the oldest; the others draw on it."
+    }
+   ]
+  },
+  "a4": {
+   "recap": [
+    "Chandragupta Maurya founded the empire about 321 BCE with Chanakya's help.",
+    "Ashoka's Kalinga war (about 261 BCE) led to dhamma; Major Rock Edict XIII describes it.",
+    "Megasthenes was Seleucus's envoy; his Indica survives only in quotes.",
+    "Arthashastra (Kautilya) details tax, spies and statecraft."
+   ],
+   "asks": "Content of specific Ashokan edicts, Mauryan administration terms, and Ashoka's dhamma.",
+   "mains": {
+    "paper": "GS1",
+    "q": "Was Ashoka's dhamma a religion or a policy of governance? Discuss.",
+    "frame": [
+     "Define dhamma from the edicts: tolerance, non-violence, respect for elders.",
+     "Argue it was ethical, not sectarian: no Buddhist doctrine forced.",
+     "Note its political use: unity across a diverse empire.",
+     "Conclude on its relevance to secular ethics today."
+    ]
+   },
+   "quiz": [
+    {
+     "q": "Which Ashokan edict describes the Kalinga war?",
+     "options": [
+      "Major Rock Edict II",
+      "Major Rock Edict XIII",
+      "Pillar Edict VII",
+      "Minor Rock Edict I"
+     ],
+     "answer": 1,
+     "why": "Major Rock Edict XIII records Ashoka's remorse after Kalinga."
+    },
+    {
+     "q": "Megasthenes was the ambassador of:",
+     "options": [
+      "Alexander",
+      "Seleucus Nicator",
+      "Antiochus",
+      "Darius"
+     ],
+     "answer": 1,
+     "why": "Seleucus Nicator sent Megasthenes to Chandragupta's court."
+    }
+   ]
+  },
+  "a5": {
+   "recap": [
+    "Founded by Sri Gupta; Chandragupta I began the Gupta era in 319-320 CE.",
+    "Samudragupta's campaigns are in Harisena's Allahabad Pillar inscription.",
+    "Kalidasa wrote Abhijnanashakuntalam; Aryabhata wrote the Aryabhatiya.",
+    "Gold dinaras were common; land grants to Brahmins grew."
+   ],
+   "asks": "Which ruler did what, scholars of the age, and the Allahabad Pillar inscription.",
+   "mains": {
+    "paper": "GS1",
+    "q": "Is it fair to call the Gupta period a \"golden age\"?",
+    "frame": [
+     "State the claim: art, science and literature flourished.",
+     "Evidence: Ajanta murals, Deogarh temple, Aryabhata, Kalidasa.",
+     "Counterpoints: feudal land grants, rising caste rigidity, decline of trade late in the period.",
+     "Conclude that it was a classical age for elites, not for all."
+    ]
+   },
+   "quiz": [
+    {
+     "q": "Harisena's inscription describing Samudragupta's conquests is on the:",
+     "options": [
+      "Mehrauli Iron Pillar",
+      "Allahabad Pillar",
+      "Junagadh Rock",
+      "Aihole Temple"
+     ],
+     "answer": 1,
+     "why": "The Allahabad (Prayagraj) Pillar carries Harisena's praise of Samudragupta."
+    },
+    {
+     "q": "Which Chinese traveller visited during Chandragupta II's reign?",
+     "options": [
+      "Hiuen Tsang",
+      "Fa-Hien",
+      "I-Tsing",
+      "Sung Yun"
+     ],
+     "answer": 1,
+     "why": "Fa-Hien travelled in India in the early fifth century, under Chandragupta II."
+    }
+   ]
+  },
+  "a6": {
+   "recap": [
+    "Harsha (606 to 647 CE) ruled from Kannauj; Banabhatta wrote the Harshacharita.",
+    "Pulakeshin II (Chalukya) stopped Harsha at the Narmada; recorded in the Aihole inscription.",
+    "Pallavas of Kanchi built the Mamallapuram shore temple and rathas.",
+    "Cholas had a strong navy; Rajendra I raided the Srivijaya kingdom; Uttaramerur inscriptions describe village assemblies."
+   ],
+   "asks": "Dynasty and capital matching, the Chola local self-government, and the tripartite struggle for Kannauj.",
+   "mains": {
+    "paper": "GS1",
+    "q": "Describe the features of Chola administration, especially village self-government.",
+    "frame": [
+     "Outline the Chola state: king, mandalams, valanadus, nadus.",
+     "Explain ur, sabha and nagaram assemblies and the Uttaramerur rules.",
+     "Note naval power and temple-centred economy.",
+     "Conclude on its relevance to local democracy."
+    ]
+   },
+   "quiz": [
+    {
+     "q": "The Aihole inscription was composed by:",
+     "options": [
+      "Banabhatta",
+      "Ravikirti",
+      "Harisena",
+      "Kalhana"
+     ],
+     "answer": 1,
+     "why": "Ravikirti wrote it for Pulakeshin II."
+    },
+    {
+     "q": "Which dynasty built the shore temple at Mamallapuram?",
+     "options": [
+      "Cholas",
+      "Pallavas",
+      "Chalukyas",
+      "Pandyas"
+     ],
+     "answer": 1,
+     "why": "The Pallava king Narasimhavarman II (Rajasimha) built it."
+    }
+   ]
+  },
+  "a7": {
+   "recap": [
+    "Five dynasties: Mamluk, Khalji, Tughlaq, Sayyid, Lodi (1206 to 1526).",
+    "Iltutmish introduced the iqta system and silver tanka and copper jital.",
+    "Alauddin Khalji's market control and branding of horses (dagh).",
+    "Muhammad bin Tughlaq shifted the capital to Daulatabad and issued token currency."
+   ],
+   "asks": "Match a reform to a sultan, and who built which monument.",
+   "mains": {
+    "paper": "GS1",
+    "q": "Evaluate Alauddin Khalji's market reforms.",
+    "frame": [
+     "Give context: a large army to resist Mongols needed cheap supplies.",
+     "Describe price fixing, shahna-i-mandi, spies, grain stores.",
+     "Assess: stable prices but hard on traders and peasants.",
+     "Conclude that the reforms ended with him."
+    ]
+   },
+   "quiz": [
+    {
+     "q": "Which sultan introduced the silver tanka and copper jital?",
+     "options": [
+      "Qutbuddin Aibak",
+      "Iltutmish",
+      "Balban",
+      "Alauddin Khalji"
+     ],
+     "answer": 1,
+     "why": "Iltutmish standardised the tanka and jital."
+    },
+    {
+     "q": "Token currency in copper was issued by:",
+     "options": [
+      "Firoz Shah Tughlaq",
+      "Muhammad bin Tughlaq",
+      "Sikandar Lodi",
+      "Alauddin Khalji"
+     ],
+     "answer": 1,
+     "why": "Muhammad bin Tughlaq's token currency failed due to forgery."
+    }
+   ]
+  },
+  "a8": {
+   "recap": [
+    "Founded 1336 by Harihara and Bukka (Sangama dynasty); capital Hampi.",
+    "Krishnadevaraya wrote Amuktamalyada in Telugu; the Ashtadiggajas were his court poets.",
+    "Battle of Talikota (1565) ended Vijayanagara's power.",
+    "The Bahmani kingdom split into five states: Bijapur, Golconda, Ahmadnagar, Berar, Bidar."
+   ],
+   "asks": "Krishnadevaraya's works, the amara-nayaka system, and foreign visitors such as Paes and Nuniz.",
+   "mains": {
+    "paper": "GS1",
+    "q": "Describe the amara-nayaka system of Vijayanagara.",
+    "frame": [
+     "Define it: military chiefs given land to collect revenue and keep troops.",
+     "Compare with the Delhi iqta.",
+     "Show how it later weakened central control.",
+     "Conclude on its legacy in the nayaka states."
+    ]
+   },
+   "quiz": [
+    {
+     "q": "Amuktamalyada was written by:",
+     "options": [
+      "Harihara I",
+      "Krishnadevaraya",
+      "Rama Raya",
+      "Allasani Peddana"
+     ],
+     "answer": 1,
+     "why": "Krishnadevaraya wrote it in Telugu."
+    },
+    {
+     "q": "The Battle of Talikota was fought in:",
+     "options": [
+      "1526",
+      "1556",
+      "1565",
+      "1576"
+     ],
+     "answer": 2,
+     "why": "In 1565 the Deccan sultanates defeated Vijayanagara."
+    }
+   ]
+  },
+  "a9": {
+   "recap": [
+    "Alvars (Vishnu) and Nayanars (Shiva) began bhakti in Tamil country.",
+    "Nirguna saints (Kabir, Nanak) worshipped a formless god; saguna saints (Tulsidas, Surdas) a god with form.",
+    "Basavanna founded the Lingayat movement in Karnataka in the 12th century.",
+    "Chishti order: Moinuddin Chishti at Ajmer; Nizamuddin Auliya in Delhi."
+   ],
+   "asks": "Match a saint to region, language and teaching; Sufi orders and their founders.",
+   "mains": {
+    "paper": "GS1",
+    "q": "How did the Bhakti and Sufi movements shape Indian society?",
+    "frame": [
+     "Describe their shared stress on devotion and equality.",
+     "Social effects: challenged caste, used local languages, mixed traditions.",
+     "Cultural effects: music (qawwali, kirtan), literature.",
+     "Conclude on their message of harmony today."
+    ]
+   },
+   "quiz": [
+    {
+     "q": "Who founded the Lingayat (Virashaiva) movement?",
+     "options": [
+      "Ramanuja",
+      "Basavanna",
+      "Madhva",
+      "Chaitanya"
+     ],
+     "answer": 1,
+     "why": "Basavanna, a 12th-century minister at Kalyani, led the movement."
+    },
+    {
+     "q": "The dargah of Moinuddin Chishti is at:",
+     "options": [
+      "Delhi",
+      "Ajmer",
+      "Fatehpur Sikri",
+      "Gulbarga"
+     ],
+     "answer": 1,
+     "why": "Moinuddin Chishti settled in Ajmer."
+    }
+   ]
+  },
+  "a10": {
+   "recap": [
+    "Babur won the First Battle of Panipat (1526) against Ibrahim Lodi.",
+    "Akbar's mansabdari system ranked officers by zat and sawar.",
+    "Todar Mal's zabt system assessed revenue on measured land.",
+    "Shah Jahan built the Taj Mahal and Red Fort; Aurangzeb reimposed jizya in 1679."
+   ],
+   "asks": "Akbar's administration and religious policy, and matching monuments to rulers.",
+   "mains": {
+    "paper": "GS1",
+    "q": "Explain the mansabdari system and why it declined.",
+    "frame": [
+     "Define zat and sawar ranks and jagir payment.",
+     "Show its strengths: central control, mobile army.",
+     "Explain decline: too many mansabdars, jagirdari crisis.",
+     "Conclude on its role in Mughal collapse."
+    ]
+   },
+   "quiz": [
+    {
+     "q": "Who devised the zabt revenue system under Akbar?",
+     "options": [
+      "Abul Fazl",
+      "Todar Mal",
+      "Birbal",
+      "Bairam Khan"
+     ],
+     "answer": 1,
+     "why": "Raja Todar Mal developed the dahsala or zabt system."
+    },
+    {
+     "q": "Jizya was reimposed in 1679 by:",
+     "options": [
+      "Jahangir",
+      "Shah Jahan",
+      "Aurangzeb",
+      "Bahadur Shah I"
+     ],
+     "answer": 2,
+     "why": "Akbar abolished jizya in 1564; Aurangzeb reimposed it in 1679."
+    }
+   ]
+  },
+  "m1": {
+   "recap": [
+    "Arrival order: Portuguese (1498), Dutch (1602 VOC), English (1600 charter), French (1664).",
+    "Battle of Plassey (1757) and Buxar (1764); Diwani of Bengal in 1765.",
+    "Wellesley's Subsidiary Alliance (1798); Dalhousie's Doctrine of Lapse annexed Satara, Jhansi, Nagpur.",
+    "Four Anglo-Mysore wars ended with Tipu's death in 1799."
+   ],
+   "asks": "Chronology of European arrival and battles, and which policy annexed which state.",
+   "mains": {
+    "paper": "GS1",
+    "q": "How did the East India Company move from trade to territorial power?",
+    "frame": [
+     "Set the context: Mughal decline and regional rivalries.",
+     "Key steps: Plassey, Buxar, Diwani, subsidiary alliance, lapse.",
+     "Tools: sepoy army, diplomacy, revenue.",
+     "Conclude with 1857 and the Crown taking over."
+    ]
+   },
+   "quiz": [
+    {
+     "q": "Which Governor-General introduced the Subsidiary Alliance?",
+     "options": [
+      "Warren Hastings",
+      "Cornwallis",
+      "Wellesley",
+      "Dalhousie"
+     ],
+     "answer": 2,
+     "why": "Lord Wellesley introduced it in 1798; Hyderabad was the first to accept."
+    },
+    {
+     "q": "The Diwani of Bengal, Bihar and Orissa was granted to the Company in:",
+     "options": [
+      "1757",
+      "1764",
+      "1765",
+      "1772"
+     ],
+     "answer": 2,
+     "why": "The Treaty of Allahabad (1765) gave the Diwani after Buxar."
+    }
+   ]
+  },
+  "m2": {
+   "recap": [
+    "Raja Ram Mohan Roy founded the Brahmo Sabha (1828); sati banned in 1829 under Bentinck.",
+    "Dayanand Saraswati founded the Arya Samaj (1875); slogan \"back to the Vedas\".",
+    "Jyotiba Phule founded the Satyashodhak Samaj (1873).",
+    "Santhal rebellion (1855) under Sidhu and Kanhu; Munda Ulgulan under Birsa Munda (1899-1900)."
+   ],
+   "asks": "Match a reformer to an organisation, and a revolt to its region and leader.",
+   "mains": {
+    "paper": "GS1",
+    "q": "Assess the role of 19th-century reform movements in modern India.",
+    "frame": [
+     "Describe major movements in Bengal, Maharashtra and Punjab.",
+     "Achievements: laws on sati and widow remarriage, education for women.",
+     "Limits: urban, upper-caste base.",
+     "Conclude on how they prepared the ground for nationalism."
+    ]
+   },
+   "quiz": [
+    {
+     "q": "Satyashodhak Samaj was founded by:",
+     "options": [
+      "Gopal Hari Deshmukh",
+      "Jyotiba Phule",
+      "Narayana Guru",
+      "B.R. Ambedkar"
+     ],
+     "answer": 1,
+     "why": "Jyotiba Phule founded it in 1873."
+    },
+    {
+     "q": "The Santhal rebellion of 1855 was led by:",
+     "options": [
+      "Birsa Munda",
+      "Sidhu and Kanhu",
+      "Alluri Sitarama Raju",
+      "Tirot Singh"
+     ],
+     "answer": 1,
+     "why": "Sidhu and Kanhu Murmu led the Santhal hul."
+    }
+   ]
+  },
+  "m3": {
+   "recap": [
+    "INC founded in 1885 by A.O. Hume; W.C. Bonnerjee presided at Bombay.",
+    "Partition of Bengal (1905, Curzon) led to the Swadeshi movement.",
+    "Surat split (1907) between moderates and extremists.",
+    "Morley-Minto reforms (1909) gave separate electorates for Muslims."
+   ],
+   "asks": "Congress session firsts, Swadeshi methods, and the 1909 Act.",
+   "mains": {
+    "paper": "GS1",
+    "q": "Compare the methods of the moderates and the extremists.",
+    "frame": [
+     "Moderates: petitions, economic critique (drain theory).",
+     "Extremists: boycott, swadeshi, national education.",
+     "Show what each achieved.",
+     "Conclude that both prepared the mass phase."
+    ]
+   },
+   "quiz": [
+    {
+     "q": "Who presided over the first session of the Indian National Congress?",
+     "options": [
+      "Dadabhai Naoroji",
+      "W.C. Bonnerjee",
+      "A.O. Hume",
+      "Surendranath Banerjee"
+     ],
+     "answer": 1,
+     "why": "W.C. Bonnerjee presided at Bombay in 1885."
+    },
+    {
+     "q": "Separate electorates for Muslims came with the:",
+     "options": [
+      "Indian Councils Act, 1892",
+      "Indian Councils Act, 1909",
+      "Government of India Act, 1919",
+      "Government of India Act, 1935"
+     ],
+     "answer": 1,
+     "why": "The Morley-Minto reforms of 1909 introduced them."
+    }
+   ]
+  },
+  "m4": {
+   "recap": [
+    "Champaran (1917), Ahmedabad mill strike and Kheda (1918): Gandhi's first satyagrahas.",
+    "Rowlatt Act and Jallianwala Bagh (13 April 1919).",
+    "Non-Cooperation (1920-22) withdrawn after Chauri Chaura.",
+    "Simon Commission (1927) boycotted; Lahore session (1929) demanded Purna Swaraj."
+   ],
+   "asks": "Order of events, and who presided over key Congress sessions.",
+   "mains": {
+    "paper": "GS1",
+    "q": "How did the Non-Cooperation Movement change Indian nationalism?",
+    "frame": [
+     "Context: Rowlatt, Jallianwala, Khilafat.",
+     "Programme: boycott of councils, courts, schools, foreign cloth.",
+     "Impact: mass base, Hindu-Muslim unity, new leaders.",
+     "Conclude with why it was withdrawn and what it left."
+    ]
+   },
+   "quiz": [
+    {
+     "q": "Gandhi's first satyagraha in India was at:",
+     "options": [
+      "Kheda",
+      "Champaran",
+      "Ahmedabad",
+      "Bardoli"
+     ],
+     "answer": 1,
+     "why": "Champaran (1917) was about indigo farmers."
+    },
+    {
+     "q": "Purna Swaraj was adopted at the Congress session at:",
+     "options": [
+      "Calcutta, 1928",
+      "Lahore, 1929",
+      "Karachi, 1931",
+      "Haripura, 1938"
+     ],
+     "answer": 1,
+     "why": "The Lahore session under Nehru adopted it in December 1929."
+    }
+   ]
+  },
+  "m5": {
+   "recap": [
+    "Salt March: Sabarmati to Dandi, 12 March to 6 April 1930.",
+    "Gandhi-Irwin Pact (1931); Gandhi attended the Second Round Table Conference.",
+    "Poona Pact (1932) gave reserved seats in place of separate electorates for depressed classes.",
+    "Quit India (August 1942); Cabinet Mission (1946); Mountbatten Plan (3 June 1947)."
+   ],
+   "asks": "Sequence of events from 1930 to 1947 and the terms of pacts and plans.",
+   "mains": {
+    "paper": "GS1",
+    "q": "Why did the Quit India Movement mark a turning point?",
+    "frame": [
+     "Context: Cripps failure and the war.",
+     "Nature: leaderless, mass, parallel governments (Satara, Tamluk, Ballia).",
+     "Effects: showed the Raj could not rule without consent.",
+     "Conclude with its role in the transfer of power."
+    ]
+   },
+   "quiz": [
+    {
+     "q": "The Poona Pact of 1932 was signed between Gandhi and:",
+     "options": [
+      "Jinnah",
+      "B.R. Ambedkar",
+      "Lord Irwin",
+      "Ramsay MacDonald"
+     ],
+     "answer": 1,
+     "why": "Ambedkar agreed to reserved seats in joint electorates."
+    },
+    {
+     "q": "Which plan announced the partition of India?",
+     "options": [
+      "Cripps Plan",
+      "Wavell Plan",
+      "Cabinet Mission Plan",
+      "Mountbatten Plan"
+     ],
+     "answer": 3,
+     "why": "The Mountbatten Plan of 3 June 1947 set out partition."
+    }
+   ]
+  },
+  "m6": {
+   "recap": [
+    "Warren Hastings: first Governor-General of Bengal (Regulating Act, 1773).",
+    "Bentinck: first Governor-General of India (Charter Act, 1833); banned sati.",
+    "Canning: first Viceroy (1858).",
+    "Ripon: local self-government resolution (1882), Ilbert Bill; Curzon: partition of Bengal (1905)."
+   ],
+   "asks": "Match an event or reform to the head of government in office.",
+   "mains": {
+    "paper": "GS1",
+    "q": "Lord Ripon is called the father of local self-government in India. Justify.",
+    "frame": [
+     "Explain the 1882 resolution.",
+     "Other liberal steps: repeal of the Vernacular Press Act, Hunter Commission.",
+     "Limits: the colonial frame.",
+     "Conclude on his legacy."
+    ]
+   },
+   "quiz": [
+    {
+     "q": "Who was the first Viceroy of India?",
+     "options": [
+      "Dalhousie",
+      "Canning",
+      "Elgin",
+      "Lawrence"
+     ],
+     "answer": 1,
+     "why": "Canning became the first Viceroy under the Government of India Act, 1858."
+    },
+    {
+     "q": "The Vernacular Press Act (1878) was passed under:",
+     "options": [
+      "Lytton",
+      "Ripon",
+      "Dufferin",
+      "Curzon"
+     ],
+     "answer": 0,
+     "why": "Lytton passed it; Ripon repealed it in 1882."
+    }
+   ]
+  },
+  "m7": {
+   "recap": [
+    "Regulating Act 1773 began parliamentary control over the Company.",
+    "Charter Act 1833 made the Governor-General of Bengal the Governor-General of India.",
+    "1919 Act introduced dyarchy in provinces and a bicameral central legislature.",
+    "1935 Act: provincial autonomy, a federal court, and the source of much of the Constitution."
+   ],
+   "asks": "What each Act introduced, especially dyarchy, separate electorates and provincial autonomy.",
+   "mains": {
+    "paper": "GS1",
+    "q": "How far did the Government of India Act, 1935 shape the Constitution?",
+    "frame": [
+     "List features of the 1935 Act.",
+     "Show borrowed parts: federal lists, Governor's office, emergency powers, federal court.",
+     "Show differences: sovereignty, rights, universal franchise.",
+     "Conclude on continuity and change."
+    ]
+   },
+   "quiz": [
+    {
+     "q": "Dyarchy in the provinces was introduced by the:",
+     "options": [
+      "Indian Councils Act, 1909",
+      "Government of India Act, 1919",
+      "Government of India Act, 1935",
+      "Indian Independence Act, 1947"
+     ],
+     "answer": 1,
+     "why": "The Montagu-Chelmsford reforms brought dyarchy in 1919."
+    },
+    {
+     "q": "A federal court was provided for in India by the:",
+     "options": [
+      "Charter Act, 1853",
+      "Government of India Act, 1919",
+      "Government of India Act, 1935",
+      "Indian Independence Act, 1947"
+     ],
+     "answer": 2,
+     "why": "The 1935 Act set up the Federal Court, which began in 1937."
+    }
+   ]
+  },
+  "m8": {
+   "recap": [
+    "Permanent Settlement (1793, Cornwallis) with zamindars in Bengal.",
+    "Ryotwari (Munro, Madras) with peasants directly.",
+    "Mahalwari (Holt Mackenzie) with village communities in the north-west.",
+    "Dadabhai Naoroji's drain theory: Poverty and Un-British Rule in India."
+   ],
+   "asks": "Revenue system to region and official, and the drain theory.",
+   "mains": {
+    "paper": "GS1",
+    "q": "Discuss the economic drain of wealth from India under British rule.",
+    "frame": [
+     "Define the drain and its channels: home charges, salaries, profits.",
+     "Give Naoroji's and R.C. Dutt's arguments.",
+     "Effects: deindustrialisation, famines.",
+     "Conclude on how it fed economic nationalism."
+    ]
+   },
+   "quiz": [
+    {
+     "q": "The Ryotwari system was introduced by:",
+     "options": [
+      "Cornwallis",
+      "Thomas Munro",
+      "Holt Mackenzie",
+      "William Bentinck"
+     ],
+     "answer": 1,
+     "why": "Thomas Munro introduced Ryotwari in Madras."
+    },
+    {
+     "q": "Poverty and Un-British Rule in India was written by:",
+     "options": [
+      "R.C. Dutt",
+      "Dadabhai Naoroji",
+      "M.G. Ranade",
+      "G.K. Gokhale"
+     ],
+     "answer": 1,
+     "why": "Dadabhai Naoroji set out the drain theory in it."
+    }
+   ]
+  },
+  "m9": {
+   "recap": [
+    "Wood's Despatch (1854) is called the Magna Carta of English education in India.",
+    "Hunter Commission (1882) focused on primary education.",
+    "Bal Gangadhar Tilak ran Kesari (Marathi) and Mahratta (English).",
+    "Gandhi edited Young India and Harijan; Ambedkar ran Mooknayak."
+   ],
+   "asks": "Who founded which newspaper or body, and which commission did what for education.",
+   "mains": {
+    "paper": "GS1",
+    "q": "What role did the press play in the national movement?",
+    "frame": [
+     "List major papers and editors.",
+     "Roles: spreading ideas, criticism of policy, mass mobilisation.",
+     "British response: Vernacular Press Act, sedition cases.",
+     "Conclude on the press as a pillar of the movement."
+    ]
+   },
+   "quiz": [
+    {
+     "q": "The newspaper Kesari was started by:",
+     "options": [
+      "Gopal Krishna Gokhale",
+      "Bal Gangadhar Tilak",
+      "Lala Lajpat Rai",
+      "Bipin Chandra Pal"
+     ],
+     "answer": 1,
+     "why": "Tilak started Kesari in 1881."
+    },
+    {
+     "q": "Which document is called the Magna Carta of English education in India?",
+     "options": [
+      "Macaulay's Minute, 1835",
+      "Wood's Despatch, 1854",
+      "Hunter Commission, 1882",
+      "Sadler Commission, 1917"
+     ],
+     "answer": 1,
+     "why": "Wood's Despatch planned education from primary school to university."
+    }
+   ]
+  },
+  "c1": {
+   "recap": [
+    "Mauryan pillars are polished Chunar sandstone; the Sarnath lion capital is India's emblem.",
+    "Three schools of Kushana-era sculpture: Gandhara (Greek influence, grey schist), Mathura (red sandstone), Amaravati (white marble).",
+    "Rock-cut caves: Barabar (Mauryan, Ajivikas), Ajanta (Buddhist), Ellora (Buddhist, Hindu, Jain).",
+    "Indo-Islamic style brought the true arch and dome; Qutub Minar was begun by Aibak."
+   ],
+   "asks": "Match a school or site to its material, patron and religion.",
+   "mains": {
+    "paper": "GS1",
+    "q": "Compare the Gandhara, Mathura and Amaravati schools of sculpture.",
+    "frame": [
+     "Set the time: Kushana and Satavahana period.",
+     "Compare material, themes and influences in a short table.",
+     "Note the first images of the Buddha.",
+     "Conclude on the blending of local and foreign ideas."
+    ]
+   },
+   "quiz": [
+    {
+     "q": "The Gandhara school mostly used:",
+     "options": [
+      "Red sandstone",
+      "Grey schist",
+      "White marble",
+      "Granite"
+     ],
+     "answer": 1,
+     "why": "Gandhara used blue-grey schist and stucco; Mathura used spotted red sandstone."
+    },
+    {
+     "q": "Ellora's caves belong to which faiths?",
+     "options": [
+      "Buddhist only",
+      "Hindu and Jain only",
+      "Buddhist, Hindu and Jain",
+      "Buddhist and Jain only"
+     ],
+     "answer": 2,
+     "why": "Ellora has caves of all three faiths, including the Kailasa temple."
+    }
+   ]
+  },
+  "c2": {
+   "recap": [
+    "Nagara: curved shikhara, no boundary walls; sub-styles Latina, Phamsana, Valabhi.",
+    "Dravida: pyramid-shaped vimana, tall gopuram gateways, enclosing walls.",
+    "Vesara mixes both; seen under the later Chalukyas and Hoysalas.",
+    "Brihadeshwara (Thanjavur) was built by Rajaraja I; the Konark Sun Temple by Narasimhadeva I."
+   ],
+   "asks": "Identify a style from its features, and match temples to dynasties.",
+   "mains": {
+    "paper": "GS1",
+    "q": "Distinguish between Nagara and Dravida temple styles with examples.",
+    "frame": [
+     "Introduce the texts that name the styles.",
+     "Compare tower, gateway, walls and water tanks.",
+     "Give examples: Khajuraho, Konark; Brihadeshwara, Meenakshi.",
+     "Conclude with Vesara as a bridge."
+    ]
+   },
+   "quiz": [
+    {
+     "q": "Tall gateway towers called gopurams are a feature of which style?",
+     "options": [
+      "Nagara",
+      "Dravida",
+      "Vesara",
+      "Odisha"
+     ],
+     "answer": 1,
+     "why": "Gopurams are typical of Dravida temples in the south."
+    },
+    {
+     "q": "The Brihadeshwara temple at Thanjavur was built by:",
+     "options": [
+      "Rajendra I",
+      "Rajaraja I",
+      "Narasimhavarman II",
+      "Krishna I"
+     ],
+     "answer": 1,
+     "why": "Rajaraja I completed it about 1010 CE."
+    }
+   ]
+  },
+  "c3": {
+   "recap": [
+    "Ajanta murals use the fresco-secco technique on dry plaster.",
+    "Mughal miniatures peaked under Jahangir; Mansur painted birds and animals.",
+    "Rajput schools: Mewar, Bundi, Kishangarh (Bani Thani); Pahari: Basohli, Kangra.",
+    "Folk forms: Madhubani (Bihar), Warli (Maharashtra), Pattachitra (Odisha), Gond (Madhya Pradesh)."
+   ],
+   "asks": "Match a folk art to its state, and a miniature school to its features.",
+   "mains": {
+    "paper": "GS1",
+    "q": "How have folk paintings survived and adapted in modern India?",
+    "frame": [
+     "Name forms and their communities.",
+     "Adaptation: new media, GI tags, markets.",
+     "Threats: mass copies, low incomes.",
+     "Conclude with steps: GI enforcement, direct sales."
+    ]
+   },
+   "quiz": [
+    {
+     "q": "Warli painting comes from:",
+     "options": [
+      "Bihar",
+      "Maharashtra",
+      "Odisha",
+      "Madhya Pradesh"
+     ],
+     "answer": 1,
+     "why": "Warli is made by the Warli tribe of Maharashtra's Sahyadri belt."
+    },
+    {
+     "q": "Bani Thani is associated with which school?",
+     "options": [
+      "Basohli",
+      "Kangra",
+      "Kishangarh",
+      "Bundi"
+     ],
+     "answer": 2,
+     "why": "Bani Thani is the best-known Kishangarh painting."
+    }
+   ]
+  },
+  "c4": {
+   "recap": [
+    "Eight classical dances recognised by the Sangeet Natak Akademi.",
+    "Kathakali and Mohiniyattam: Kerala; Kuchipudi: Andhra Pradesh; Sattriya: Assam.",
+    "Hindustani forms: dhrupad, khayal, thumri; Carnatic: kriti, varnam.",
+    "Martial arts: Kalaripayattu (Kerala), Thang-Ta (Manipur), Gatka (Punjab), Silambam (Tamil Nadu)."
+   ],
+   "asks": "Match a dance or martial art to its state, and features that set a dance apart.",
+   "mains": {
+    "paper": "GS1",
+    "q": "Discuss the role of temples and courts in the growth of classical dance.",
+    "frame": [
+     "Trace roots to the Natyashastra.",
+     "Temple tradition: devadasis, Bharatanatyam, Odissi.",
+     "Court patronage: Kathak in Mughal and Rajput courts.",
+     "Conclude with the 20th-century revival."
+    ]
+   },
+   "quiz": [
+    {
+     "q": "Sattriya dance comes from which state?",
+     "options": [
+      "Manipur",
+      "Assam",
+      "Odisha",
+      "Kerala"
+     ],
+     "answer": 1,
+     "why": "Sattriya grew in the Vaishnava monasteries (sattras) of Assam."
+    },
+    {
+     "q": "Thang-Ta is a martial art of:",
+     "options": [
+      "Kerala",
+      "Punjab",
+      "Manipur",
+      "Tamil Nadu"
+     ],
+     "answer": 2,
+     "why": "Thang-Ta (sword and spear) is from Manipur."
+    }
+   ]
+  },
+  "c5": {
+   "recap": [
+    "Sangam literature: Tolkappiyam (grammar), Tirukkural (Thiruvalluvar), Silappatikaram and Manimekalai epics.",
+    "Kalhana's Rajatarangini is a history of Kashmir.",
+    "UNESCO intangible heritage from India includes Kumbh Mela, Yoga, Durga Puja in Kolkata, Garba of Gujarat.",
+    "GI tags protect regional products such as Darjeeling tea (India's first GI)."
+   ],
+   "asks": "Match a text to its author and language, and which items are on UNESCO's intangible list.",
+   "mains": {
+    "paper": "GS1",
+    "q": "How can India use its intangible heritage as soft power?",
+    "frame": [
+     "Define intangible heritage and UNESCO's list.",
+     "Examples: Yoga Day, Kumbh, festivals.",
+     "Benefits: tourism, diplomacy, livelihoods.",
+     "Conclude with documentation and support for practitioners."
+    ]
+   },
+   "quiz": [
+    {
+     "q": "Silappatikaram was written by:",
+     "options": [
+      "Thiruvalluvar",
+      "Ilango Adigal",
+      "Sattanar",
+      "Kamban"
+     ],
+     "answer": 1,
+     "why": "Ilango Adigal wrote it; Sattanar wrote Manimekalai."
+    },
+    {
+     "q": "India's first product to get a GI tag was:",
+     "options": [
+      "Basmati rice",
+      "Darjeeling tea",
+      "Mysore silk",
+      "Pochampally ikat"
+     ],
+     "answer": 1,
+     "why": "Darjeeling tea got the first GI tag in 2004-05."
+    }
+   ]
+  },
+  "c6": {
+   "recap": [
+    "Buddha: born at Lumbini, enlightened at Bodh Gaya, first sermon at Sarnath, died at Kushinagar.",
+    "Four Buddhist councils: Rajagriha, Vaishali, Pataliputra (Ashoka), Kashmir (Kanishka).",
+    "Mahavira was the 24th tirthankara; Rishabhanatha the first.",
+    "Jainism split into Digambara and Svetambara; the Svetambara canon was fixed at Vallabhi."
+   ],
+   "asks": "Councils with place, patron and chair; and the triratna of Jainism.",
+   "mains": {
+    "paper": "GS1",
+    "q": "Compare the teachings of Buddhism and Jainism.",
+    "frame": [
+     "Common ground: against ritual, for ahimsa, use of Pali and Prakrit.",
+     "Differences: middle path versus severe austerity; soul and karma.",
+     "Spread: royal patronage, monasteries.",
+     "Conclude on their impact on Indian ethics."
+    ]
+   },
+   "quiz": [
+    {
+     "q": "The Fourth Buddhist Council was held under:",
+     "options": [
+      "Ashoka",
+      "Kanishka",
+      "Kalashoka",
+      "Ajatashatru"
+     ],
+     "answer": 1,
+     "why": "Kanishka held it in Kashmir; Mahayana grew after it."
+    },
+    {
+     "q": "The first tirthankara of Jainism was:",
+     "options": [
+      "Parshvanatha",
+      "Mahavira",
+      "Rishabhanatha",
+      "Neminatha"
+     ],
+     "answer": 2,
+     "why": "Rishabhanatha is the first; Parshvanatha the 23rd; Mahavira the 24th."
+    }
+   ]
+  },
+  "c7": {
+   "recap": [
+    "Aryabhata said the Earth rotates on its axis; India's first satellite is named after him.",
+    "Brahmagupta gave rules for zero and negative numbers.",
+    "Sushruta Samhita describes surgery; Charaka Samhita is on medicine.",
+    "The Mehrauli Iron Pillar (Gupta age) has resisted rust for over 1,500 years."
+   ],
+   "asks": "Match a scholar to a text or discovery.",
+   "mains": {
+    "paper": "GS1",
+    "q": "Discuss the contribution of ancient India to mathematics and astronomy.",
+    "frame": [
+     "Decimal place value and zero.",
+     "Aryabhata, Brahmagupta, Bhaskara II.",
+     "Transmission to the Arab world and Europe.",
+     "Conclude on documenting and teaching this legacy."
+    ]
+   },
+   "quiz": [
+    {
+     "q": "The ancient text best known for describing surgical methods is the:",
+     "options": [
+      "Charaka Samhita",
+      "Sushruta Samhita",
+      "Ashtanga Hridaya",
+      "Aryabhatiya"
+     ],
+     "answer": 1,
+     "why": "The Sushruta Samhita describes surgery, including nose reconstruction; the Charaka Samhita covers internal medicine."
+    },
+    {
+     "q": "Lilavati, a mathematics text, was written by:",
+     "options": [
+      "Aryabhata",
+      "Varahamihira",
+      "Bhaskara II",
+      "Brahmagupta"
+     ],
+     "answer": 2,
+     "why": "Bhaskara II wrote Lilavati in the 12th century."
+    }
+   ]
+  },
+  "g1": {
+   "recap": [
+    "Earth's axis tilts about 23.5°, which causes seasons.",
+    "Perihelion (closest to the Sun) is in early January; aphelion in early July.",
+    "Layers: crust, mantle, outer core (liquid), inner core (solid); Moho and Gutenberg are boundaries.",
+    "S-waves cannot pass through liquid, which proves the outer core is liquid."
+   ],
+   "asks": "Seismic waves, Earth's layers, and dates of solstices and equinoxes.",
+   "mains": {
+    "paper": "GS1",
+    "q": "How do earthquake waves help us know the Earth's interior?",
+    "frame": [
+     "Explain P, S and surface waves.",
+     "Shadow zones and what they show.",
+     "Discontinuities: Conrad, Moho, Gutenberg, Lehmann.",
+     "Conclude on seismology as the main window inside Earth."
+    ]
+   },
+   "quiz": [
+    {
+     "q": "Which waves cannot travel through liquids?",
+     "options": [
+      "P-waves",
+      "S-waves",
+      "Love waves",
+      "Rayleigh waves"
+     ],
+     "answer": 1,
+     "why": "S-waves are shear waves and stop at the liquid outer core."
+    },
+    {
+     "q": "Earth is closest to the Sun (perihelion) around:",
+     "options": [
+      "3 January",
+      "21 March",
+      "4 July",
+      "23 September"
+     ],
+     "answer": 0,
+     "why": "Perihelion is in early January; aphelion in early July."
+    }
+   ]
+  },
+  "g2": {
+   "recap": [
+    "Plate tectonics: divergent, convergent and transform boundaries.",
+    "Fold mountains (Himalayas) form at convergent boundaries.",
+    "Rocks: igneous, sedimentary, metamorphic; the rock cycle links them.",
+    "Weathering breaks rock in place; erosion moves it."
+   ],
+   "asks": "Landforms made by rivers, wind, glaciers and waves, and types of plate boundary.",
+   "mains": {
+    "paper": "GS1",
+    "q": "Explain how plate tectonics accounts for earthquakes, volcanoes and mountains.",
+    "frame": [
+     "State the theory and the evidence.",
+     "Link each boundary type to its features.",
+     "Give Indian examples: Himalayas, Andaman arc.",
+     "Conclude on hazard mapping."
+    ]
+   },
+   "quiz": [
+    {
+     "q": "Marble is a metamorphic form of:",
+     "options": [
+      "Sandstone",
+      "Limestone",
+      "Shale",
+      "Granite"
+     ],
+     "answer": 1,
+     "why": "Limestone becomes marble under heat and pressure."
+    },
+    {
+     "q": "A mid-ocean ridge forms at which plate boundary?",
+     "options": [
+      "Convergent",
+      "Divergent",
+      "Transform",
+      "Subduction"
+     ],
+     "answer": 1,
+     "why": "Plates move apart at divergent boundaries and magma rises."
+    }
+   ]
+  },
+  "g3": {
+   "recap": [
+    "Troposphere holds most weather; ozone layer is in the stratosphere.",
+    "Coriolis force bends winds right in the north, left in the south.",
+    "Indian monsoon: land-sea heating, ITCZ shift, jet streams, Tibetan heating.",
+    "El Niño usually weakens India's monsoon; a positive Indian Ocean Dipole helps it."
+   ],
+   "asks": "Layers of the atmosphere, local winds, and what drives the monsoon.",
+   "mains": {
+    "paper": "GS1",
+    "q": "Discuss the factors that control the Indian monsoon.",
+    "frame": [
+     "Classical view: differential heating.",
+     "Modern view: ITCZ, jet streams, Tibet.",
+     "Ocean links: El Niño, IOD, MJO.",
+     "Conclude on forecasting and farm planning."
+    ]
+   },
+   "quiz": [
+    {
+     "q": "The ozone layer lies mainly in the:",
+     "options": [
+      "Troposphere",
+      "Stratosphere",
+      "Mesosphere",
+      "Thermosphere"
+     ],
+     "answer": 1,
+     "why": "Most ozone is 15 to 35 km up, in the stratosphere."
+    },
+    {
+     "q": "A positive Indian Ocean Dipole usually:",
+     "options": [
+      "Weakens India's monsoon",
+      "Helps India's monsoon",
+      "Has no effect",
+      "Causes winter rain only"
+     ],
+     "answer": 1,
+     "why": "Warmer western Indian Ocean waters favour more rain in India."
+    }
+   ]
+  },
+  "g4": {
+   "recap": [
+    "Ocean relief: continental shelf, slope, deep-sea plain, trenches (Mariana is deepest).",
+    "Salinity averages about 35 parts per thousand; among open seas it is highest in the Red Sea.",
+    "Spring tides at new and full moon; neap tides at quarter moons.",
+    "Warm currents flow along the east coasts of continents in low latitudes (Gulf Stream, Kuroshio); cold ones along the west coasts (Peru, Benguela, Canaries)."
+   ],
+   "asks": "Warm and cold currents, tides, and salinity patterns.",
+   "mains": {
+    "paper": "GS1",
+    "q": "How do ocean currents affect the climate of coastal regions?",
+    "frame": [
+     "Explain the drivers of currents.",
+     "Warm currents: mild winters (North Atlantic Drift).",
+     "Cold currents: deserts and fog (Peru, Benguela).",
+     "Conclude with fishing grounds where warm and cold currents meet."
+    ]
+   },
+   "quiz": [
+    {
+     "q": "Spring tides occur when:",
+     "options": [
+      "The Moon is at first quarter",
+      "The Sun, Moon and Earth are in line",
+      "The Moon is farthest from Earth",
+      "The Sun is overhead at the equator"
+     ],
+     "answer": 1,
+     "why": "At new and full moon the pulls of the Sun and Moon add up."
+    },
+    {
+     "q": "Which of these is a cold current?",
+     "options": [
+      "Gulf Stream",
+      "Kuroshio",
+      "Humboldt (Peru)",
+      "Brazil Current"
+     ],
+     "answer": 2,
+     "why": "The Peru (Humboldt) current is cold and flows north along South America."
+    }
+   ]
+  },
+  "g5": {
+   "recap": [
+    "Population density and growth vary with water, soil and jobs.",
+    "Weber's theory: industries locate to cut transport costs.",
+    "Major crops: rice and wheat staples; China and India are top producers of both.",
+    "Minerals: iron ore in Odisha and Jharkhand; coal in Jharkhand, Odisha and Chhattisgarh."
+   ],
+   "asks": "\"Largest producer of\" questions, and factors that locate industries.",
+   "mains": {
+    "paper": "GS1",
+    "q": "Explain the factors behind the location of iron and steel industries in India.",
+    "frame": [
+     "Raw materials: iron ore, coking coal, limestone.",
+     "Other factors: water, transport, markets.",
+     "Examples: Jamshedpur, Bhilai, Visakhapatnam.",
+     "Conclude on coastal plants and imports."
+    ]
+   },
+   "quiz": [
+    {
+     "q": "Weber's theory explains the location of:",
+     "options": [
+      "Cities",
+      "Industries",
+      "Crops",
+      "Forests"
+     ],
+     "answer": 1,
+     "why": "Alfred Weber's model places industries where transport costs are lowest."
+    },
+    {
+     "q": "Which state leads India in iron ore output?",
+     "options": [
+      "Karnataka",
+      "Odisha",
+      "Goa",
+      "Chhattisgarh"
+     ],
+     "answer": 1,
+     "why": "Odisha produces over half of India's iron ore."
+    }
+   ]
+  },
+  "g6": {
+   "recap": [
+    "Physical divisions: Himalayas, northern plains, peninsular plateau, coasts, islands, Thar.",
+    "Peninsular rivers: Narmada and Tapi flow west through rift valleys; others east to the Bay of Bengal.",
+    "Soils: alluvial (largest area), black (cotton), red, laterite.",
+    "Forests: tropical evergreen in the Western Ghats and north-east; deciduous are the most widespread."
+   ],
+   "asks": "Rivers and tributaries, soil types and crops, and passes in the Himalayas.",
+   "mains": {
+    "paper": "GS1",
+    "q": "Why do the Narmada and Tapi flow west while most peninsular rivers flow east?",
+    "frame": [
+     "Describe the general eastward tilt of the plateau.",
+     "Explain the rift valleys of the Narmada and Tapi.",
+     "Note the result: estuaries, not deltas.",
+     "Conclude on the uses of each type of mouth."
+    ]
+   },
+   "quiz": [
+    {
+     "q": "Which soil covers the largest area of India?",
+     "options": [
+      "Black",
+      "Red",
+      "Alluvial",
+      "Laterite"
+     ],
+     "answer": 2,
+     "why": "Alluvial soils cover about 40% of India's land."
+    },
+    {
+     "q": "Which river flows through a rift valley?",
+     "options": [
+      "Godavari",
+      "Krishna",
+      "Narmada",
+      "Mahanadi"
+     ],
+     "answer": 2,
+     "why": "The Narmada flows west through a rift between the Vindhyas and Satpuras."
+    }
+   ]
+  },
+  "g7": {
+   "recap": [
+    "Learn each state's capital, major rivers and neighbours.",
+    "Western Ghats run through six states; Palghat Gap links Kerala and Tamil Nadu.",
+    "Passes: Zoji La (Srinagar to Leh), Nathu La (Sikkim to Tibet), Shipki La (Himachal).",
+    "Islands: Andaman and Nicobar separated by the Ten Degree Channel."
+   ],
+   "asks": "Place questions: which state, which river, which order north to south.",
+   "mains": {
+    "paper": "GS1",
+    "q": "Discuss the strategic importance of India's island territories.",
+    "frame": [
+     "Location of Andaman and Nicobar and Lakshadweep.",
+     "Sea lanes: Malacca Strait, Nine Degree Channel.",
+     "Uses: naval bases, EEZ, tourism.",
+     "Conclude on balanced development and ecology."
+    ]
+   },
+   "quiz": [
+    {
+     "q": "The Ten Degree Channel separates:",
+     "options": [
+      "India and Sri Lanka",
+      "Andaman and Nicobar",
+      "Lakshadweep and Maldives",
+      "North and South Andaman"
+     ],
+     "answer": 1,
+     "why": "The Ten Degree Channel lies between Little Andaman and Car Nicobar."
+    },
+    {
+     "q": "Nathu La links Sikkim with:",
+     "options": [
+      "Nepal",
+      "Bhutan",
+      "Tibet (China)",
+      "Myanmar"
+     ],
+     "answer": 2,
+     "why": "Nathu La is a trade pass between Sikkim and Tibet."
+    }
+   ]
+  },
+  "g8": {
+   "recap": [
+    "Straits: Hormuz (Iran-Oman), Malacca (Malaysia-Indonesia), Bab-el-Mandeb (Yemen-Djibouti).",
+    "Landlocked seas: Caspian is the largest inland body of water.",
+    "Conflict zones and their neighbours come up from news.",
+    "The Equator passes through Kenya, Indonesia, Brazil, Ecuador and others."
+   ],
+   "asks": "Countries bordering a sea or strait, and places in recent news.",
+   "mains": {
+    "paper": "GS1",
+    "q": "Why are chokepoints like Hormuz and Bab-el-Mandeb important for India?",
+    "frame": [
+     "Locate the chokepoints.",
+     "India's dependence: oil, gas and trade routes.",
+     "Risks: conflict, piracy, attacks on ships.",
+     "Conclude with naval presence and diversified routes."
+    ]
+   },
+   "quiz": [
+    {
+     "q": "The Strait of Hormuz lies between Iran and:",
+     "options": [
+      "Saudi Arabia",
+      "Oman",
+      "UAE only",
+      "Qatar"
+     ],
+     "answer": 1,
+     "why": "Oman's Musandam peninsula lies on the strait's southern side."
+    },
+    {
+     "q": "Bab-el-Mandeb connects the Red Sea to the:",
+     "options": [
+      "Mediterranean",
+      "Gulf of Aden",
+      "Persian Gulf",
+      "Arabian Sea directly"
+     ],
+     "answer": 1,
+     "why": "It links the Red Sea with the Gulf of Aden."
+    }
+   ]
+  },
+  "e1": {
+   "recap": [
+    "GDP at market prices = GVA at basic prices + product taxes - product subsidies.",
+    "NSO's base year for national accounts is 2011-12; a revision to a newer base is under way.",
+    "Planning Commission (1950) was replaced by NITI Aayog on 1 January 2015.",
+    "1991 reforms: liberalisation, privatisation, globalisation after a balance of payments crisis."
+   ],
+   "asks": "GDP versus GNP versus NNP, plan models and goals, and features of the 1991 reforms.",
+   "mains": {
+    "paper": "GS3",
+    "q": "How did the 1991 reforms change the structure of India's economy?",
+    "frame": [
+     "Context: 1991 balance of payments crisis.",
+     "Reforms: delicensing, trade and tariff cuts, rupee devaluation, FDI opening.",
+     "Results: higher growth, services boom; weaker manufacturing and farm jobs.",
+     "Conclude with the reforms still needed: land, labour, factor markets."
+    ]
+   },
+   "quiz": [
+    {
+     "q": "NITI Aayog replaced the Planning Commission in:",
+     "options": [
+      "2004",
+      "2014",
+      "2015",
+      "2017"
+     ],
+     "answer": 2,
+     "why": "NITI Aayog was set up on 1 January 2015."
+    },
+    {
+     "q": "GDP at market prices equals GVA at basic prices plus:",
+     "options": [
+      "Depreciation",
+      "Net factor income from abroad",
+      "Product taxes minus product subsidies",
+      "Exports minus imports"
+     ],
+     "answer": 2,
+     "why": "Adding net product taxes to GVA gives GDP at market prices."
+    }
+   ]
+  },
+  "e2": {
+   "recap": [
+    "MSP is announced for 22 mandatory crops on the CACP's advice, plus a fair and remunerative price for sugarcane.",
+    "CACP is an attached office, not a statutory body.",
+    "PM-KISAN pays ₹6,000 a year in three instalments to landholding farmers.",
+    "Green Revolution (1960s) relied on high-yield seeds, irrigation and fertiliser, mostly wheat in Punjab and Haryana."
+   ],
+   "asks": "Who fixes MSP, what each farm scheme does, and buffer stock rules.",
+   "mains": {
+    "paper": "GS3",
+    "q": "Should MSP be made a legal guarantee? Discuss.",
+    "frame": [
+     "Explain MSP and procurement today.",
+     "For: income security, less distress sales.",
+     "Against: fiscal cost, crop distortion, WTO limits.",
+     "Conclude with options: price deficiency payments, better markets."
+    ]
+   },
+   "quiz": [
+    {
+     "q": "Who recommends MSP for crops?",
+     "options": [
+      "NITI Aayog",
+      "Food Corporation of India",
+      "Commission for Agricultural Costs and Prices",
+      "NABARD"
+     ],
+     "answer": 2,
+     "why": "The CACP recommends; the Cabinet Committee on Economic Affairs decides."
+    },
+    {
+     "q": "Under PM-KISAN, eligible farmers receive per year:",
+     "options": [
+      "₹2,000",
+      "₹6,000",
+      "₹10,000",
+      "₹12,000"
+     ],
+     "answer": 1,
+     "why": "It pays ₹6,000 a year in three instalments of ₹2,000."
+    }
+   ]
+  },
+  "e3": {
+   "recap": [
+    "IIP measures industrial output; base year 2011-12; eight core industries make up about 40% of IIP.",
+    "Refinery products have the largest weight among core industries.",
+    "MSME classification since 2020 uses both investment and turnover.",
+    "PLI schemes give incentives tied to extra output in 14 sectors."
+   ],
+   "asks": "Core industries and their weights, MSME limits, and what IIP measures.",
+   "mains": {
+    "paper": "GS3",
+    "q": "Why has manufacturing's share in India's GDP stayed low? Suggest remedies.",
+    "frame": [
+     "Fact: share stuck near 15 to 17%.",
+     "Causes: logistics, power, labour laws, credit, scale.",
+     "Policy steps: PLI, labour codes, industrial corridors.",
+     "Conclude with skills and export focus."
+    ]
+   },
+   "quiz": [
+    {
+     "q": "Which core industry has the largest weight in the Index of Eight Core Industries?",
+     "options": [
+      "Coal",
+      "Electricity",
+      "Refinery products",
+      "Steel"
+     ],
+     "answer": 2,
+     "why": "Refinery products weigh about 28%, followed by electricity at about 20%."
+    },
+    {
+     "q": "The Index of Industrial Production is released by:",
+     "options": [
+      "RBI",
+      "NSO (MoSPI)",
+      "Ministry of Commerce",
+      "NITI Aayog"
+     ],
+     "answer": 1,
+     "why": "The National Statistics Office under MoSPI publishes IIP monthly."
+    }
+   ]
+  },
+  "e4": {
+   "recap": [
+    "RBI targets CPI inflation of 4% with a band of 2 to 6%.",
+    "Monetary Policy Committee has six members; the Governor has a casting vote.",
+    "Demand-pull comes from excess demand; cost-push from rising input costs.",
+    "WPI has no services; CPI includes services and has a larger food weight."
+   ],
+   "asks": "CPI versus WPI, who releases each, and the inflation target framework.",
+   "mains": {
+    "paper": "GS3",
+    "q": "Is inflation targeting the right framework for India? Discuss.",
+    "frame": [
+     "Explain the 2016 framework and its target.",
+     "For: anchored expectations, credibility.",
+     "Against: food-led inflation is supply-driven; growth costs.",
+     "Conclude with coordination of monetary and supply-side policy."
+    ]
+   },
+   "quiz": [
+    {
+     "q": "RBI's inflation target is:",
+     "options": [
+      "2% ± 1%",
+      "4% ± 2%",
+      "5% ± 1%",
+      "6% ± 2%"
+     ],
+     "answer": 1,
+     "why": "The target is CPI inflation of 4% within a band of 2 to 6%."
+    },
+    {
+     "q": "Which index does NOT include services?",
+     "options": [
+      "CPI (Combined)",
+      "CPI (Industrial Workers)",
+      "WPI",
+      "GDP deflator"
+     ],
+     "answer": 2,
+     "why": "WPI covers goods only."
+    }
+   ]
+  },
+  "e5": {
+   "recap": [
+    "Repo rate is the RBI's main policy rate; the standing deposit facility is the floor of the corridor.",
+    "CRR is kept with the RBI as cash; SLR is held as liquid assets by banks.",
+    "M3 is broad money; M1 is narrow money.",
+    "Banks are regulated under the Banking Regulation Act, 1949; RBI was nationalised in 1949."
+   ],
+   "asks": "Effect of changing a policy tool, measures of money, and which body regulates what.",
+   "mains": {
+    "paper": "GS3",
+    "q": "How does monetary policy reach the real economy? Explain transmission and its limits.",
+    "frame": [
+     "Tools: repo, CRR, OMOs.",
+     "Channels: interest rates, credit, exchange rate.",
+     "Limits: slow bank lending rate changes, small savings rates, NPAs.",
+     "Conclude with external benchmark lending rates."
+    ]
+   },
+   "quiz": [
+    {
+     "q": "If the RBI raises the CRR, banks have:",
+     "options": [
+      "More money to lend",
+      "Less money to lend",
+      "No change in lending",
+      "Lower deposit rates"
+     ],
+     "answer": 1,
+     "why": "A higher CRR locks more deposits with the RBI, leaving less to lend."
+    },
+    {
+     "q": "Broad money in India is:",
+     "options": [
+      "M1",
+      "M2",
+      "M3",
+      "M4"
+     ],
+     "answer": 2,
+     "why": "M3 is broad money and the most used measure."
+    }
+   ]
+  },
+  "e6": {
+   "recap": [
+    "Fiscal deficit = total expenditure - (revenue receipts + non-debt capital receipts).",
+    "Primary deficit = fiscal deficit - interest payments.",
+    "FRBM Act, 2003 set fiscal discipline targets.",
+    "GST began 1 July 2017; the GST Council decides rates."
+   ],
+   "asks": "Types of deficit, direct versus indirect taxes, and FRBM targets.",
+   "mains": {
+    "paper": "GS3",
+    "q": "Discuss the case for fiscal consolidation in India after the pandemic.",
+    "frame": [
+     "State the deficit and debt levels.",
+     "Why consolidate: interest burden, crowding out, ratings.",
+     "How: tax buoyancy, subsidy reform, asset monetisation.",
+     "Conclude with protecting capital spending."
+    ]
+   },
+   "quiz": [
+    {
+     "q": "Primary deficit equals fiscal deficit minus:",
+     "options": [
+      "Revenue deficit",
+      "Interest payments",
+      "Capital receipts",
+      "Subsidies"
+     ],
+     "answer": 1,
+     "why": "Removing interest shows the deficit from current policy alone."
+    },
+    {
+     "q": "GST was rolled out in India on:",
+     "options": [
+      "1 April 2017",
+      "1 July 2017",
+      "1 April 2018",
+      "8 November 2016"
+     ],
+     "answer": 1,
+     "why": "GST came into force on 1 July 2017."
+    }
+   ]
+  },
+  "e7": {
+   "recap": [
+    "Balance of payments has the current account and the capital (and financial) account.",
+    "Current account includes trade in goods, services, remittances and income.",
+    "India is the world's largest recipient of remittances.",
+    "FDI is lasting control (10% or more of equity); FPI is portfolio investment below that."
+   ],
+   "asks": "What goes into each BoP account, and FDI versus FPI.",
+   "mains": {
+    "paper": "GS3",
+    "q": "Why does India run a persistent current account deficit and how can it be reduced?",
+    "frame": [
+     "Causes: oil and gold imports, electronics.",
+     "Offsets: services exports, remittances.",
+     "Remedies: export push, energy transition, local electronics.",
+     "Conclude on stable capital flows."
+    ]
+   },
+   "quiz": [
+    {
+     "q": "Remittances from Indians abroad are recorded in the:",
+     "options": [
+      "Capital account",
+      "Current account",
+      "Financial account",
+      "Forex reserves"
+     ],
+     "answer": 1,
+     "why": "Private transfers such as remittances are part of the current account."
+    },
+    {
+     "q": "An investment is usually treated as FDI when it is at least:",
+     "options": [
+      "5% of equity",
+      "10% of equity",
+      "26% of equity",
+      "51% of equity"
+     ],
+     "answer": 1,
+     "why": "Investment of 10% or more of a listed firm's equity counts as FDI."
+    }
+   ]
+  },
+  "e8": {
+   "recap": [
+    "SEBI was set up in 1988 and given statutory powers in 1992.",
+    "Primary market issues new securities; secondary market trades existing ones.",
+    "Sensex (BSE, 30 stocks) and Nifty 50 (NSE) are main indices.",
+    "T+1 settlement has been in place since January 2023."
+   ],
+   "asks": "Market instruments and terms, and SEBI's role.",
+   "mains": {
+    "paper": "GS3",
+    "q": "What is the role of SEBI in protecting investors?",
+    "frame": [
+     "Describe SEBI's statutory role.",
+     "Tools: disclosure rules, insider trading rules, enforcement.",
+     "Recent moves: T+1, F&O curbs for retail traders.",
+     "Conclude on investor education."
+    ]
+   },
+   "quiz": [
+    {
+     "q": "SEBI got statutory status in:",
+     "options": [
+      "1988",
+      "1992",
+      "1995",
+      "2002"
+     ],
+     "answer": 1,
+     "why": "It was set up in 1988 and became statutory under the SEBI Act, 1992."
+    },
+    {
+     "q": "The Sensex is based on how many stocks?",
+     "options": [
+      "30",
+      "50",
+      "100",
+      "500"
+     ],
+     "answer": 0,
+     "why": "Sensex tracks 30 large companies on the BSE."
+    }
+   ]
+  },
+  "e9": {
+   "recap": [
+    "Human Development Index is published by UNDP: health, education and income.",
+    "World Economic Outlook is from the IMF; Global Gender Gap from the WEF.",
+    "Multidimensional Poverty Index: UNDP with OPHI; NITI Aayog runs India's national MPI.",
+    "Gini coefficient measures inequality: 0 is equal, 1 is fully unequal."
+   ],
+   "asks": "Which body publishes which report or index.",
+   "mains": {
+    "paper": "GS3",
+    "q": "Why is GDP growth alone a poor measure of development?",
+    "frame": [
+     "Limits of GDP: distribution, unpaid work, environment.",
+     "Alternatives: HDI, MPI, green GDP.",
+     "India's mixed record on growth and human development.",
+     "Conclude with inclusive growth targets."
+    ]
+   },
+   "quiz": [
+    {
+     "q": "The Human Development Report is published by:",
+     "options": [
+      "World Bank",
+      "IMF",
+      "UNDP",
+      "WEF"
+     ],
+     "answer": 2,
+     "why": "UNDP has published it since 1990."
+    },
+    {
+     "q": "The Global Gender Gap Report is published by:",
+     "options": [
+      "UN Women",
+      "World Economic Forum",
+      "UNDP",
+      "OECD"
+     ],
+     "answer": 1,
+     "why": "The WEF publishes it every year."
+    }
+   ]
+  },
+  "v1": {
+   "recap": [
+    "Energy flows one way; about 10% passes up each trophic level (Lindeman's rule).",
+    "Producers, consumers and decomposers make up the biotic part.",
+    "Ecological succession starts with pioneer species and ends in a climax community.",
+    "An ecotone is a transition zone, often with more species (edge effect)."
+   ],
+   "asks": "Food chains, pyramids, the 10% rule, and terms such as ecotone and niche.",
+   "mains": {
+    "paper": "GS3",
+    "q": "Explain how energy flow and nutrient cycling sustain an ecosystem.",
+    "frame": [
+     "Define both processes.",
+     "Energy: trophic levels, 10% rule, pyramids.",
+     "Nutrients: carbon, nitrogen cycles, decomposers.",
+     "Conclude with how human activity disrupts them."
+    ]
+   },
+   "quiz": [
+    {
+     "q": "Which pyramid is always upright?",
+     "options": [
+      "Pyramid of numbers",
+      "Pyramid of biomass",
+      "Pyramid of energy",
+      "All of them"
+     ],
+     "answer": 2,
+     "why": "Energy is lost at each level, so its pyramid can never be inverted."
+    },
+    {
+     "q": "The edge effect is seen in a(n):",
+     "options": [
+      "Niche",
+      "Ecotone",
+      "Biome",
+      "Habitat"
+     ],
+     "answer": 1,
+     "why": "Ecotones often have more species than the communities on either side."
+    }
+   ]
+  },
+  "v2": {
+   "recap": [
+    "India has four of the world's 36 biodiversity hotspots: Himalaya, Indo-Burma, Western Ghats-Sri Lanka, Sundaland (Nicobar).",
+    "In situ conservation is in natural habitats; ex situ in zoos and seed banks.",
+    "Biological Diversity Act, 2002 set up the National Biodiversity Authority (Chennai).",
+    "Endemic species are found only in one region."
+   ],
+   "asks": "Hotspots in India, in situ versus ex situ, and the biodiversity law.",
+   "mains": {
+    "paper": "GS3",
+    "q": "What threatens India's biodiversity and how can it be protected?",
+    "frame": [
+     "Threats: habitat loss, invasive species, pollution, climate change.",
+     "Laws and bodies: WPA, BD Act, NBA.",
+     "Community roles: biodiversity management committees, sacred groves.",
+     "Conclude with the Kunming-Montreal framework's 30 by 30 goal."
+    ]
+   },
+   "quiz": [
+    {
+     "q": "How many of the world's biodiversity hotspots are partly in India?",
+     "options": [
+      "Two",
+      "Three",
+      "Four",
+      "Five"
+     ],
+     "answer": 2,
+     "why": "Himalaya, Indo-Burma, Western Ghats-Sri Lanka and Sundaland."
+    },
+    {
+     "q": "The National Biodiversity Authority is based in:",
+     "options": [
+      "New Delhi",
+      "Dehradun",
+      "Chennai",
+      "Kolkata"
+     ],
+     "answer": 2,
+     "why": "The NBA was set up in Chennai in 2003."
+    }
+   ]
+  },
+  "v3": {
+   "recap": [
+    "Excess urea causes soil imbalance and nitrate runoff; neem-coated urea slows release.",
+    "Stubble burning in Punjab and Haryana adds to winter smog.",
+    "Zero budget natural farming and organic farming cut chemical use.",
+    "Soil Health Card scheme tests soil and advises on nutrients."
+   ],
+   "asks": "Farm practices and their effects, and schemes like the Soil Health Card.",
+   "mains": {
+    "paper": "GS3",
+    "q": "How can India make its agriculture more sustainable?",
+    "frame": [
+     "Problems: groundwater, fertiliser imbalance, residue burning.",
+     "Solutions: micro-irrigation, crop diversification, natural farming.",
+     "Policy: shift subsidies to outcomes.",
+     "Conclude with farmer incomes and climate goals together."
+    ]
+   },
+   "quiz": [
+    {
+     "q": "Neem-coated urea is promoted mainly to:",
+     "options": [
+      "Make urea cheaper",
+      "Slow nitrogen release and curb diversion",
+      "Add potassium",
+      "Kill pests"
+     ],
+     "answer": 1,
+     "why": "Neem coating slows release and stops diversion to industry."
+    },
+    {
+     "q": "The Soil Health Card advises farmers on:",
+     "options": [
+      "Crop insurance",
+      "Nutrient and fertiliser use",
+      "Market prices",
+      "Seed prices"
+     ],
+     "answer": 1,
+     "why": "It gives soil test results and nutrient recommendations."
+    }
+   ]
+  },
+  "v4": {
+   "recap": [
+    "PM2.5 and PM10 are particles under 2.5 and 10 micrometres.",
+    "National Air Quality Index covers eight pollutants.",
+    "BOD measures organic pollution in water: higher BOD means dirtier water.",
+    "Plastic Waste Management rules banned some single-use plastics from 1 July 2022."
+   ],
+   "asks": "Pollutants and their sources, BOD and COD, and pollution rules.",
+   "mains": {
+    "paper": "GS3",
+    "q": "Why does air pollution in north India peak in winter? Suggest solutions.",
+    "frame": [
+     "Causes: inversion, low wind, stubble burning, vehicles, dust.",
+     "Health and economic costs.",
+     "Measures: NCAP, GRAP, clean fuels.",
+     "Conclude with an airshed approach across states."
+    ]
+   },
+   "quiz": [
+    {
+     "q": "A high BOD in a river shows:",
+     "options": [
+      "Clean water",
+      "Much organic pollution",
+      "High salinity",
+      "Low temperature"
+     ],
+     "answer": 1,
+     "why": "Microbes use more oxygen to break down more organic waste."
+    },
+    {
+     "q": "The National Air Quality Index covers how many pollutants?",
+     "options": [
+      "Five",
+      "Six",
+      "Eight",
+      "Ten"
+     ],
+     "answer": 2,
+     "why": "It covers eight: PM10, PM2.5, NO2, SO2, CO, O3, NH3 and lead."
+    }
+   ]
+  },
+  "v5": {
+   "recap": [
+    "Main greenhouse gases: CO2, methane, nitrous oxide, fluorinated gases.",
+    "Paris Agreement (2015): keep warming well below 2°C, aim for 1.5°C.",
+    "India's targets: net zero by 2070; 50% of power capacity from non-fossil sources by 2030.",
+    "NAPCC has eight national missions, including solar and enhanced energy efficiency."
+   ],
+   "asks": "Gases and sources, UNFCCC milestones, and India's NDC targets.",
+   "mains": {
+    "paper": "GS3",
+    "q": "Discuss India's climate commitments and the challenges of meeting them.",
+    "frame": [
+     "List targets: NDC, net zero 2070.",
+     "Progress: solar growth, ethanol, efficiency.",
+     "Challenges: coal, finance, technology, just transition.",
+     "Conclude with common but differentiated responsibilities."
+    ]
+   },
+   "quiz": [
+    {
+     "q": "India's net zero target year is:",
+     "options": [
+      "2050",
+      "2060",
+      "2070",
+      "2080"
+     ],
+     "answer": 2,
+     "why": "India announced net zero by 2070 at COP26 in Glasgow."
+    },
+    {
+     "q": "How many national missions are under the NAPCC?",
+     "options": [
+      "Six",
+      "Eight",
+      "Ten",
+      "Twelve"
+     ],
+     "answer": 1,
+     "why": "NAPCC (2008) has eight missions."
+    }
+   ]
+  },
+  "v6": {
+   "recap": [
+    "Ramsar (1971): wetlands. CITES (1973): trade in wild species. CMS (1979): migratory species.",
+    "Montreal Protocol (1987): ozone; Kigali Amendment (2016) phases down HFCs.",
+    "Environment (Protection) Act, 1986 was passed after the Bhopal gas leak.",
+    "National Green Tribunal was set up in 2010."
+   ],
+   "asks": "Convention year and focus, and which laws and bodies do what.",
+   "mains": {
+    "paper": "GS3",
+    "q": "Why is the Montreal Protocol called the most successful environmental treaty?",
+    "frame": [
+     "Describe its aim and universal ratification.",
+     "Results: ozone layer recovering.",
+     "Kigali Amendment and climate benefits.",
+     "Conclude with lessons for climate treaties."
+    ]
+   },
+   "quiz": [
+    {
+     "q": "The Kigali Amendment phases down:",
+     "options": [
+      "CFCs",
+      "HFCs",
+      "Methane",
+      "Mercury"
+     ],
+     "answer": 1,
+     "why": "Kigali (2016) phases down HFCs, which are strong greenhouse gases."
+    },
+    {
+     "q": "The National Green Tribunal was set up in:",
+     "options": [
+      "1986",
+      "2002",
+      "2010",
+      "2014"
+     ],
+     "answer": 2,
+     "why": "It was set up under the NGT Act, 2010."
+    }
+   ]
+  },
+  "v7": {
+   "recap": [
+    "Wildlife (Protection) Act, 1972 provides for national parks and sanctuaries.",
+    "Project Tiger began in 1973; tiger reserves are notified under the WPA.",
+    "Biosphere reserves follow UNESCO's Man and Biosphere programme: core, buffer, transition zones.",
+    "Ramsar sites: India has the most in South Asia."
+   ],
+   "asks": "National park versus sanctuary rules, and a park's state or river.",
+   "mains": {
+    "paper": "GS3",
+    "q": "Should people living in protected areas be relocated? Discuss.",
+    "frame": [
+     "Conservation case for inviolate areas.",
+     "Rights case: Forest Rights Act, 2006.",
+     "Models: community reserves, eco-development.",
+     "Conclude with consent-based, fairly compensated choices."
+    ]
+   },
+   "quiz": [
+    {
+     "q": "Which zone of a biosphere reserve allows no human activity?",
+     "options": [
+      "Core",
+      "Buffer",
+      "Transition",
+      "All"
+     ],
+     "answer": 0,
+     "why": "The core is strictly protected; limited activity is allowed in the buffer."
+    },
+    {
+     "q": "Project Tiger was launched in:",
+     "options": [
+      "1972",
+      "1973",
+      "1980",
+      "1992"
+     ],
+     "answer": 1,
+     "why": "It started on 1 April 1973."
+    }
+   ]
+  },
+  "v8": {
+   "recap": [
+    "IUCN categories run from Least Concern to Extinct; Critically Endangered is highest threatened level.",
+    "Great Indian Bustard is Critically Endangered; found mainly in Rajasthan.",
+    "Gangetic dolphin is India's national aquatic animal.",
+    "Schedules of the WPA were cut to four in the 2022 amendment."
+   ],
+   "asks": "IUCN status, where an animal lives, and which WPA Schedule protects it.",
+   "mains": {
+    "paper": "GS3",
+    "q": "What does the Great Indian Bustard's decline show about conservation priorities?",
+    "frame": [
+     "Status and range.",
+     "Threats: power lines, grassland loss.",
+     "Steps: captive breeding, undergrounding lines.",
+     "Conclude on valuing grasslands as ecosystems."
+    ]
+   },
+   "quiz": [
+    {
+     "q": "India's national aquatic animal is the:",
+     "options": [
+      "Olive Ridley turtle",
+      "Gangetic river dolphin",
+      "Dugong",
+      "Gharial"
+     ],
+     "answer": 1,
+     "why": "The Gangetic dolphin was declared the national aquatic animal in 2009."
+    },
+    {
+     "q": "After the 2022 amendment, the Wildlife (Protection) Act has how many Schedules?",
+     "options": [
+      "Four",
+      "Five",
+      "Six",
+      "Seven"
+     ],
+     "answer": 0,
+     "why": "The 2022 amendment cut the Schedules from six to four."
+    }
+   ]
+  },
+  "t1": {
+   "recap": [
+    "Central dogma: DNA → RNA → protein.",
+    "CRISPR-Cas9 edits genes at a chosen site; Nobel to Charpentier and Doudna, 2020.",
+    "GM crops: Bt cotton is the only GM crop in commercial cultivation in India; the GEAC is the regulator.",
+    "Induced pluripotent stem cells are made by reprogramming adult cells."
+   ],
+   "asks": "What a technique does and where it is used, and who approves GM crops.",
+   "mains": {
+    "paper": "GS3",
+    "q": "Discuss the benefits and ethical concerns of gene editing.",
+    "frame": [
+     "Explain CRISPR simply.",
+     "Benefits: sickle cell therapy, hardy crops, disease models.",
+     "Concerns: germline edits, off-target effects, equity.",
+     "Conclude with clear rules that tell gene editing apart from transgenic GM."
+    ]
+   },
+   "quiz": [
+    {
+     "q": "Which body approves GM crops for release in India?",
+     "options": [
+      "ICAR",
+      "GEAC",
+      "FSSAI",
+      "DBT"
+     ],
+     "answer": 1,
+     "why": "The Genetic Engineering Appraisal Committee under the Environment Ministry approves GM crops."
+    },
+    {
+     "q": "In RNA, which base replaces thymine?",
+     "options": [
+      "Adenine",
+      "Guanine",
+      "Cytosine",
+      "Uracil"
+     ],
+     "answer": 3,
+     "why": "RNA uses uracil in place of thymine."
+    }
+   ]
+  },
+  "t2": {
+   "recap": [
+    "Antibiotics work on bacteria, not viruses.",
+    "mRNA vaccines teach cells to make a harmless viral protein that trains immunity.",
+    "India was certified polio-free in 2014.",
+    "Mission Indradhanush (2014) widens routine immunisation."
+   ],
+   "asks": "Which disease is caused by which pathogen, and how vaccines and antibiotics work.",
+   "mains": {
+    "paper": "GS3",
+    "q": "Why is antimicrobial resistance called a silent pandemic? Suggest steps for India.",
+    "frame": [
+     "Define AMR and its causes.",
+     "India's risk: over-the-counter antibiotics, poultry use, poor sanitation.",
+     "Steps: Kerala's AMR plan, Red Line campaign, surveillance.",
+     "Conclude with One Health."
+    ]
+   },
+   "quiz": [
+    {
+     "q": "Which disease is caused by a protozoan?",
+     "options": [
+      "Tuberculosis",
+      "Malaria",
+      "Dengue",
+      "Cholera"
+     ],
+     "answer": 1,
+     "why": "Malaria is caused by Plasmodium, a protozoan."
+    },
+    {
+     "q": "India was certified polio-free by the WHO in:",
+     "options": [
+      "2011",
+      "2012",
+      "2014",
+      "2016"
+     ],
+     "answer": 2,
+     "why": "The last case was in January 2011; certification came in March 2014."
+    }
+   ]
+  },
+  "t3": {
+   "recap": [
+    "AI learns patterns from data; generative AI makes new text, images or code.",
+    "Blockchain is a tamper-resistant shared ledger.",
+    "Quantum computers use qubits; the National Quantum Mission was approved in 2023.",
+    "Semiconductor fabs need huge capital; India Semiconductor Mission supports them."
+   ],
+   "asks": "What a technology is and an Indian use or mission linked to it.",
+   "mains": {
+    "paper": "GS3",
+    "q": "How should India govern artificial intelligence?",
+    "frame": [
+     "Opportunities: health, farming, governance.",
+     "Risks: bias, deepfakes, jobs, privacy.",
+     "Tools: DPDP Act, IndiaAI Mission, standards.",
+     "Conclude with a risk-based, pro-innovation approach."
+    ]
+   },
+   "quiz": [
+    {
+     "q": "Superposition and entanglement are features of:",
+     "options": [
+      "Blockchain",
+      "Quantum computing",
+      "5G",
+      "Li-Fi"
+     ],
+     "answer": 1,
+     "why": "Qubits can be in superposition and become entangled."
+    },
+    {
+     "q": "Li-Fi transmits data using:",
+     "options": [
+      "Radio waves",
+      "Visible light",
+      "Sound",
+      "Microwaves"
+     ],
+     "answer": 1,
+     "why": "Li-Fi uses fast flickering LED light."
+    }
+   ]
+  },
+  "t4": {
+   "recap": [
+    "Geostationary orbit is about 35,786 km up, with a 24-hour period.",
+    "PSLV launches to polar and sun-synchronous orbits; LVM3 lifts heavy loads and is meant for Gaganyaan.",
+    "Chandrayaan-3 landed near the lunar south pole on 23 August 2023 (National Space Day).",
+    "Aditya-L1 studies the Sun from the L1 point, about 1.5 million km from Earth."
+   ],
+   "asks": "Orbit types and uses, launch vehicles, and India's missions in order.",
+   "mains": {
+    "paper": "GS3",
+    "q": "How can private players change India's space sector?",
+    "frame": [
+     "Reforms: IN-SPACe, NSIL, Space Policy 2023, FDI rules.",
+     "Gains: launch services, satellite internet, start-ups.",
+     "Challenges: funding, liability law, spectrum.",
+     "Conclude with a space activities law."
+    ]
+   },
+   "quiz": [
+    {
+     "q": "Aditya-L1 is placed near:",
+     "options": [
+      "The Moon",
+      "Lagrange point L1",
+      "Geostationary orbit",
+      "Mars"
+     ],
+     "answer": 1,
+     "why": "It orbits the L1 point between Earth and the Sun."
+    },
+    {
+     "q": "National Space Day in India is on:",
+     "options": [
+      "15 August",
+      "23 August",
+      "12 April",
+      "1 October"
+     ],
+     "answer": 1,
+     "why": "It marks Chandrayaan-3's landing on 23 August 2023."
+    }
+   ]
+  },
+  "t5": {
+   "recap": [
+    "Three-stage programme: PHWRs, fast breeders, thorium reactors.",
+    "Nuclear doctrine (2003): no first use, credible minimum deterrence, civilian control.",
+    "Agni-V tested with MIRV in 2024 (Mission Divyastra).",
+    "BrahMos is a supersonic cruise missile made with Russia."
+   ],
+   "asks": "Missile types, the three stages, and the nuclear doctrine.",
+   "mains": {
+    "paper": "GS3",
+    "q": "Why is thorium central to India's long-term energy security?",
+    "frame": [
+     "India's large thorium reserves.",
+     "Explain the three-stage path.",
+     "Progress and delays at the PFBR.",
+     "Conclude with small modular reactors and private roles."
+    ]
+   },
+   "quiz": [
+    {
+     "q": "India's nuclear doctrine is based on:",
+     "options": [
+      "First use",
+      "No first use",
+      "Launch on warning",
+      "Flexible response"
+     ],
+     "answer": 1,
+     "why": "The 2003 doctrine adopts no first use and credible minimum deterrence."
+    },
+    {
+     "q": "The second stage of India's nuclear programme uses:",
+     "options": [
+      "Pressurised heavy-water reactors",
+      "Fast breeder reactors",
+      "Thorium reactors",
+      "Fusion reactors"
+     ],
+     "answer": 1,
+     "why": "Fast breeders burn plutonium from stage one and breed more fuel."
+    }
+   ]
+  },
+  "t6": {
+   "recap": [
+    "Rayleigh scattering makes the sky blue.",
+    "Total internal reflection makes diamonds sparkle and makes optical fibres work.",
+    "Hard water has calcium and magnesium salts; washing soda removes permanent hardness.",
+    "Vitamin D deficiency causes rickets; vitamin C deficiency causes scurvy."
+   ],
+   "asks": "\"Why does it happen\" questions on light, sound, heat and the body.",
+   "mains": {
+    "paper": "GS3",
+    "q": "How can scientific temper be built among citizens?",
+    "frame": [
+     "Article 51A(h) duty.",
+     "Barriers: rote learning, misinformation.",
+     "Steps: hands-on science, science communication, local languages.",
+     "Conclude on its role in democracy."
+    ]
+   },
+   "quiz": [
+    {
+     "q": "Optical fibres work on the principle of:",
+     "options": [
+      "Refraction only",
+      "Total internal reflection",
+      "Diffraction",
+      "Dispersion"
+     ],
+     "answer": 1,
+     "why": "Light stays in the fibre by total internal reflection."
+    },
+    {
+     "q": "Lack of vitamin C causes:",
+     "options": [
+      "Rickets",
+      "Scurvy",
+      "Beriberi",
+      "Night blindness"
+     ],
+     "answer": 1,
+     "why": "Scurvy comes from too little vitamin C."
+    }
+   ]
+  },
+  "i1": {
+   "recap": [
+    "G20 includes the EU and, since India's 2023 presidency, the African Union.",
+    "BRICS New Development Bank is in Shanghai.",
+    "SCO's RATS (anti-terror body) is in Tashkent.",
+    "Quad has no secretariat; IORA, BIMSTEC and BBIN are regional formats with India."
+   ],
+   "asks": "Members, headquarters and India's role in each grouping.",
+   "mains": {
+    "paper": "GS2",
+    "q": "How does India balance its membership of both the Quad and the SCO?",
+    "frame": [
+     "Explain strategic autonomy.",
+     "Quad: Indo-Pacific, tech, maritime.",
+     "SCO: Central Asia, counter-terror, energy.",
+     "Conclude with multi-alignment as policy."
+    ]
+   },
+   "quiz": [
+    {
+     "q": "The headquarters of the New Development Bank is in:",
+     "options": [
+      "New Delhi",
+      "Shanghai",
+      "Moscow",
+      "Johannesburg"
+     ],
+     "answer": 1,
+     "why": "The BRICS bank is in Shanghai."
+    },
+    {
+     "q": "Which grouping has no permanent secretariat?",
+     "options": [
+      "SCO",
+      "BIMSTEC",
+      "Quad",
+      "ASEAN"
+     ],
+     "answer": 2,
+     "why": "The Quad is a dialogue with no secretariat."
+    }
+   ]
+  },
+  "i2": {
+   "recap": [
+    "Chabahar port in Iran gives India a route to Afghanistan and Central Asia.",
+    "Kaladan project links Kolkata to Mizoram via Sittwe port in Myanmar.",
+    "Neighbourhood First and Act East guide India's regional policy.",
+    "IMEC was announced at the G20 summit in New Delhi in 2023."
+   ],
+   "asks": "Projects and the countries they link, and agreements in the news.",
+   "mains": {
+    "paper": "GS2",
+    "q": "Assess India's Neighbourhood First policy.",
+    "frame": [
+     "Aims: connectivity, trade, security.",
+     "Successes: Bangladesh land boundary deal, power trade with Nepal and Bhutan.",
+     "Challenges: China's reach, political changes in neighbours.",
+     "Conclude with people-to-people ties and timely project delivery."
+    ]
+   },
+   "quiz": [
+    {
+     "q": "The Kaladan Multi-Modal project connects India with:",
+     "options": [
+      "Bangladesh",
+      "Myanmar",
+      "Nepal",
+      "Bhutan"
+     ],
+     "answer": 1,
+     "why": "It uses Sittwe port and the Kaladan river in Myanmar."
+    },
+    {
+     "q": "Chabahar port is in:",
+     "options": [
+      "Pakistan",
+      "Iran",
+      "Oman",
+      "Afghanistan"
+     ],
+     "answer": 1,
+     "why": "Chabahar is on Iran's south-east coast."
+    }
+   ]
+  }
+ }
+}

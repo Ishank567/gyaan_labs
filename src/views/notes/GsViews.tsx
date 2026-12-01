@@ -1,11 +1,13 @@
 import Link from "next/link";
 import "@/styles/notes.css";
 import "@/styles/notes-gs.css";
-import { GS, gsSubject } from "@/lib/notes";
+import { GS, GS_PYQ, GS_STUDY, gsSubject, pyqCount } from "@/lib/notes";
 import { QUESTIONS } from "@/lib/content/bundled";
 import { Cover } from "@/components/Art";
 import { StudyToggle } from "@/components/notes/Toggles";
 import { GsEnhancer } from "@/components/notes/GsEnhancer";
+import { ReadingTools } from "@/components/notes/ReadingTools";
+import { PyqThemes, StudyMains, StudyQuiz, StudyRecap } from "./GsStudy";
 import { Crumbs } from "./Crumbs";
 
 /* UPSC GS notes, rendered on the server (or at build time for the Android app).
@@ -107,13 +109,19 @@ export function GsSubjectView({ slug }: { slug: string }) {
                 <span><i className="n-dot n-High" />High PYQ weight</span><span><i className="n-dot n-Medium" />Medium</span><span><i className="n-dot n-Low" />Low</span>
               </div>
               {s.trend && <div dangerouslySetInnerHTML={html(s.trend)} style={{ display: "contents" }} />}
+              <PyqThemes subject={s.id} themes={GS_PYQ.subjects[s.id] ?? []} years={GS_PYQ.years} source={GS_PYQ.source} />
             </section>
-            {s.topics.map((t) => (
+            <ReadingTools rootId="nb-gs" revNote="Quick revision: recap, traps, memory hooks and quizzes only." />
+            {s.topics.map((t) => {
+              const st = GS_STUDY.topics[t.id];
+              const pyq = pyqCount(s.id, t.id);
+              return (
               <article className="n-topic" id={t.id} key={t.id} aria-labelledby={`${t.id}-h`}>
                 <div className="n-thead">
                   <span className="n-num" aria-hidden="true">{t.num}</span>
                   <h2 id={`${t.id}-h`}>{t.title}</h2>
                   <span className={`n-pill n-${t.weight}`}>{t.weight} PYQ weight</span>
+                  {pyq > 0 && <span className="n-pill n-pyqpill" title={`Prelims questions on this topic's themes, ${GS_PYQ.years}`}>{pyq} Qs since 2008</span>}
                   <div className="n-acts">
                     <StudyToggle subject={s.name} topic={t.syllabusTopic} />
                     {practised.has(t.syllabusTopic) && (
@@ -121,9 +129,13 @@ export function GsSubjectView({ slug }: { slug: string }) {
                     )}
                   </div>
                 </div>
+                {st && <StudyRecap id={t.id} s={st} />}
                 <div className="n-tbody" dangerouslySetInnerHTML={html(t.html)} />
+                {st && <StudyMains s={st} />}
+                {st && <StudyQuiz id={t.id} title={t.title} s={st} />}
               </article>
-            ))}
+              );
+            })}
             {s.extras.map((h, k) => <div key={k} dangerouslySetInnerHTML={html(h)} style={{ display: "contents" }} />)}
             <nav className="n-pager" aria-label="More subjects">
               {prev ? <Link href={`/notes/gs/${prev.id}`}><small>Previous</small>{prev.name}</Link> : <Link href="/notes/gs"><small>Back to</small>Overview</Link>}
@@ -132,6 +144,7 @@ export function GsSubjectView({ slug }: { slug: string }) {
           </div>
         </div>
         <p className="n-note-src" dangerouslySetInnerHTML={html(GS.source)} />
+        <p className="n-note-src">{GS_STUDY.source}</p>
       </div>
       <GsEnhancer rootId="nb-gs" />
     </div>

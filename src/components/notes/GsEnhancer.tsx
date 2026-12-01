@@ -227,6 +227,31 @@ export function GsEnhancer({ rootId }: { rootId: string }) {
       cleanups.push(onView(box, () => anime({ targets: items, opacity: [0, 1], translateX: [-16, 0], delay: anime.stagger(70), duration: 600, easing: "easeOutCubic", complete: () => items.forEach((x) => (x.style.transform = "")) })));
     });
 
+    /* Most-asked theme bars grow from zero */
+    $$(".n-pyq", root).forEach((box) => {
+      const bars = $$(".n-pyqbar i", box);
+      bars.forEach((b) => { b.style.transform = "scaleX(0)"; touched.push(b); });
+      cleanups.push(onView(box, () => anime({ targets: bars, scaleX: [0, 1], delay: anime.stagger(60, { start: 100 }), duration: 900, easing: "easeOutExpo" })));
+    });
+
+    /* Recap lines pop in one after another */
+    $$(".n-recap", root).forEach((rc) => {
+      const items = $$("li", rc);
+      items.forEach((x) => { x.style.opacity = "0"; touched.push(x); });
+      cleanups.push(onView(rc, () => anime({ targets: items, opacity: [0, 1], translateY: [10, 0], delay: anime.stagger(70, { start: 120 }), duration: 550, easing: "easeOutCubic", complete: () => items.forEach((x) => (x.style.transform = "")) })));
+    });
+
+    /* Mains answer frame: steps slide in when the frame is opened */
+    const onToggle = (e: Event) => {
+      const d = e.target as HTMLElement;
+      if (!(d instanceof HTMLDetailsElement) || !d.open || !d.matches("details.n-mains")) return;
+      const steps = $$(".n-frame li", d);
+      anime.remove(steps);
+      anime({ targets: steps, opacity: [0, 1], translateX: [-12, 0], delay: anime.stagger(80), duration: 450, easing: "easeOutCubic", complete: () => steps.forEach((x) => (x.style.transform = "")) });
+    };
+    root.addEventListener("toggle", onToggle, true);
+    cleanups.push(() => root.removeEventListener("toggle", onToggle, true));
+
     return () => {
       cleanups.forEach((c) => c());
       touched.forEach((el) => { anime.remove(el); el.style.transform = ""; el.style.opacity = ""; el.style.strokeDasharray = ""; el.style.strokeDashoffset = ""; });
