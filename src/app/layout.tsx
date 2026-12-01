@@ -8,6 +8,7 @@ import { PageEnter } from "@/components/PageEnter";
 import { MotionEffects } from "@/components/MotionEffects";
 import { AppChrome } from "@/components/AppChrome";
 import { ProgressProvider } from "@/lib/progress/provider";
+import { WebExamProvider } from "@/lib/exam/web";
 import { currentExam } from "@/lib/exam-cookie";
 import { SITE_URL } from "@/lib/supabase/env";
 
@@ -66,7 +67,8 @@ export default async function RootLayout({ children }: { children: React.ReactNo
       <body>
         <a className="skip" href="#main">Skip to content</a>
         <ProgressProvider>
-          <Header exam={exam} />
+          <WebExamProvider exam={exam}>
+          <Header />
           <main className="wrap" id="main" tabIndex={-1}>
             <PageEnter>{children}</PageEnter>
           </main>
@@ -84,6 +86,7 @@ export default async function RootLayout({ children }: { children: React.ReactNo
           <Intro />
           <MotionEffects />
           <AppChrome />
+          </WebExamProvider>
         </ProgressProvider>
         {process.env.VERCEL && <Analytics />}
       </body>

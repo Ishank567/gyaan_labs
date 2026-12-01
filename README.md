@@ -80,7 +80,14 @@ tests/, e2e/        Vitest and Playwright suites
 
 ## Android app
 
-The site is an installable PWA (manifest, maskable icon, offline shell). To publish on Google Play, wrap it as a Trusted Web Activity with [Bubblewrap](https://github.com/GoogleChromeLabs/bubblewrap) once the domain is live; that needs a Play Console developer account.
+`android/` is a Capacitor project that wraps an **offline build** of the app: all screens, bundled questions and progress stored on the phone, no server needed.
+
+- `npm run build:mobile` makes the static bundle in `out/` (only `*.mobile.tsx` route files are used in that build).
+- `npx cap sync android` copies it into the Android project; open `android/` in Android Studio to run it on a device.
+- GitHub Actions (`.github/workflows/android.yml`) builds the APK on pull requests that touch the app and, when you push a tag such as `v1.0.1`, publishes it as a GitHub release.
+- Bump `versionCode` and `versionName` in `android/app/build.gradle` for each release.
+
+The release APK is signed with a throwaway debug key, which is fine for testing and sideloading. For Google Play you need a Play Console account, an upload keystore (store it as GitHub secrets, never in the repo) and an `.aab` from `./gradlew bundleRelease`. Choose the final `appId` in `capacitor.config.ts` before the first Play upload; it cannot change afterwards.
 
 ## Before launch
 

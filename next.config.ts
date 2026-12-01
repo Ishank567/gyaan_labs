@@ -8,7 +8,19 @@ const securityHeaders = [
   { key: "Strict-Transport-Security", value: "max-age=63072000; includeSubDomains; preload" },
 ];
 
-const nextConfig: NextConfig = {
+/* `MOBILE=1 next build` makes the offline static build for the Android app (Capacitor serves `out/`).
+   Only files named `*.mobile.tsx` are routes in that build, so the server-only website routes are left out. */
+const mobile = process.env.MOBILE === "1";
+
+const mobileConfig: NextConfig = {
+  output: "export",
+  trailingSlash: true,
+  images: { unoptimized: true },
+  pageExtensions: ["mobile.tsx", "mobile.ts"],
+  reactStrictMode: true,
+};
+
+const webConfig: NextConfig = {
   poweredByHeader: false,
   reactStrictMode: true,
   async headers() {
@@ -19,4 +31,4 @@ const nextConfig: NextConfig = {
   },
 };
 
-export default nextConfig;
+export default mobile ? mobileConfig : webConfig;
