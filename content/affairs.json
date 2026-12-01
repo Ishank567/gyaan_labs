@@ -1,0 +1,90 @@
+[
+ {
+  "id": "ca-1",
+  "category": "Economy",
+  "title": "How the RBI's Monetary Policy Committee works",
+  "body": "The MPC has six members: three from the RBI, including the Governor, and three appointed by the government. It sets the repo rate to keep CPI inflation at 4%, within a band of 2% to 6%.",
+  "check": {
+   "question": "How many members does the RBI's Monetary Policy Committee have?",
+   "options": [
+    "4",
+    "5",
+    "6",
+    "7"
+   ],
+   "answer": 2
+  },
+  "exams": [
+   "ssc",
+   "upsc"
+  ],
+  "publishedOn": "2026-12-01",
+  "source": null
+ },
+ {
+  "id": "ca-2",
+  "category": "Polity",
+  "title": "What a Money Bill is, and who decides",
+  "body": "Under Article 110, the Lok Sabha Speaker certifies a Money Bill. The Rajya Sabha can only suggest changes and must return it within 14 days.",
+  "check": {
+   "question": "Within how many days must the Rajya Sabha return a Money Bill?",
+   "options": [
+    "7",
+    "14",
+    "30",
+    "60"
+   ],
+   "answer": 1
+  },
+  "exams": [
+   "ssc",
+   "upsc"
+  ],
+  "publishedOn": "2026-12-01",
+  "source": null
+ },
+ {
+  "id": "ca-3",
+  "category": "Environment",
+  "title": "India's updated climate targets (NDC, 2022)",
+  "body": "India committed to cut the emissions intensity of GDP by 45% from 2005 levels by 2030 and to get about 50% of installed power capacity from non-fossil sources by 2030. The net-zero target year is 2070.",
+  "check": {
+   "question": "What is India's announced net-zero target year?",
+   "options": [
+    "2050",
+    "2060",
+    "2070",
+    "2080"
+   ],
+   "answer": 2
+  },
+  "exams": [
+   "ssc",
+   "upsc"
+  ],
+  "publishedOn": "2026-12-01",
+  "source": null
+ },
+ {
+  "id": "ca-4",
+  "category": "Science",
+  "title": "Aditya-L1 and the L1 point",
+  "body": "ISRO's Aditya-L1 studies the Sun from a halo orbit around Lagrange point 1, about 1.5 million km from Earth, where it has an uninterrupted view of the Sun.",
+  "check": {
+   "question": "Aditya-L1 is placed around which Lagrange point?",
+   "options": [
+    "L1",
+    "L2",
+    "L3",
+    "L4"
+   ],
+   "answer": 0
+  },
+  "exams": [
+   "ssc",
+   "upsc"
+  ],
+  "publishedOn": "2026-12-01",
+  "source": null
+ }
+]

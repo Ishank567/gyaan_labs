@@ -1,0 +1,802 @@
+[
+ {
+  "exam": "ssc",
+  "subject": "Reasoning",
+  "topic": "Number and letter series",
+  "note": "Find the rule first: differences, squares (n²), n(n+1), or multiplying by a constant. Check it on two terms before answering.",
+  "weight": null,
+  "order": 0
+ },
+ {
+  "exam": "ssc",
+  "subject": "Reasoning",
+  "topic": "Coding-decoding",
+  "note": "Most codes shift each letter by a fixed number, reverse the word, or map letters to positions (A=1 ... Z=26).",
+  "weight": null,
+  "order": 1
+ },
+ {
+  "exam": "ssc",
+  "subject": "Reasoning",
+  "topic": "Analogy and classification",
+  "note": "",
+  "weight": null,
+  "order": 2
+ },
+ {
+  "exam": "ssc",
+  "subject": "Reasoning",
+  "topic": "Direction sense",
+  "note": "Draw it. Right turn from North faces East. Distance from start uses Pythagoras when paths are perpendicular.",
+  "weight": null,
+  "order": 3
+ },
+ {
+  "exam": "ssc",
+  "subject": "Reasoning",
+  "topic": "Blood relations",
+  "note": "",
+  "weight": null,
+  "order": 4
+ },
+ {
+  "exam": "ssc",
+  "subject": "Reasoning",
+  "topic": "Syllogism",
+  "note": "",
+  "weight": null,
+  "order": 5
+ },
+ {
+  "exam": "ssc",
+  "subject": "General Awareness",
+  "topic": "Ancient and medieval history",
+  "note": "",
+  "weight": null,
+  "order": 0
+ },
+ {
+  "exam": "ssc",
+  "subject": "General Awareness",
+  "topic": "Modern India and freedom struggle",
+  "note": "Key dates: Plassey 1757, Revolt 1857, INC 1885, Partition of Bengal 1905, Non-Cooperation 1920, Quit India 1942.",
+  "weight": null,
+  "order": 1
+ },
+ {
+  "exam": "ssc",
+  "subject": "General Awareness",
+  "topic": "Indian Polity",
+  "note": "Fundamental Rights are Articles 12 to 35. Article 21 protects life and personal liberty.",
+  "weight": null,
+  "order": 2
+ },
+ {
+  "exam": "ssc",
+  "subject": "General Awareness",
+  "topic": "Geography",
+  "note": "",
+  "weight": null,
+  "order": 3
+ },
+ {
+  "exam": "ssc",
+  "subject": "General Awareness",
+  "topic": "General Science",
+  "note": "Vitamin C deficiency causes scurvy; Vitamin D deficiency causes rickets; Vitamin A deficiency causes night blindness.",
+  "weight": null,
+  "order": 4
+ },
+ {
+  "exam": "ssc",
+  "subject": "General Awareness",
+  "topic": "Static GK",
+  "note": "",
+  "weight": null,
+  "order": 5
+ },
+ {
+  "exam": "ssc",
+  "subject": "Quant",
+  "topic": "Percentage",
+  "note": "A rise of x% followed by a fall of x% always gives a net loss of x²/100 %.",
+  "weight": null,
+  "order": 0
+ },
+ {
+  "exam": "ssc",
+  "subject": "Quant",
+  "topic": "Profit and loss",
+  "note": "",
+  "weight": null,
+  "order": 1
+ },
+ {
+  "exam": "ssc",
+  "subject": "Quant",
+  "topic": "Simple and compound interest",
+  "note": "SI = P×R×T/100. For 2 years, CI − SI = P(R/100)².",
+  "weight": null,
+  "order": 2
+ },
+ {
+  "exam": "ssc",
+  "subject": "Quant",
+  "topic": "Time and work",
+  "note": "Add daily rates: if A takes a days and B takes b days, together they take ab/(a+b) days.",
+  "weight": null,
+  "order": 3
+ },
+ {
+  "exam": "ssc",
+  "subject": "Quant",
+  "topic": "Speed, time and distance",
+  "note": "km/h to m/s: multiply by 5/18.",
+  "weight": null,
+  "order": 4
+ },
+ {
+  "exam": "ssc",
+  "subject": "Quant",
+  "topic": "Ratio and proportion",
+  "note": "",
+  "weight": null,
+  "order": 5
+ },
+ {
+  "exam": "ssc",
+  "subject": "Quant",
+  "topic": "Geometry and mensuration",
+  "note": "",
+  "weight": null,
+  "order": 6
+ },
+ {
+  "exam": "ssc",
+  "subject": "English",
+  "topic": "Synonyms and antonyms",
+  "note": "",
+  "weight": null,
+  "order": 0
+ },
+ {
+  "exam": "ssc",
+  "subject": "English",
+  "topic": "Idioms and phrases",
+  "note": "",
+  "weight": null,
+  "order": 1
+ },
+ {
+  "exam": "ssc",
+  "subject": "English",
+  "topic": "Error spotting",
+  "note": "'Each', 'every', 'either' and 'neither' take a singular verb.",
+  "weight": null,
+  "order": 2
+ },
+ {
+  "exam": "ssc",
+  "subject": "English",
+  "topic": "Fill in the blanks",
+  "note": "Use 'since' with a point in time (since 2019) and 'for' with a period (for five years).",
+  "weight": null,
+  "order": 3
+ },
+ {
+  "exam": "ssc",
+  "subject": "English",
+  "topic": "One-word substitution",
+  "note": "",
+  "weight": null,
+  "order": 4
+ },
+ {
+  "exam": "ssc",
+  "subject": "English",
+  "topic": "Reading comprehension",
+  "note": "",
+  "weight": null,
+  "order": 5
+ },
+ {
+  "exam": "upsc",
+  "subject": "Polity",
+  "topic": "Making of the Constitution",
+  "note": "The Constituent Assembly met first on 9 December 1946 and adopted the Constitution on 26 November 1949; it came into force on 26 January 1950. Its members were indirectly elected by provincial assemblies under the Cabinet Mission Plan.",
+  "weight": "Medium",
+  "order": 0
+ },
+ {
+  "exam": "upsc",
+  "subject": "Polity",
+  "topic": "Salient features and Preamble",
+  "note": "The Preamble was amended once, by the 42nd Amendment (1976), which added 'Socialist', 'Secular' and 'Integrity'. Kesavananda Bharati (1973) held that the Preamble is part of the Constitution.",
+  "weight": "Medium",
+  "order": 1
+ },
+ {
+  "exam": "upsc",
+  "subject": "Polity",
+  "topic": "Citizenship",
+  "note": "Articles 5 to 11 cover citizenship. The Citizenship Act, 1955 lists five ways to acquire it: birth, descent, registration, naturalisation and incorporation of territory.",
+  "weight": "Low",
+  "order": 2
+ },
+ {
+  "exam": "upsc",
+  "subject": "Polity",
+  "topic": "Fundamental Rights and Duties",
+  "note": "Fundamental Rights are in Part III (Articles 12 to 35). Article 32 lets a person go straight to the Supreme Court; the five writs are habeas corpus, mandamus, prohibition, certiorari and quo warranto. Fundamental Duties are in Article 51A.",
+  "weight": "High",
+  "order": 3
+ },
+ {
+  "exam": "upsc",
+  "subject": "Polity",
+  "topic": "DPSP",
+  "note": "Directive Principles (Part IV, Articles 36 to 51) are not enforceable in court but are 'fundamental in the governance of the country' (Article 37). Minerva Mills (1980) said Part III and Part IV must be balanced.",
+  "weight": "Medium",
+  "order": 4
+ },
+ {
+  "exam": "upsc",
+  "subject": "Polity",
+  "topic": "Amendment and basic structure",
+  "note": "Article 368: an amendment bill can start in either House, needs no prior Presidential permission, and has no joint sitting if the Houses disagree. Kesavananda Bharati (1973) set the basic structure limit.",
+  "weight": "Medium",
+  "order": 5
+ },
+ {
+  "exam": "upsc",
+  "subject": "Polity",
+  "topic": "Emergency provisions",
+  "note": "Article 352 (national), 356 (President's Rule in a state) and 360 (financial). The 44th Amendment (1978) replaced 'internal disturbance' with 'armed rebellion' and required the Cabinet's written advice.",
+  "weight": "Low",
+  "order": 6
+ },
+ {
+  "exam": "upsc",
+  "subject": "Polity",
+  "topic": "President and Vice-President",
+  "note": "The President is elected by elected MPs and elected MLAs (including Delhi and Puducherry). The Vice-President is elected by all members of both Houses, including nominated members, and chairs the Rajya Sabha.",
+  "weight": "Medium",
+  "order": 7
+ },
+ {
+  "exam": "upsc",
+  "subject": "Polity",
+  "topic": "Prime Minister and Council of Ministers",
+  "note": "The 91st Amendment (2003) capped the Council of Ministers at 15% of the Lok Sabha's strength. Ministers are collectively responsible to the Lok Sabha (Article 75(3)).",
+  "weight": "Medium",
+  "order": 8
+ },
+ {
+  "exam": "upsc",
+  "subject": "Polity",
+  "topic": "Parliament",
+  "note": "A Money Bill (Article 110) is certified by the Speaker, can be introduced only in the Lok Sabha, and the Rajya Sabha must return it within 14 days. Joint sittings (Article 108) are chaired by the Speaker and do not apply to Money or Constitution Amendment Bills.",
+  "weight": "High",
+  "order": 9
+ },
+ {
+  "exam": "upsc",
+  "subject": "Polity",
+  "topic": "Judiciary",
+  "note": "Supreme Court judges are appointed by the President after the collegium's recommendation, and removed only by Parliament for proved misbehaviour or incapacity. Judicial review rests on Articles 13, 32 and 226.",
+  "weight": "High",
+  "order": 10
+ },
+ {
+  "exam": "upsc",
+  "subject": "Polity",
+  "topic": "State government",
+  "note": "The Governor is appointed by the President and holds office at the President's pleasure. A Governor can reserve a state bill for the President's consideration (Article 200).",
+  "weight": "Medium",
+  "order": 11
+ },
+ {
+  "exam": "upsc",
+  "subject": "Polity",
+  "topic": "Local government",
+  "note": "The 73rd (panchayats) and 74th (municipalities) Amendments of 1992 added the Eleventh Schedule (29 subjects) and Twelfth Schedule (18 subjects). At least one-third of seats are reserved for women, and State Election Commissions hold the polls.",
+  "weight": "Medium",
+  "order": 12
+ },
+ {
+  "exam": "upsc",
+  "subject": "Polity",
+  "topic": "Anti-defection law",
+  "note": "The Tenth Schedule came with the 52nd Amendment (1985). The 91st Amendment (2003) removed the 'split' exception; only a merger backed by two-thirds of the legislature party is protected.",
+  "weight": "Low",
+  "order": 13
+ },
+ {
+  "exam": "upsc",
+  "subject": "Polity",
+  "topic": "Constitutional and statutory bodies",
+  "note": "Constitutional: Election Commission (Art. 324), UPSC (315), Finance Commission (280), CAG (148), Attorney General (76). NITI Aayog (2015) is an executive body set up by a Cabinet resolution, not a constitutional one.",
+  "weight": "Medium",
+  "order": 14
+ },
+ {
+  "exam": "upsc",
+  "subject": "Polity",
+  "topic": "Schedules, funds and governance",
+  "note": "The Constitution now has 12 Schedules. The Consolidated Fund (Art. 266) needs Parliament's approval to spend; the Contingency Fund (Art. 267) is held by the President for unforeseen expenses.",
+  "weight": "Medium",
+  "order": 15
+ },
+ {
+  "exam": "upsc",
+  "subject": "Ancient & Medieval History",
+  "topic": "Sources of ancient history",
+  "note": "Literary sources (Vedas, Sangam texts, foreign accounts like Megasthenes' Indica) plus archaeology, coins and inscriptions. James Prinsep deciphered Brahmi in 1837.",
+  "weight": "Medium",
+  "order": 0
+ },
+ {
+  "exam": "upsc",
+  "subject": "Ancient & Medieval History",
+  "topic": "Harappan civilisation",
+  "note": "Lothal (Gujarat) had a dockyard, Kalibangan (Rajasthan) a ploughed field, Dholavira (Gujarat) an advanced water system. The Harappan script is still undeciphered.",
+  "weight": "Low",
+  "order": 1
+ },
+ {
+  "exam": "upsc",
+  "subject": "Ancient & Medieval History",
+  "topic": "Vedic period",
+  "note": "The Rigveda is the oldest Veda; the Sama Veda gives the melodies for chanting and is linked to Indian music. Later Vedic society saw the rise of the varna system and larger kingdoms.",
+  "weight": "Low",
+  "order": 2
+ },
+ {
+  "exam": "upsc",
+  "subject": "Ancient & Medieval History",
+  "topic": "Mauryan age",
+  "note": "Chandragupta founded the dynasty around 321 BCE with Kautilya's help. Ashoka's edicts are mostly in Prakrit, written in Brahmi, with Kharosthi in the north-west.",
+  "weight": "Medium",
+  "order": 3
+ },
+ {
+  "exam": "upsc",
+  "subject": "Ancient & Medieval History",
+  "topic": "Gupta age",
+  "note": "Samudragupta's conquests are recorded in Harishena's Prayag Prashasti on the Allahabad pillar. Aryabhata and Kalidasa belong to this period.",
+  "weight": "Medium",
+  "order": 4
+ },
+ {
+  "exam": "upsc",
+  "subject": "Ancient & Medieval History",
+  "topic": "Post-Gupta and southern dynasties",
+  "note": "Pallavas ruled from Kanchipuram, Chalukyas of Badami from Vatapi, Rashtrakutas from Manyakheta. The Cholas built a strong navy and local self-government (Uttaramerur inscriptions).",
+  "weight": "Medium",
+  "order": 5
+ },
+ {
+  "exam": "upsc",
+  "subject": "Ancient & Medieval History",
+  "topic": "Delhi Sultanate",
+  "note": "Five dynasties: Slave (Mamluk), Khalji, Tughlaq, Sayyid, Lodi (1206 to 1526). Alauddin Khalji introduced market and price controls; Muhammad bin Tughlaq tried token currency.",
+  "weight": "Medium",
+  "order": 6
+ },
+ {
+  "exam": "upsc",
+  "subject": "Ancient & Medieval History",
+  "topic": "Vijayanagara and regional kingdoms",
+  "note": "Harihara and Bukka founded Vijayanagara in 1336; its capital ruins are at Hampi. Krishnadevaraya wrote Amuktamalyada in Telugu. The empire declined after the Battle of Talikota (1565).",
+  "weight": "Medium",
+  "order": 7
+ },
+ {
+  "exam": "upsc",
+  "subject": "Ancient & Medieval History",
+  "topic": "Bhakti and Sufi movements",
+  "note": "Kabir and Guru Nanak rejected caste and ritual; Kabir's verses are in the Guru Granth Sahib. Chishti Sufis like Nizamuddin Auliya stressed music (sama) and distance from the court.",
+  "weight": "Medium",
+  "order": 8
+ },
+ {
+  "exam": "upsc",
+  "subject": "Ancient & Medieval History",
+  "topic": "Mughal period",
+  "note": "Babur won at Panipat in 1526. Akbar introduced the mansabdari system and, with Todar Mal, the zabt land revenue system. Aurangzeb reimposed jizya in 1679.",
+  "weight": "High",
+  "order": 9
+ },
+ {
+  "exam": "upsc",
+  "subject": "Modern History",
+  "topic": "Advent of Europeans and British expansion",
+  "note": "Plassey (1757) and Buxar (1764) gave the Company political power; the Diwani of Bengal came in 1765. Dalhousie's Doctrine of Lapse annexed Satara, Jhansi and Nagpur.",
+  "weight": "Medium",
+  "order": 0
+ },
+ {
+  "exam": "upsc",
+  "subject": "Modern History",
+  "topic": "Peasant, tribal and socio-religious movements",
+  "note": "Raja Ram Mohan Roy founded the Brahmo Samaj (1828) and campaigned against sati, abolished in 1829. Santhal (1855) and Munda (Birsa Munda, 1899 to 1900) uprisings opposed land loss.",
+  "weight": "Low",
+  "order": 1
+ },
+ {
+  "exam": "upsc",
+  "subject": "Modern History",
+  "topic": "National movement 1885 to 1918",
+  "note": "The INC first met in Bombay in 1885 under W.C. Bonnerjee. Curzon's Partition of Bengal (1905) sparked the Swadeshi movement; the Surat split came in 1907.",
+  "weight": "Medium",
+  "order": 2
+ },
+ {
+  "exam": "upsc",
+  "subject": "Modern History",
+  "topic": "National movement 1918 to 1929",
+  "note": "Rowlatt Act and Jallianwala Bagh (1919), Non-Cooperation (1920 to 22, withdrawn after Chauri Chaura), Simon Commission (1928), Purna Swaraj at Lahore (1929).",
+  "weight": "Medium",
+  "order": 3
+ },
+ {
+  "exam": "upsc",
+  "subject": "Modern History",
+  "topic": "National movement 1930 to 1947",
+  "note": "Dandi March (1930), Poona Pact between Gandhi and Ambedkar (1932), Quit India (1942), Cabinet Mission (1946), independence and partition (1947).",
+  "weight": "High",
+  "order": 4
+ },
+ {
+  "exam": "upsc",
+  "subject": "Modern History",
+  "topic": "Governors-General and Viceroys",
+  "note": "Warren Hastings was the first Governor-General of Bengal; William Bentinck the first of India (1833); Canning the first Viceroy (1858). Mountbatten was the last Viceroy.",
+  "weight": "Low",
+  "order": 5
+ },
+ {
+  "exam": "upsc",
+  "subject": "Modern History",
+  "topic": "Constitutional and administrative development",
+  "note": "Regulating Act 1773, Charter Acts of 1813 and 1833, Government of India Act 1858, Morley-Minto 1909 (separate electorates), Montagu-Chelmsford 1919 (dyarchy), Government of India Act 1935.",
+  "weight": "Medium",
+  "order": 6
+ },
+ {
+  "exam": "upsc",
+  "subject": "Modern History",
+  "topic": "Economic impact of British rule",
+  "note": "Permanent Settlement (Bengal, 1793), Ryotwari (Madras and Bombay) and Mahalwari (north-west). Dadabhai Naoroji's drain theory argued that wealth flowed out of India.",
+  "weight": "Medium",
+  "order": 7
+ },
+ {
+  "exam": "upsc",
+  "subject": "Modern History",
+  "topic": "Education, press and personalities",
+  "note": "Wood's Despatch (1854) is called the Magna Carta of English education in India. Tilak ran Kesari (Marathi) and Mahratta (English); Gandhi edited Young India and Harijan.",
+  "weight": "High",
+  "order": 8
+ },
+ {
+  "exam": "upsc",
+  "subject": "Art & Culture",
+  "topic": "Architecture and sculpture",
+  "note": "Indo-Islamic architecture brought the true arch and dome. Mauryan pillars are polished sandstone; Gandhara art shows Greek influence, Mathura art used local red sandstone.",
+  "weight": "Medium",
+  "order": 0
+ },
+ {
+  "exam": "upsc",
+  "subject": "Art & Culture",
+  "topic": "Temple architecture",
+  "note": "Nagara (north, curvilinear shikhara), Dravida (south, pyramidal vimana and gopurams) and Vesara (Deccan, a mix of both).",
+  "weight": "Medium",
+  "order": 1
+ },
+ {
+  "exam": "upsc",
+  "subject": "Art & Culture",
+  "topic": "Painting",
+  "note": "Ajanta murals are Buddhist. Folk forms: Madhubani (Bihar), Warli (Maharashtra), Pattachitra (Odisha), Kalamkari (Andhra Pradesh).",
+  "weight": "Medium",
+  "order": 2
+ },
+ {
+  "exam": "upsc",
+  "subject": "Art & Culture",
+  "topic": "Music, dance and martial arts",
+  "note": "Eight classical dances are recognised by the Sangeet Natak Akademi, including Kathakali and Mohiniyattam (Kerala), Kuchipudi (Andhra), Sattriya (Assam). Kriti is a Carnatic composition form. Thang-ta is from Manipur.",
+  "weight": "Medium",
+  "order": 3
+ },
+ {
+  "exam": "upsc",
+  "subject": "Art & Culture",
+  "topic": "Literature and culture",
+  "note": "Tolkappiyam is the oldest surviving Tamil grammar. Sangam literature describes the Chera, Chola and Pandya kingdoms.",
+  "weight": "High",
+  "order": 4
+ },
+ {
+  "exam": "upsc",
+  "subject": "Art & Culture",
+  "topic": "Buddhism and Jainism",
+  "note": "Four Buddhist councils: Rajagriha, Vaishali, Pataliputra (under Ashoka), Kashmir (under Kanishka). Mahavira was the 24th Jain tirthankara; Rishabhanatha the first.",
+  "weight": "High",
+  "order": 5
+ },
+ {
+  "exam": "upsc",
+  "subject": "Art & Culture",
+  "topic": "Science in ancient India",
+  "note": "Aryabhata proposed that the Earth rotates on its axis. Sushruta Samhita describes surgery; Charaka Samhita is a key Ayurveda text.",
+  "weight": "Low",
+  "order": 6
+ },
+ {
+  "exam": "upsc",
+  "subject": "Geography",
+  "topic": "Solar system and Earth",
+  "note": "Earth's axis is tilted about 23.5°, which causes seasons. A light-year is a distance: how far light travels in a year.",
+  "weight": "Low",
+  "order": 0
+ },
+ {
+  "exam": "upsc",
+  "subject": "Geography",
+  "topic": "Geomorphology",
+  "note": "Basalt is an extrusive igneous rock; granite is intrusive. The Deccan Traps formed from basalt lava flows about 66 million years ago.",
+  "weight": "Low",
+  "order": 1
+ },
+ {
+  "exam": "upsc",
+  "subject": "Geography",
+  "topic": "Climatology",
+  "note": "Jet streams blow west to east in the upper troposphere. Tropical cyclones need sea-surface temperatures above about 27°C and form away from the equator because they need the Coriolis force.",
+  "weight": "Medium",
+  "order": 2
+ },
+ {
+  "exam": "upsc",
+  "subject": "Geography",
+  "topic": "Oceanography",
+  "note": "Warm currents: Gulf Stream, Kuroshio, Brazil. Cold currents: Labrador, Canary, Humboldt (Peru), Benguela. Cold currents off west coasts help create deserts.",
+  "weight": "Low",
+  "order": 3
+ },
+ {
+  "exam": "upsc",
+  "subject": "Geography",
+  "topic": "Human and economic geography",
+  "note": "Industries locate near raw materials when they are weight-losing (iron and steel, sugar) and near markets when they are weight-gaining.",
+  "weight": "High",
+  "order": 4
+ },
+ {
+  "exam": "upsc",
+  "subject": "Geography",
+  "topic": "Indian geography",
+  "note": "Narmada and Tapi flow west through rift valleys into the Arabian Sea. Western Disturbances bring winter rain to north-west India, which helps the rabi wheat crop. Laterite soil forms by leaching under heavy rain and heat.",
+  "weight": "High",
+  "order": 5
+ },
+ {
+  "exam": "upsc",
+  "subject": "Geography",
+  "topic": "Maps: India",
+  "note": "Know passes (Shipki La in Himachal, Nathu La in Sikkim, Bomdi La in Arunachal), national parks, river origins and which states a line of latitude crosses.",
+  "weight": "High",
+  "order": 6
+ },
+ {
+  "exam": "upsc",
+  "subject": "Geography",
+  "topic": "Maps: World",
+  "note": "Know straits and their neighbours: Malacca (Malay Peninsula and Sumatra), Hormuz (Iran and Oman), Bab-el-Mandeb (Yemen and Djibouti), Palk (India and Sri Lanka).",
+  "weight": "High",
+  "order": 7
+ },
+ {
+  "exam": "upsc",
+  "subject": "Economy",
+  "topic": "Growth, planning and reforms",
+  "note": "GDP = GVA at basic prices + product taxes − product subsidies. NITI Aayog replaced the Planning Commission in 2015. The 1991 reforms are known as LPG: liberalisation, privatisation, globalisation.",
+  "weight": "Medium",
+  "order": 0
+ },
+ {
+  "exam": "upsc",
+  "subject": "Economy",
+  "topic": "Agriculture",
+  "note": "The Commission for Agricultural Costs and Prices (CACP) recommends Minimum Support Prices; the Union government (Cabinet Committee on Economic Affairs) announces them.",
+  "weight": "Medium",
+  "order": 1
+ },
+ {
+  "exam": "upsc",
+  "subject": "Economy",
+  "topic": "Industry",
+  "note": "The Index of Industrial Production has eight core industries with about 40% weight: coal, crude oil, natural gas, refinery products, fertilisers, steel, cement and electricity.",
+  "weight": "Medium",
+  "order": 2
+ },
+ {
+  "exam": "upsc",
+  "subject": "Economy",
+  "topic": "Inflation",
+  "note": "The RBI targets CPI inflation of 4% within a 2% to 6% band. WPI covers goods only, not services.",
+  "weight": "Low",
+  "order": 3
+ },
+ {
+  "exam": "upsc",
+  "subject": "Economy",
+  "topic": "Money and banking",
+  "note": "Quantitative tools: repo, reverse repo, CRR, SLR, open market operations. Qualitative tools: moral suasion, margin requirements, selective credit control.",
+  "weight": "High",
+  "order": 4
+ },
+ {
+  "exam": "upsc",
+  "subject": "Economy",
+  "topic": "Taxation and public finance",
+  "note": "Fiscal deficit = total expenditure − total receipts excluding borrowings. Revenue deficit = revenue expenditure − revenue receipts. Primary deficit = fiscal deficit − interest payments.",
+  "weight": "Medium",
+  "order": 5
+ },
+ {
+  "exam": "upsc",
+  "subject": "Economy",
+  "topic": "External sector",
+  "note": "The current account covers trade in goods and services, income and transfers such as remittances. FDI and FPI go in the capital account.",
+  "weight": "Medium",
+  "order": 6
+ },
+ {
+  "exam": "upsc",
+  "subject": "Economy",
+  "topic": "Securities market",
+  "note": "SEBI was set up in 1988 and got statutory powers under the SEBI Act, 1992. The Sensex tracks 30 BSE companies; the Nifty 50 tracks 50 NSE companies.",
+  "weight": "Medium",
+  "order": 7
+ },
+ {
+  "exam": "upsc",
+  "subject": "Economy",
+  "topic": "Human development, indices and concepts",
+  "note": "UNDP publishes the Human Development Index, based on life expectancy, education and per capita income. The World Bank publishes the World Development Report.",
+  "weight": "Medium",
+  "order": 8
+ },
+ {
+  "exam": "upsc",
+  "subject": "Environment",
+  "topic": "Ecology and ecosystems",
+  "note": "Energy flows one way through an ecosystem and about 10% passes to each higher trophic level. Nutrients cycle.",
+  "weight": "Medium",
+  "order": 0
+ },
+ {
+  "exam": "upsc",
+  "subject": "Environment",
+  "topic": "Biodiversity",
+  "note": "India has parts of four of the world's 36 biodiversity hotspots: Himalaya, Western Ghats and Sri Lanka, Indo-Burma, and Sundaland (Nicobar Islands).",
+  "weight": "Medium",
+  "order": 1
+ },
+ {
+  "exam": "upsc",
+  "subject": "Environment",
+  "topic": "Agriculture and environment",
+  "note": "Excess nitrate and phosphate runoff causes eutrophication: algal blooms that use up dissolved oxygen in water bodies.",
+  "weight": "Medium",
+  "order": 2
+ },
+ {
+  "exam": "upsc",
+  "subject": "Environment",
+  "topic": "Pollution",
+  "note": "Bharat Stage norms limit vehicle emissions; India moved from BS-IV straight to BS-VI in April 2020. PM2.5 particles are 2.5 micrometres or smaller.",
+  "weight": "Medium",
+  "order": 3
+ },
+ {
+  "exam": "upsc",
+  "subject": "Environment",
+  "topic": "Climate change",
+  "note": "Sulphur hexafluoride has the highest global warming potential of the common greenhouse gases. Blue carbon is the carbon stored in mangroves, seagrass and salt marshes.",
+  "weight": "Medium",
+  "order": 4
+ },
+ {
+  "exam": "upsc",
+  "subject": "Environment",
+  "topic": "Conventions, laws and organisations",
+  "note": "Montreal Protocol (1987) protects the ozone layer; its Kigali Amendment (2016) phases down HFCs. Wildlife (Protection) Act, 1972; Environment (Protection) Act, 1986.",
+  "weight": "High",
+  "order": 5
+ },
+ {
+  "exam": "upsc",
+  "subject": "Environment",
+  "topic": "Protected areas",
+  "note": "Biosphere reserves are recognised under UNESCO's Man and the Biosphere programme. India's Ramsar sites began with Chilika and Keoladeo in 1981.",
+  "weight": "Medium",
+  "order": 6
+ },
+ {
+  "exam": "upsc",
+  "subject": "Environment",
+  "topic": "Species",
+  "note": "The Great Indian Bustard is Critically Endangered on the IUCN Red List. Project Tiger began in 1973 and Project Elephant in 1992.",
+  "weight": "High",
+  "order": 7
+ },
+ {
+  "exam": "upsc",
+  "subject": "Science & Tech",
+  "topic": "Biotechnology",
+  "note": "CRISPR-Cas9 is a gene-editing tool that cuts DNA at a chosen spot. Bt cotton carries a gene from the bacterium Bacillus thuringiensis that kills bollworms.",
+  "weight": "Low",
+  "order": 0
+ },
+ {
+  "exam": "upsc",
+  "subject": "Science & Tech",
+  "topic": "Health and diseases",
+  "note": "Viral: hepatitis B, measles, dengue, COVID-19. Bacterial: tuberculosis, cholera, typhoid. Malaria is caused by a protozoan (Plasmodium).",
+  "weight": "Low",
+  "order": 1
+ },
+ {
+  "exam": "upsc",
+  "subject": "Science & Tech",
+  "topic": "ICT and emerging tech",
+  "note": "A blockchain is a distributed ledger that many computers share and verify, which makes past records hard to tamper with.",
+  "weight": "Medium",
+  "order": 2
+ },
+ {
+  "exam": "upsc",
+  "subject": "Science & Tech",
+  "topic": "Space technology",
+  "note": "A geostationary satellite sits about 35,786 km above the equator and takes one sidereal day to orbit. Aditya-L1 orbits Lagrange point L1.",
+  "weight": "Low",
+  "order": 3
+ },
+ {
+  "exam": "upsc",
+  "subject": "Science & Tech",
+  "topic": "Defence and nuclear technology",
+  "note": "BrahMos is a supersonic cruise missile from an India-Russia joint venture. Heavy water (D₂O) acts as the moderator in India's pressurised heavy-water reactors.",
+  "weight": "Medium",
+  "order": 4
+ },
+ {
+  "exam": "upsc",
+  "subject": "Science & Tech",
+  "topic": "Everyday science",
+  "note": "Insulin is made by beta cells in the islets of Langerhans in the pancreas. Nitrogen makes up about 78% of dry air.",
+  "weight": "High",
+  "order": 5
+ },
+ {
+  "exam": "upsc",
+  "subject": "International Relations",
+  "topic": "Groupings and institutions",
+  "note": "Quad: India, USA, Japan, Australia. SCO is headquartered in Beijing. BIMSTEC links seven Bay of Bengal countries. BRICS added Egypt, Ethiopia, Iran and the UAE in 2024.",
+  "weight": "Medium",
+  "order": 0
+ },
+ {
+  "exam": "upsc",
+  "subject": "International Relations",
+  "topic": "Current affairs and bilateral ties",
+  "note": "India is developing Chabahar port in Iran as a route to Afghanistan and Central Asia that avoids Pakistan. India hosted the G20 summit in New Delhi in September 2023.",
+  "weight": "Medium",
+  "order": 1
+ }
+]

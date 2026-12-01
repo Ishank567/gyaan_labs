@@ -1,0 +1,66 @@
+"use client";
+import Link from "next/link";
+import { useProgress } from "@/lib/progress/provider";
+import { topicKey } from "@/lib/stats";
+import type { Exam, SyllabusTopic } from "@/lib/content/types";
+import { Cover } from "@/components/Art";
+
+export function SyllabusView({ exam, syllabus, practiced }: { exam: Exam; syllabus: SyllabusTopic[]; practiced: string[] }) {
+  const { progress, update, touchDay, toast } = useProgress();
+  const hasQ = new Set(practiced);
+  const groups = new Map<string, SyllabusTopic[]>();
+  for (const t of syllabus) groups.set(t.subject, [...(groups.get(t.subject) ?? []), t]);
+
+  const toggle = (k: string, on: boolean) => {
+    update((p) => ({ ...p, done: { ...p.done, [k]: on } }));
+    if (on) { touchDay(); toast("Marked as studied"); }
+  };
+
+  return (
+    <>
+      <section className="hero">
+        <p className="eyebrow">{exam.name}</p>
+        <h1>Syllabus tracker</h1>
+        <p className="muted">Tick a topic when you have studied it. Topics with notes have a quick revision summary.</p>
+      </section>
+      <div>
+        {[...groups.entries()].map(([subject, topics]) => {
+          const d = topics.filter((t) => progress.done[topicKey(exam.id, subject, t.topic)]).length;
+          const pct = Math.round((d / topics.length) * 100);
+          const slug = subject.replace(/\W/g, "");
+          return (
+            <details className="subj" key={subject} open={d < topics.length}>
+              <summary>
+                <Cover subject={subject} size={40} />
+                <h2 className="h3" style={{ fontSize: "var(--t-md)", marginRight: "auto" }}>{subject}</h2>
+                <span className="muted" style={{ fontSize: 13, fontVariantNumeric: "tabular-nums" }}>{d}/{topics.length}</span>
+                <div className="bar" style={{ width: 80 }} role="progressbar" aria-label={`${subject} progress`} aria-valuenow={pct} aria-valuemin={0} aria-valuemax={100}>
+                  <i style={{ width: `${pct}%` }} />
+                </div>
+              </summary>
+              {topics.map((t, i) => {
+                const k = topicKey(exam.id, subject, t.topic);
+                const id = `tp-${exam.id}-${slug}-${i}`;
+                return (
+                  <div className="topic" key={t.topic}>
+                    <input type="checkbox" id={id} checked={!!progress.done[k]} onChange={(e) => toggle(k, e.target.checked)} />
+                    <div className="t">
+                      <label htmlFor={id}>{t.topic}</label>
+                      {t.weight && (
+                        <span className={`pill ${t.weight === "High" ? "bad" : ""}`} style={{ marginLeft: 6, fontSize: 11, padding: "1px 7px" }}>{t.weight} PYQ weight</span>
+                      )}
+                      {t.note && <div className="note">{t.note}</div>}
+                    </div>
+                    {hasQ.has(t.topic) && (
+                      <Link className="linkbtn" href={`/practice?topic=${encodeURIComponent(t.topic)}`} aria-label={`Practise ${t.topic}`}>Practise</Link>
+                    )}
+                  </div>
+                );
+              })}
+            </details>
+          );
+        })}
+      </div>
+    </>
+  );
+}
