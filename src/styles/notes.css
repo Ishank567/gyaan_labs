@@ -71,3 +71,16 @@ main.wrap:has(.nb-wide)>*,.nb-wide{min-width:0}
 .nb-epw[data-rev] .n-topic{grid-template-columns:minmax(0,1fr)}
 .nb-sci[data-rev] .n-topic .n-viz,.nb-sci[data-rev] .n-photo,.nb-sci[data-rev] .n-tbl,.nb-sci[data-rev] .n-news,.nb-sci[data-rev] .n-mains{display:none}
 .nb-sci[data-rev] .n-topic{grid-template-columns:minmax(0,1fr)}
+
+/* Due-for-review queue (notes home and GS overview) */
+.nh-review{margin-top:var(--s4,24px);background:var(--surface);border:1px solid var(--line);border-radius:16px;padding:16px 18px;display:grid;gap:10px}
+.nh-rvhead{display:flex;align-items:baseline;justify-content:space-between;gap:12px;flex-wrap:wrap}
+.nh-review h2{font-size:var(--t-lg,20px);margin:0}
+.nh-rvcount{font-size:var(--t-sm,14px);color:var(--muted);font-weight:600}
+.nh-rvlist{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(auto-fill,minmax(220px,1fr));gap:8px}
+.nh-rvlist a{display:grid;gap:2px;min-height:44px;padding:10px 12px;border-radius:12px;border:1px solid var(--line);color:var(--ink);text-decoration:none;font-weight:600;background:color-mix(in srgb,var(--accent-soft) 50%,var(--surface))}
+.nh-rvlist a small{font-weight:500;color:var(--muted);font-size:var(--t-xs,12px)}
+.nh-rvlist a:focus-visible{outline:3px solid var(--indigo);outline-offset:2px}
+@media (hover:hover){.nh-rvlist a:hover{border-color:var(--indigo)}}
+.nh-rvempty{margin:0;color:var(--muted);font-size:var(--t-sm,14px);line-height:1.55;max-width:75ch}
+.nb-gs .n-overview .nh-review{margin-top:0}

@@ -10,10 +10,33 @@ export interface Progress {
   practice: Record<string, boolean>;
   days: string[];
   history: Attempt[];
+  /** Spaced-review schedule for notes topics studied in guided mode, keyed like "gs|polity|p4". */
+  review: Record<string, Review>;
   updatedAt: number;
 }
 
-export const emptyProgress = (): Progress => ({ v: 1, done: {}, saved: {}, practice: {}, days: [], history: [], updatedAt: 0 });
+/** Leitner-style box: higher boxes come back less often. due is a local date (YYYY-MM-DD). */
+export interface Review { b: number; due: string; at: number }
+export type Rating = 0 | 1 | 2 | 3; // again, hard, good, easy
+/** Days until the next review for each box. */
+export const REVIEW_DAYS = [1, 3, 7, 16, 35, 75];
+
+/** Next review after a self-rating: "again" restarts, "hard" repeats the box, "good" moves up one, "easy" two. */
+export function scheduleReview(prev: Review | undefined, rating: Rating, now = new Date()): Review {
+  const b0 = prev?.b ?? -1;
+  const b = rating === 0 ? 0 : rating === 1 ? Math.max(0, b0) : Math.min(REVIEW_DAYS.length - 1, b0 + rating - 1);
+  const d = new Date(now);
+  d.setDate(d.getDate() + REVIEW_DAYS[b]);
+  return { b, due: dayKey(d), at: now.getTime() };
+}
+
+/** Review keys due on or before today, most overdue first. */
+export function dueReviews(review: Record<string, Review>, today = new Date()): string[] {
+  const t = dayKey(today);
+  return Object.entries(review).filter(([, r]) => r.due <= t).sort((a, b) => a[1].due.localeCompare(b[1].due)).map(([k]) => k);
+}
+
+export const emptyProgress = (): Progress => ({ v: 1, done: {}, saved: {}, practice: {}, days: [], history: [], review: {}, updatedAt: 0 });
 
 export const topicKey = (exam: ExamId, subject: string, topic: string) => `${exam}|${subject}|${topic}`;
 
@@ -83,8 +106,26 @@ export function mergeProgress(a: Progress, b: Progress): Progress {
     practice: { ...older.practice, ...newer.practice },
     days: [...new Set([...older.days, ...newer.days])].sort(),
     history: [...hist.values()].sort((x, y) => x.at - y.at).slice(-200),
+    review: mergeReview(older.review, newer.review),
     updatedAt: Math.max(a.updatedAt, b.updatedAt),
   };
+}
+
+/* Per topic, keep whichever review was rated most recently, whichever device it came from. */
+function mergeReview(a: Record<string, Review>, b: Record<string, Review>): Record<string, Review> {
+  const out = { ...a };
+  for (const [k, r] of Object.entries(b)) if (!out[k] || r.at >= out[k].at) out[k] = r;
+  return out;
+}
+
+function sanitizeReview(x: unknown): Record<string, Review> {
+  if (!x || typeof x !== "object" || Array.isArray(x)) return {};
+  const out: Record<string, Review> = {};
+  for (const [k, r] of Object.entries(x as Record<string, unknown>)) {
+    const v = r as Partial<Review> | null;
+    if (v && typeof v.b === "number" && typeof v.due === "string" && /^\d{4}-\d{2}-\d{2}$/.test(v.due) && typeof v.at === "number") out[k] = { b: v.b, due: v.due, at: v.at };
+  }
+  return out;
 }
 
 export function sanitizeProgress(raw: unknown): Progress {
@@ -99,6 +140,7 @@ export function sanitizeProgress(raw: unknown): Progress {
     practice: rec(r.practice),
     days: Array.isArray(r.days) ? r.days.filter((d) => typeof d === "string") : [],
     history: Array.isArray(r.history) ? r.history.filter((h) => h && typeof h === "object" && Array.isArray(h.responses)) : [],
+    review: sanitizeReview(r.review),
     updatedAt: typeof r.updatedAt === "number" ? r.updatedAt : 0,
   };
 }

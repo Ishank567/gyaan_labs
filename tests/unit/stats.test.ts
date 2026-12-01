@@ -1,5 +1,5 @@
 import { describe, expect, it } from "vitest";
-import { coverage, dayKey, emptyProgress, mergeProgress, nextTopic, sanitizeProgress, streak, topicKey, weakTopics, wrongInMocks } from "@/lib/stats";
+import { coverage, dayKey, dueReviews, emptyProgress, mergeProgress, nextTopic, sanitizeProgress, scheduleReview, streak, topicKey, weakTopics, wrongInMocks } from "@/lib/stats";
 import type { Attempt } from "@/lib/scoring";
 import type { SyllabusTopic } from "@/lib/content/types";
 
@@ -35,6 +35,23 @@ describe("weakTopics and wrongInMocks", () => {
   });
 });
 
+describe("spaced review", () => {
+  const now = new Date(2026, 11, 2, 9);
+  it("schedules by rating: again restarts, hard repeats, good and easy move up", () => {
+    expect(scheduleReview(undefined, 2, now)).toMatchObject({ b: 0, due: "2026-12-03" });
+    expect(scheduleReview(undefined, 3, now)).toMatchObject({ b: 1, due: "2026-12-05" });
+    const r = { b: 2, due: "2026-12-02", at: 0 };
+    expect(scheduleReview(r, 0, now).b).toBe(0);
+    expect(scheduleReview(r, 1, now).b).toBe(2);
+    expect(scheduleReview(r, 2, now)).toMatchObject({ b: 3, due: "2026-12-18" });
+    expect(scheduleReview({ b: 5, due: "", at: 0 }, 3, now).b).toBe(5);
+  });
+  it("lists due topics, most overdue first", () => {
+    const rv = { a: { b: 0, due: "2026-12-02", at: 0 }, b: { b: 0, due: "2026-11-20", at: 0 }, c: { b: 0, due: "2026-12-09", at: 0 } };
+    expect(dueReviews(rv, now)).toEqual(["b", "a"]);
+  });
+});
+
 describe("mergeProgress", () => {
   it("unions both sides and de-duplicates attempts", () => {
     const a = { ...emptyProgress(), done: { x: true }, days: ["2026-12-01"], history: [attempt("h1", 1, [])], updatedAt: 5 };
@@ -45,8 +62,14 @@ describe("mergeProgress", () => {
     expect(m.history.map((h) => h.id)).toEqual(["h1", "h2"]);
     expect(m.updatedAt).toBe(9);
   });
+  it("keeps the most recently rated review for each topic", () => {
+    const a = { ...emptyProgress(), review: { t1: { b: 2, due: "2026-12-10", at: 100 }, t2: { b: 0, due: "2026-12-02", at: 50 } }, updatedAt: 9 };
+    const b = { ...emptyProgress(), review: { t1: { b: 0, due: "2026-12-03", at: 200 } }, updatedAt: 5 };
+    expect(mergeProgress(a, b).review).toEqual({ t1: { b: 0, due: "2026-12-03", at: 200 }, t2: { b: 0, due: "2026-12-02", at: 50 } });
+  });
   it("sanitizes junk input", () => {
     expect(sanitizeProgress("nope")).toEqual(emptyProgress());
+    expect(sanitizeProgress({ review: { ok: { b: 1, due: "2026-12-05", at: 1 }, bad: { b: "x" }, bad2: { b: 1, due: "soon", at: 1 } } }).review).toEqual({ ok: { b: 1, due: "2026-12-05", at: 1 } });
     expect(sanitizeProgress({ done: [], days: [1, "2026-01-01"], history: [{}] }).days).toEqual(["2026-01-01"]);
   });
 });

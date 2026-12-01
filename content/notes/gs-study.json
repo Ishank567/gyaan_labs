@@ -3225,6 +3225,350 @@
      "why": "Chabahar is on Iran's south-east coast."
     }
    ]
+  },
+  "gv1": {
+   "recap": [
+    "Negative liberty is freedom from interference; positive liberty is the capacity to act.",
+    "Substantive equality allows special measures for disadvantaged groups (Articles 15(4), 16(4)).",
+    "Rawls: inequality is just only if it helps the worst off (veil of ignorance).",
+    "Indian secularism is principled distance and equal respect, not strict separation."
+   ],
+   "asks": "Concept questions: which statement best describes liberty, equality or secularism as used in the Constitution.",
+   "mains": {
+    "paper": "GS2",
+    "q": "How is Indian secularism different from the Western model? Is the difference a strength?",
+    "frame": [
+     "Define both models briefly.",
+     "Show Indian features: state reform of religion, aid to minority institutions, equal respect.",
+     "Weigh criticisms: selective intervention, communal politics.",
+     "Conclude that principled distance suits a plural society if applied evenly."
+    ]
+   },
+   "quiz": [
+    {
+     "q": "Freedom from interference by others is called:",
+     "options": [
+      "Positive liberty",
+      "Negative liberty",
+      "Natural liberty",
+      "Civil liberty"
+     ],
+     "answer": 1,
+     "why": "Isaiah Berlin called freedom from interference negative liberty; positive liberty is the capacity to act."
+    },
+    {
+     "q": "The \"veil of ignorance\" is associated with:",
+     "options": [
+      "John Locke",
+      "John Rawls",
+      "J.S. Mill",
+      "Jeremy Bentham"
+     ],
+     "answer": 1,
+     "why": "Rawls used it in A Theory of Justice (1971)."
+    }
+   ]
+  },
+  "gv2": {
+   "recap": [
+    "RPA 1950: seats, delimitation, electoral rolls. RPA 1951: conduct, disqualification, disputes.",
+    "Election petitions go to the High Court within 45 days.",
+    "Two years' jail on conviction disqualifies at once (Lily Thomas, 2013).",
+    "NOTA since 2013; electoral bonds struck down in 2024; the Model Code is not a law."
+   ],
+   "asks": "Which Act covers what, where election disputes go, and which reforms came from court rulings.",
+   "mains": {
+    "paper": "GS2",
+    "q": "Suggest electoral reforms to curb money and muscle power in Indian elections.",
+    "frame": [
+     "State the problem: criminal candidates, rising costs, opaque funding.",
+     "Steps so far: disclosure affidavits, Lily Thomas, NOTA, end of electoral bonds.",
+     "Proposals: state funding, a statutory Model Code, faster trials of legislators.",
+     "Conclude with the Election Commission's independence."
+    ]
+   },
+   "quiz": [
+    {
+     "q": "Electoral rolls are prepared under the:",
+     "options": [
+      "RPA, 1950",
+      "RPA, 1951",
+      "Delimitation Act, 2002",
+      "Election Commission Act, 2023"
+     ],
+     "answer": 0,
+     "why": "The RPA 1950 deals with seats, constituencies and electoral rolls."
+    },
+    {
+     "q": "An election petition challenging a Lok Sabha result is first heard by the:",
+     "options": [
+      "Election Commission",
+      "Supreme Court",
+      "High Court",
+      "Speaker"
+     ],
+     "answer": 2,
+     "why": "The RPA 1951 gives jurisdiction to the High Court; appeals go to the Supreme Court."
+    }
+   ]
+  },
+  "gv3": {
+   "recap": [
+    "Article 244: Fifth Schedule for Scheduled Areas, Sixth for Assam, Meghalaya, Tripura, Mizoram.",
+    "The President declares Scheduled Areas; the Governor can modify laws there.",
+    "District Councils: up to 30 members, 4 nominated by the Governor.",
+    "PESA (1996) and the Forest Rights Act (2006) empower the gram sabha."
+   ],
+   "asks": "Which states fall under which Schedule, and the powers of councils and gram sabhas.",
+   "mains": {
+    "paper": "GS2",
+    "q": "Why has PESA been weakly implemented? Suggest remedies.",
+    "frame": [
+     "Explain PESA's promise to gram sabhas.",
+     "Gaps: late state rules, officials override gram sabhas, mining pressure.",
+     "Remedies: complete rules, train gram sabhas, align forest and mining laws.",
+     "Conclude with self-rule as a constitutional promise."
+    ]
+   },
+   "quiz": [
+    {
+     "q": "Which state is NOT under the Sixth Schedule?",
+     "options": [
+      "Meghalaya",
+      "Tripura",
+      "Nagaland",
+      "Mizoram"
+     ],
+     "answer": 2,
+     "why": "Only Assam, Meghalaya, Tripura and Mizoram are under the Sixth Schedule; Nagaland has Article 371A."
+    },
+    {
+     "q": "Under the Forest Rights Act, the claim process begins at the:",
+     "options": [
+      "District Collector",
+      "Gram sabha",
+      "State Forest Department",
+      "Tribes Advisory Council"
+     ],
+     "answer": 1,
+     "why": "The gram sabha starts and checks claims under the 2006 Act."
+    }
+   ]
+  },
+  "gv4": {
+   "recap": [
+    "NCSC (338), NCST (338A, 2003) and NCBC (338B, 2018) are constitutional.",
+    "NHRC (1993) and NCW (1992) are statutory.",
+    "RPwD 2016: 21 disabilities, 4% jobs, 5% higher-education seats.",
+    "RTI: 30 days, or 48 hours for life and liberty."
+   ],
+   "asks": "Constitutional versus statutory status of commissions, and the key numbers in rights laws.",
+   "mains": {
+    "paper": "GS2",
+    "q": "Have rights-based laws improved the lives of persons with disabilities in India?",
+    "frame": [
+     "Set out the RPwD Act and the UNCRPD.",
+     "Gains: wider definition, higher reservation, accessibility rules.",
+     "Gaps: inaccessible buildings, low employment, weak data.",
+     "Conclude with accessible design and enforcement."
+    ]
+   },
+   "quiz": [
+    {
+     "q": "How many disabilities are recognised under the RPwD Act, 2016?",
+     "options": [
+      "7",
+      "14",
+      "21",
+      "25"
+     ],
+     "answer": 2,
+     "why": "The Act raised the list from 7 to 21."
+    },
+    {
+     "q": "Which body is constitutional?",
+     "options": [
+      "National Human Rights Commission",
+      "National Commission for Women",
+      "National Commission for Scheduled Tribes",
+      "National Commission for Protection of Child Rights"
+     ],
+     "answer": 2,
+     "why": "The NCST is under Article 338A; the others are statutory."
+    }
+   ]
+  },
+  "gv5": {
+   "recap": [
+    "PM-KISAN: ₹6,000 a year in three instalments.",
+    "PMFBY farmer premium: 2% kharif, 1.5% rabi, 5% commercial crops.",
+    "PMSBY ₹20 for accident cover; PMJJBY ₹436 for life cover, each ₹2 lakh.",
+    "Atal Pension: join at 18 to 40, pension from 60."
+   ],
+   "asks": "Match a scheme to its benefit, age limits and ministry; statement questions on eligibility.",
+   "mains": {
+    "paper": "GS3",
+    "q": "Has the Jan Dhan-Aadhaar-Mobile trinity transformed welfare delivery?",
+    "frame": [
+     "Explain JAM and direct benefit transfer.",
+     "Gains: leakages cut, accounts for the poor, faster transfers.",
+     "Limits: dormant accounts, exclusion from authentication failures.",
+     "Conclude with grievance redress and offline options."
+    ]
+   },
+   "quiz": [
+    {
+     "q": "The annual premium for PM Suraksha Bima Yojana is:",
+     "options": [
+      "₹12",
+      "₹20",
+      "₹330",
+      "₹436"
+     ],
+     "answer": 1,
+     "why": "PMSBY costs ₹20 a year for ₹2 lakh accident cover (raised from ₹12 in 2022)."
+    },
+    {
+     "q": "Under PMFBY, the maximum premium a farmer pays for rabi food crops is:",
+     "options": [
+      "1.5%",
+      "2%",
+      "5%",
+      "10%"
+     ],
+     "answer": 0,
+     "why": "It is 1.5% for rabi, 2% for kharif and 5% for commercial and horticultural crops."
+    }
+   ]
+  },
+  "gv6": {
+   "recap": [
+    "PM-JAY: ₹5 lakh per family a year; all aged 70+ covered since 2024.",
+    "NFSA: up to 75% rural and 50% urban; 5 kg grain per person a month.",
+    "Mid-day meal renamed PM POSHAN (2021); POSHAN Abhiyaan began 2018.",
+    "NEP 2020: 5+3+3+4 structure, 50% higher-education enrolment by 2035."
+   ],
+   "asks": "Scheme features, coverage limits and NEP 2020 targets in statement form.",
+   "mains": {
+    "paper": "GS2",
+    "q": "Why does malnutrition persist in India despite large food schemes?",
+    "frame": [
+     "State the data: stunting and anaemia from NFHS-5.",
+     "Causes: diet quality, sanitation, women's health, delivery gaps.",
+     "Schemes and limits: NFSA, PM POSHAN, POSHAN Abhiyaan.",
+     "Conclude with diverse diets, fortified foods and convergence."
+    ]
+   },
+   "quiz": [
+    {
+     "q": "Ayushman Bharat PM-JAY gives cover of up to:",
+     "options": [
+      "₹1 lakh per person",
+      "₹5 lakh per family per year",
+      "₹10 lakh per family per year",
+      "₹2 lakh per person"
+     ],
+     "answer": 1,
+     "why": "PM-JAY covers ₹5 lakh per family per year for hospital care."
+    },
+    {
+     "q": "Under NFSA, priority households get how much grain per person a month?",
+     "options": [
+      "2 kg",
+      "5 kg",
+      "10 kg",
+      "35 kg"
+     ],
+     "answer": 1,
+     "why": "5 kg per person; Antyodaya households get 35 kg per family."
+    }
+   ]
+  },
+  "gv7": {
+   "recap": [
+    "Census 2011: 121.09 crore people, sex ratio 943, literacy 74.04%.",
+    "Census is run by the Registrar General under the Home Ministry (Census Act, 1948).",
+    "NITI's MPI: about 24.8 crore left multidimensional poverty, 2013-14 to 2022-23.",
+    "NFHS-5: TFR 2.0, below the replacement level of 2.1."
+   ],
+   "asks": "Who measures what (Census, NFHS, SRS, MPI) and the headline numbers.",
+   "mains": {
+    "paper": "GS1",
+    "q": "How can India make the most of its demographic dividend?",
+    "frame": [
+     "Define the dividend and India's window.",
+     "Needs: jobs, skills, health, women's work.",
+     "Risks: jobless growth, regional ageing gaps.",
+     "Conclude with labour-intensive growth and human capital."
+    ]
+   },
+   "quiz": [
+    {
+     "q": "The decennial census is conducted by the:",
+     "options": [
+      "National Statistics Office",
+      "Registrar General and Census Commissioner, Home Ministry",
+      "NITI Aayog",
+      "Ministry of Health"
+     ],
+     "answer": 1,
+     "why": "The Registrar General under the Ministry of Home Affairs runs the census."
+    },
+    {
+     "q": "India's national Multidimensional Poverty Index is prepared by:",
+     "options": [
+      "UNDP",
+      "World Bank",
+      "NITI Aayog",
+      "RBI"
+     ],
+     "answer": 2,
+     "why": "NITI Aayog publishes the national MPI; UNDP and OPHI publish the global one."
+    }
+   ]
+  },
+  "gv8": {
+   "recap": [
+    "Articles 323A and 323B (42nd Amendment) provide for tribunals.",
+    "Lok Adalat awards are final, with no appeal and no court fee.",
+    "NALSA's patron-in-chief is the Chief Justice of India.",
+    "Mediation Act, 2023; Arbitration and Conciliation Act, 1996."
+   ],
+   "asks": "Constitutional basis of tribunals and features of Lok Adalats and alternative dispute resolution.",
+   "mains": {
+    "paper": "GS2",
+    "q": "Can alternative dispute resolution reduce the backlog in Indian courts?",
+    "frame": [
+     "State the backlog problem.",
+     "ADR tools: Lok Adalats, arbitration, mediation, Gram Nyayalayas.",
+     "Limits: enforcement, trust, trained mediators.",
+     "Conclude with pre-litigation mediation and institutional arbitration."
+    ]
+   },
+   "quiz": [
+    {
+     "q": "Lok Adalats work under the:",
+     "options": [
+      "Code of Civil Procedure",
+      "Legal Services Authorities Act, 1987",
+      "Arbitration and Conciliation Act, 1996",
+      "Gram Nyayalayas Act, 2008"
+     ],
+     "answer": 1,
+     "why": "The 1987 Act gives Lok Adalats statutory status."
+    },
+    {
+     "q": "Administrative tribunals are provided for in:",
+     "options": [
+      "Article 312",
+      "Article 323A",
+      "Article 324",
+      "Article 338"
+     ],
+     "answer": 1,
+     "why": "Article 323A, added by the 42nd Amendment, covers administrative tribunals."
+    }
+   ]
   }
  }
 }

@@ -24,8 +24,8 @@ const allText = JSON.stringify([GS, EPW, SCI]);
 
 describe("notes content", () => {
   it("has every set filled in", () => {
-    expect(GS.subjects).toHaveLength(9);
-    expect(GS.subjects.reduce((n, s) => n + s.topics.length, 0)).toBe(75);
+    expect(GS.subjects).toHaveLength(10);
+    expect(GS.subjects.reduce((n, s) => n + s.topics.length, 0)).toBe(83);
     expect(EPW.papers.map((p) => p.id)).toEqual(["gs1", "gs2", "gs3", "gs4"]);
     expect(SCI.units.flatMap((u) => u.topics).length).toBeGreaterThan(15);
   });

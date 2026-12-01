@@ -3,91 +3,419 @@
   "years": "2008–2026",
   "subjects": {
     "polity": [
-      { "theme": "Fundamental Rights and Duties", "n": 21, "topic": "p4" },
-      { "theme": "Judiciary", "n": 19, "topic": "p11" },
-      { "theme": "Directive Principles", "n": 13, "topic": "p5" },
-      { "theme": "Schedules and Parts", "n": 13, "topic": "p16" },
-      { "theme": "Parliament: procedures and bills", "n": 20, "topic": "p10" },
-      { "theme": "Union and state executive", "n": 11, "topic": "p8" },
-      { "theme": "Local self-government", "n": 9, "topic": "p13" },
-      { "theme": "Statutory and other bodies", "n": 9, "topic": "p15" }
+      {
+        "theme": "Fundamental Rights and Duties",
+        "n": 21,
+        "topic": "p4"
+      },
+      {
+        "theme": "Judiciary",
+        "n": 19,
+        "topic": "p11"
+      },
+      {
+        "theme": "Directive Principles",
+        "n": 13,
+        "topic": "p5"
+      },
+      {
+        "theme": "Schedules and Parts",
+        "n": 13,
+        "topic": "p16"
+      },
+      {
+        "theme": "Parliament: procedures and bills",
+        "n": 20,
+        "topic": "p10"
+      },
+      {
+        "theme": "Union and state executive",
+        "n": 11,
+        "topic": "p8"
+      },
+      {
+        "theme": "Local self-government",
+        "n": 9,
+        "topic": "p13"
+      },
+      {
+        "theme": "Statutory and other bodies",
+        "n": 9,
+        "topic": "p15"
+      }
     ],
     "ancient": [
-      { "theme": "Sources and literature", "n": 13, "topic": "a1" },
-      { "theme": "Medieval administration", "n": 9, "topic": "a7" },
-      { "theme": "Regional kingdoms", "n": 8, "topic": "a6" },
-      { "theme": "Indus Valley Civilisation", "n": 7, "topic": "a2" },
-      { "theme": "Gupta administration", "n": 6, "topic": "a5" },
-      { "theme": "Bhakti and Sufi movements", "n": 6, "topic": "a9" },
-      { "theme": "Vijayanagara", "n": 5, "topic": "a8" },
-      { "theme": "Vedic culture", "n": 4, "topic": "a3" }
+      {
+        "theme": "Sources and literature",
+        "n": 13,
+        "topic": "a1"
+      },
+      {
+        "theme": "Medieval administration",
+        "n": 9,
+        "topic": "a7"
+      },
+      {
+        "theme": "Regional kingdoms",
+        "n": 8,
+        "topic": "a6"
+      },
+      {
+        "theme": "Indus Valley Civilisation",
+        "n": 7,
+        "topic": "a2"
+      },
+      {
+        "theme": "Gupta administration",
+        "n": 6,
+        "topic": "a5"
+      },
+      {
+        "theme": "Bhakti and Sufi movements",
+        "n": 6,
+        "topic": "a9"
+      },
+      {
+        "theme": "Vijayanagara",
+        "n": 5,
+        "topic": "a8"
+      },
+      {
+        "theme": "Vedic culture",
+        "n": 4,
+        "topic": "a3"
+      }
     ],
     "modern": [
-      { "theme": "Freedom movement personalities", "n": 32, "topic": "m9" },
-      { "theme": "Council Acts and commissions", "n": 22, "topic": "m7" },
-      { "theme": "Non-Congress parties and organisations", "n": 14, "topic": "m2" },
-      { "theme": "British policies", "n": 20, "topic": "m8" },
-      { "theme": "Advent of Europeans", "n": 10, "topic": "m1" },
-      { "theme": "National movement, 1927 to 1932", "n": 9, "topic": "m5" },
-      { "theme": "Social reform movements", "n": 8, "topic": "m2" },
-      { "theme": "Cripps Mission and Quit India", "n": 13, "topic": "m5" }
+      {
+        "theme": "Freedom movement personalities",
+        "n": 32,
+        "topic": "m9"
+      },
+      {
+        "theme": "Council Acts and commissions",
+        "n": 22,
+        "topic": "m7"
+      },
+      {
+        "theme": "Non-Congress parties and organisations",
+        "n": 14,
+        "topic": "m2"
+      },
+      {
+        "theme": "British policies",
+        "n": 20,
+        "topic": "m8"
+      },
+      {
+        "theme": "Advent of Europeans",
+        "n": 10,
+        "topic": "m1"
+      },
+      {
+        "theme": "National movement, 1927 to 1932",
+        "n": 9,
+        "topic": "m5"
+      },
+      {
+        "theme": "Social reform movements",
+        "n": 8,
+        "topic": "m2"
+      },
+      {
+        "theme": "Cripps Mission and Quit India",
+        "n": 13,
+        "topic": "m5"
+      }
     ],
     "culture": [
-      { "theme": "Buddhist philosophy and places", "n": 16, "topic": "c6" },
-      { "theme": "Temple architecture", "n": 10, "topic": "c2" },
-      { "theme": "Music", "n": 9, "topic": "c4" },
-      { "theme": "Caves and rock-cut architecture", "n": 8, "topic": "c1" },
-      { "theme": "Jain philosophy", "n": 8, "topic": "c6" },
-      { "theme": "Painting", "n": 7, "topic": "c3" },
-      { "theme": "Art forms and dance", "n": 9, "topic": "c4" },
-      { "theme": "Festivals and UNESCO sites", "n": 8, "topic": "c5" }
+      {
+        "theme": "Buddhist philosophy and places",
+        "n": 16,
+        "topic": "c6"
+      },
+      {
+        "theme": "Temple architecture",
+        "n": 10,
+        "topic": "c2"
+      },
+      {
+        "theme": "Music",
+        "n": 9,
+        "topic": "c4"
+      },
+      {
+        "theme": "Caves and rock-cut architecture",
+        "n": 8,
+        "topic": "c1"
+      },
+      {
+        "theme": "Jain philosophy",
+        "n": 8,
+        "topic": "c6"
+      },
+      {
+        "theme": "Painting",
+        "n": 7,
+        "topic": "c3"
+      },
+      {
+        "theme": "Art forms and dance",
+        "n": 9,
+        "topic": "c4"
+      },
+      {
+        "theme": "Festivals and UNESCO sites",
+        "n": 8,
+        "topic": "c5"
+      }
     ],
     "geography": [
-      { "theme": "World map questions", "n": 32, "topic": "g8" },
-      { "theme": "Indian rivers and lakes", "n": 30, "topic": "g6" },
-      { "theme": "Oil and natural resources", "n": 14, "topic": "g5" },
-      { "theme": "Forests and vegetation", "n": 12, "topic": "g6" },
-      { "theme": "Atmosphere", "n": 11, "topic": "g3" },
-      { "theme": "Oceanography", "n": 11, "topic": "g4" },
-      { "theme": "India map questions", "n": 9, "topic": "g7" },
-      { "theme": "Geomorphology", "n": 8, "topic": "g2" }
+      {
+        "theme": "World map questions",
+        "n": 32,
+        "topic": "g8"
+      },
+      {
+        "theme": "Indian rivers and lakes",
+        "n": 30,
+        "topic": "g6"
+      },
+      {
+        "theme": "Oil and natural resources",
+        "n": 14,
+        "topic": "g5"
+      },
+      {
+        "theme": "Forests and vegetation",
+        "n": 12,
+        "topic": "g6"
+      },
+      {
+        "theme": "Atmosphere",
+        "n": 11,
+        "topic": "g3"
+      },
+      {
+        "theme": "Oceanography",
+        "n": 11,
+        "topic": "g4"
+      },
+      {
+        "theme": "India map questions",
+        "n": 9,
+        "topic": "g7"
+      },
+      {
+        "theme": "Geomorphology",
+        "n": 8,
+        "topic": "g2"
+      }
     ],
     "economy": [
-      { "theme": "Budget and fiscal policy", "n": 33, "topic": "e6" },
-      { "theme": "RBI: liquidity and functions", "n": 37, "topic": "e5" },
-      { "theme": "Capital markets", "n": 19, "topic": "e8" },
-      { "theme": "Banking regulation", "n": 17, "topic": "e5" },
-      { "theme": "Trade", "n": 17, "topic": "e7" },
-      { "theme": "Crop details and farming techniques", "n": 49, "topic": "e2" },
-      { "theme": "Inflation", "n": 14, "topic": "e4" },
-      { "theme": "GDP and national income", "n": 11, "topic": "e1" }
+      {
+        "theme": "Budget and fiscal policy",
+        "n": 33,
+        "topic": "e6"
+      },
+      {
+        "theme": "RBI: liquidity and functions",
+        "n": 37,
+        "topic": "e5"
+      },
+      {
+        "theme": "Capital markets",
+        "n": 19,
+        "topic": "e8"
+      },
+      {
+        "theme": "Banking regulation",
+        "n": 17,
+        "topic": "e5"
+      },
+      {
+        "theme": "Trade",
+        "n": 17,
+        "topic": "e7"
+      },
+      {
+        "theme": "Crop details and farming techniques",
+        "n": 49,
+        "topic": "e2"
+      },
+      {
+        "theme": "Inflation",
+        "n": 14,
+        "topic": "e4"
+      },
+      {
+        "theme": "GDP and national income",
+        "n": 11,
+        "topic": "e1"
+      }
     ],
     "environment": [
-      { "theme": "Pollution: sources", "n": 35, "topic": "v4" },
-      { "theme": "Rio conventions, UNFCCC and IPCC", "n": 26, "topic": "v6" },
-      { "theme": "Species with unusual features", "n": 23, "topic": "v8" },
-      { "theme": "Ecological theory", "n": 17, "topic": "v1" },
-      { "theme": "Environment laws", "n": 17, "topic": "v6" },
-      { "theme": "National parks", "n": 17, "topic": "v7" },
-      { "theme": "Species and habitat", "n": 16, "topic": "v8" },
-      { "theme": "Climate change", "n": 11, "topic": "v5" }
+      {
+        "theme": "Pollution: sources",
+        "n": 35,
+        "topic": "v4"
+      },
+      {
+        "theme": "Rio conventions, UNFCCC and IPCC",
+        "n": 26,
+        "topic": "v6"
+      },
+      {
+        "theme": "Species with unusual features",
+        "n": 23,
+        "topic": "v8"
+      },
+      {
+        "theme": "Ecological theory",
+        "n": 17,
+        "topic": "v1"
+      },
+      {
+        "theme": "Environment laws",
+        "n": 17,
+        "topic": "v6"
+      },
+      {
+        "theme": "National parks",
+        "n": 17,
+        "topic": "v7"
+      },
+      {
+        "theme": "Species and habitat",
+        "n": 16,
+        "topic": "v8"
+      },
+      {
+        "theme": "Climate change",
+        "n": 11,
+        "topic": "v5"
+      }
     ],
     "scitech": [
-      { "theme": "Genetics and biotechnology", "n": 26, "topic": "t1" },
-      { "theme": "General physics", "n": 24, "topic": "t6" },
-      { "theme": "Defence", "n": 20, "topic": "t5" },
-      { "theme": "Specific diseases", "n": 18, "topic": "t2" },
-      { "theme": "Communication and IT", "n": 28, "topic": "t3" },
-      { "theme": "Indian space programmes", "n": 12, "topic": "t4" },
-      { "theme": "Chemistry", "n": 14, "topic": "t6" },
-      { "theme": "Space theory", "n": 10, "topic": "t4" }
+      {
+        "theme": "Genetics and biotechnology",
+        "n": 26,
+        "topic": "t1"
+      },
+      {
+        "theme": "General physics",
+        "n": 24,
+        "topic": "t6"
+      },
+      {
+        "theme": "Defence",
+        "n": 20,
+        "topic": "t5"
+      },
+      {
+        "theme": "Specific diseases",
+        "n": 18,
+        "topic": "t2"
+      },
+      {
+        "theme": "Communication and IT",
+        "n": 28,
+        "topic": "t3"
+      },
+      {
+        "theme": "Indian space programmes",
+        "n": 12,
+        "topic": "t4"
+      },
+      {
+        "theme": "Chemistry",
+        "n": 14,
+        "topic": "t6"
+      },
+      {
+        "theme": "Space theory",
+        "n": 10,
+        "topic": "t4"
+      }
     ],
     "ir": [
-      { "theme": "Regional groupings", "n": 25, "topic": "i1" },
-      { "theme": "International reports and indices", "n": 16, "topic": "i1" },
-      { "theme": "Neighbourhood groupings", "n": 12, "topic": "i2" },
-      { "theme": "Nuclear treaties and bodies", "n": 10, "topic": "i1" },
-      { "theme": "WTO", "n": 3, "topic": "i1" }
+      {
+        "theme": "Regional groupings",
+        "n": 25,
+        "topic": "i1"
+      },
+      {
+        "theme": "International reports and indices",
+        "n": 16,
+        "topic": "i1"
+      },
+      {
+        "theme": "Neighbourhood groupings",
+        "n": 12,
+        "topic": "i2"
+      },
+      {
+        "theme": "Nuclear treaties and bodies",
+        "n": 10,
+        "topic": "i1"
+      },
+      {
+        "theme": "WTO",
+        "n": 3,
+        "topic": "i1"
+      }
+    ],
+    "gov": [
+      {
+        "theme": "Government programmes",
+        "n": 22,
+        "topic": "gv5"
+      },
+      {
+        "theme": "Political theory",
+        "n": 21,
+        "topic": "gv1"
+      },
+      {
+        "theme": "Domestic bodies and agencies",
+        "n": 16,
+        "topic": "gv8"
+      },
+      {
+        "theme": "Schemes: rural and farm",
+        "n": 11,
+        "topic": "gv5"
+      },
+      {
+        "theme": "Schemes: insurance",
+        "n": 10,
+        "topic": "gv5"
+      },
+      {
+        "theme": "Fifth and Sixth Schedules",
+        "n": 10,
+        "topic": "gv3"
+      },
+      {
+        "theme": "Schemes: health",
+        "n": 9,
+        "topic": "gv6"
+      },
+      {
+        "theme": "Elections and delimitation",
+        "n": 8,
+        "topic": "gv2"
+      },
+      {
+        "theme": "Schemes for vulnerable groups",
+        "n": 9,
+        "topic": "gv4"
+      },
+      {
+        "theme": "Census",
+        "n": 7,
+        "topic": "gv7"
+      }
     ]
   }
 }

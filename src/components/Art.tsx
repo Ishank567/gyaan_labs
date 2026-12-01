@@ -8,6 +8,7 @@ const ALIAS: Record<string, string> = {
   "Ancient & Medieval History": "History",
   "Art & Culture": "History",
   "International Relations": "Geography",
+  Governance: "Polity",
 };
 export type SceneName = "plan" | "test" | "progress" | "emptySaved" | "emptyWeak" | "emptyMock";
 const SCENES = art.scenes as Record<SceneName, string>;

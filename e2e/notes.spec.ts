@@ -93,6 +93,31 @@ test("GS: recap, topic quiz, Mains frame and quick revision mode", async ({ page
   await expect(topic.locator("details.n-mains")).toBeVisible();
 });
 
+test("GS: guided study runs four steps, schedules a review and ticks the topic", async ({ page }) => {
+  await prepare(page);
+  await page.goto("/notes/gs/gov");
+  await expect(page.getByRole("heading", { level: 1, name: /Governance/ })).toBeVisible();
+  const topic = page.locator("article#gv5");
+  await topic.getByRole("button", { name: /Start guided study/ }).click();
+  await expect(topic.getByRole("heading", { name: /Warm up/ })).toBeFocused();
+  await topic.locator(".n-gq").first().locator(".n-qo").first().click();
+  await expect(topic.locator(".n-gq").first().locator(".n-qe")).toBeVisible();
+  await topic.getByRole("button", { name: /Skip to reading|Next: read/ }).click();
+  await topic.getByRole("button", { name: "I have read it" }).click();
+  await topic.getByRole("button", { name: /Point 1: tap to check/ }).click();
+  await expect(topic.locator(".n-grecall li").first()).toContainText("PM-KISAN");
+  await topic.getByRole("button", { name: "Next: rate yourself" }).click();
+  await settle(page);
+  const axe = await new AxeBuilder({ page }).withTags(["wcag2a", "wcag2aa", "wcag21aa"]).analyze();
+  expect(axe.violations.map((v) => v.id)).toEqual([]);
+  await topic.getByRole("button", { name: /Good/ }).click();
+  await expect(topic.getByText(/Next review tomorrow/)).toBeVisible();
+  await expect(topic.getByRole("button", { name: /Studied/ })).toHaveAttribute("aria-pressed", "true");
+  await page.goto("/notes");
+  await expect(page.getByRole("heading", { name: "Due for review" })).toBeVisible();
+  await expect(page.getByText("1 coming up", { exact: false })).toBeVisible();
+});
+
 test("GS: the infographic opens in a viewer and a subject quiz scores", async ({ page }) => {
   await prepare(page);
   await page.goto("/notes/gs");
