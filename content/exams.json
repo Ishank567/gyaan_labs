@@ -1,0 +1,67 @@
+[
+ {
+  "id": "ssc",
+  "name": "SSC CGL",
+  "full": "SSC Combined Graduate Level, Tier 1",
+  "duration": "60 minutes",
+  "marking": "+2 for correct, −0.50 for wrong",
+  "subjects": [
+   "Reasoning",
+   "General Awareness",
+   "Quant",
+   "English"
+  ],
+  "pattern": [
+   {
+    "section": "General Intelligence & Reasoning",
+    "questions": 25,
+    "marks": 50
+   },
+   {
+    "section": "General Awareness",
+    "questions": 25,
+    "marks": 50
+   },
+   {
+    "section": "Quantitative Aptitude",
+    "questions": 25,
+    "marks": 50
+   },
+   {
+    "section": "English Comprehension",
+    "questions": 25,
+    "marks": 50
+   }
+  ]
+ },
+ {
+  "id": "upsc",
+  "name": "UPSC Prelims",
+  "full": "UPSC Civil Services Preliminary, GS Paper I",
+  "duration": "2 hours per paper",
+  "marking": "+2 for correct, −0.66 for wrong (GS I)",
+  "subjects": [
+   "Polity",
+   "Ancient & Medieval History",
+   "Modern History",
+   "Art & Culture",
+   "Geography",
+   "Economy",
+   "Environment",
+   "Science & Tech",
+   "International Relations"
+  ],
+  "pattern": [
+   {
+    "section": "General Studies Paper I",
+    "questions": 100,
+    "marks": 200
+   },
+   {
+    "section": "CSAT (Paper II, qualifying at 33%)",
+    "questions": 80,
+    "marks": 200
+   }
+  ]
+ }
+]

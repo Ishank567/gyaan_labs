@@ -1,0 +1,1757 @@
+[
+ {
+  "id": "s1",
+  "exam": "ssc",
+  "subject": "Quant",
+  "topic": "Percentage",
+  "question": "A shirt's price is raised by 20% and then reduced by 20%. What is the net change in price?",
+  "options": [
+   "No change",
+   "4% increase",
+   "4% decrease",
+   "2% decrease"
+  ],
+  "answer": 2,
+  "explanation": "Net change = −(20×20)/100 = −4%. Example: ₹100 → ₹120 → ₹96."
+ },
+ {
+  "id": "s2",
+  "exam": "ssc",
+  "subject": "Quant",
+  "topic": "Time and work",
+  "question": "A can finish a job in 12 days and B in 18 days. Working together, how long will they take?",
+  "options": [
+   "7.2 days",
+   "6 days",
+   "7.5 days",
+   "8 days"
+  ],
+  "answer": 0,
+  "explanation": "Together = (12×18)/(12+18) = 216/30 = 7.2 days."
+ },
+ {
+  "id": "s3",
+  "exam": "ssc",
+  "subject": "Quant",
+  "topic": "Simple and compound interest",
+  "question": "What is the simple interest on ₹5,000 at 8% per annum for 3 years?",
+  "options": [
+   "₹1,000",
+   "₹1,200",
+   "₹1,250",
+   "₹1,300"
+  ],
+  "answer": 1,
+  "explanation": "SI = 5000 × 8 × 3 / 100 = ₹1,200."
+ },
+ {
+  "id": "s4",
+  "exam": "ssc",
+  "subject": "Quant",
+  "topic": "Simple and compound interest",
+  "question": "What is the compound interest on ₹10,000 at 10% per annum for 2 years, compounded annually?",
+  "options": [
+   "₹2,000",
+   "₹2,100",
+   "₹2,110",
+   "₹2,200"
+  ],
+  "answer": 1,
+  "explanation": "Amount = 10000 × 1.1 × 1.1 = ₹12,100, so CI = ₹2,100."
+ },
+ {
+  "id": "s5",
+  "exam": "ssc",
+  "subject": "Quant",
+  "topic": "Ratio and proportion",
+  "question": "If A : B = 2 : 3 and B : C = 4 : 5, find A : B : C.",
+  "options": [
+   "2 : 3 : 5",
+   "8 : 12 : 15",
+   "4 : 6 : 5",
+   "8 : 15 : 12"
+  ],
+  "answer": 1,
+  "explanation": "Make B equal: A:B = 8:12 and B:C = 12:15, so A:B:C = 8:12:15."
+ },
+ {
+  "id": "s6",
+  "exam": "ssc",
+  "subject": "Quant",
+  "topic": "Speed, time and distance",
+  "question": "A 150 m long train runs at 54 km/h. How long does it take to pass a pole?",
+  "options": [
+   "8 s",
+   "9 s",
+   "10 s",
+   "12 s"
+  ],
+  "answer": 2,
+  "explanation": "54 km/h = 54 × 5/18 = 15 m/s. Time = 150/15 = 10 s."
+ },
+ {
+  "id": "s7",
+  "exam": "ssc",
+  "subject": "Quant",
+  "topic": "Geometry and mensuration",
+  "question": "Find the area of a triangle with sides 6 cm, 8 cm and 10 cm.",
+  "options": [
+   "24 cm²",
+   "30 cm²",
+   "40 cm²",
+   "48 cm²"
+  ],
+  "answer": 0,
+  "explanation": "6² + 8² = 10², so it is right-angled. Area = ½ × 6 × 8 = 24 cm²."
+ },
+ {
+  "id": "s8",
+  "exam": "ssc",
+  "subject": "Quant",
+  "topic": "Profit and loss",
+  "question": "An article bought for ₹400 is sold for ₹460. What is the profit percentage?",
+  "options": [
+   "12%",
+   "13.5%",
+   "15%",
+   "16%"
+  ],
+  "answer": 2,
+  "explanation": "Profit = ₹60. Profit % = 60/400 × 100 = 15%."
+ },
+ {
+  "id": "s9",
+  "exam": "ssc",
+  "subject": "Reasoning",
+  "topic": "Number and letter series",
+  "question": "Find the next term: 2, 6, 12, 20, 30, ?",
+  "options": [
+   "40",
+   "42",
+   "44",
+   "36"
+  ],
+  "answer": 1,
+  "explanation": "Terms are n(n+1): 1×2, 2×3, 3×4, 4×5, 5×6, so next is 6×7 = 42."
+ },
+ {
+  "id": "s10",
+  "exam": "ssc",
+  "subject": "Reasoning",
+  "topic": "Coding-decoding",
+  "question": "If CAT is coded as DBU, how is DOG coded?",
+  "options": [
+   "EPH",
+   "EOH",
+   "DPH",
+   "FPI"
+  ],
+  "answer": 0,
+  "explanation": "Each letter moves one place forward: D→E, O→P, G→H."
+ },
+ {
+  "id": "s11",
+  "exam": "ssc",
+  "subject": "Reasoning",
+  "topic": "Analogy and classification",
+  "question": "Doctor : Hospital :: Teacher : ?",
+  "options": [
+   "Student",
+   "Book",
+   "School",
+   "Class test"
+  ],
+  "answer": 2,
+  "explanation": "The relation is person : place of work."
+ },
+ {
+  "id": "s12",
+  "exam": "ssc",
+  "subject": "Reasoning",
+  "topic": "Direction sense",
+  "question": "Ravi walks 5 km north, turns right and walks 3 km, then turns right again and walks 5 km. How far is he from his start?",
+  "options": [
+   "3 km",
+   "5 km",
+   "8 km",
+   "13 km"
+  ],
+  "answer": 0,
+  "explanation": "North 5, east 3, south 5. He ends 3 km east of the start."
+ },
+ {
+  "id": "s13",
+  "exam": "ssc",
+  "subject": "Reasoning",
+  "topic": "Analogy and classification",
+  "question": "Pick the odd one out: 121, 169, 196, 210",
+  "options": [
+   "121",
+   "169",
+   "196",
+   "210"
+  ],
+  "answer": 3,
+  "explanation": "121, 169 and 196 are perfect squares (11², 13², 14²). 210 is not."
+ },
+ {
+  "id": "s14",
+  "exam": "ssc",
+  "subject": "Reasoning",
+  "topic": "Coding-decoding",
+  "question": "If PENCIL is written as LICNEP, how is ERASER written?",
+  "options": [
+   "RESARE",
+   "RESAER",
+   "ERSARE",
+   "RASERE"
+  ],
+  "answer": 0,
+  "explanation": "The word is written in reverse: E-R-A-S-E-R becomes R-E-S-A-R-E."
+ },
+ {
+  "id": "s15",
+  "exam": "ssc",
+  "subject": "English",
+  "topic": "Synonyms and antonyms",
+  "question": "Choose the synonym of ABUNDANT.",
+  "options": [
+   "Scarce",
+   "Plentiful",
+   "Rare",
+   "Meagre"
+  ],
+  "answer": 1,
+  "explanation": "Abundant means existing in large quantities: plentiful."
+ },
+ {
+  "id": "s16",
+  "exam": "ssc",
+  "subject": "English",
+  "topic": "Synonyms and antonyms",
+  "question": "Choose the antonym of CANDID.",
+  "options": [
+   "Frank",
+   "Honest",
+   "Evasive",
+   "Open"
+  ],
+  "answer": 2,
+  "explanation": "Candid means truthful and direct. Its opposite is evasive."
+ },
+ {
+  "id": "s17",
+  "exam": "ssc",
+  "subject": "English",
+  "topic": "Idioms and phrases",
+  "question": "What does the idiom 'bite the bullet' mean?",
+  "options": [
+   "To act hastily",
+   "To face a difficult situation bravely",
+   "To speak rudely",
+   "To give up"
+  ],
+  "answer": 1,
+  "explanation": "To bite the bullet is to accept something unpleasant and face it with courage."
+ },
+ {
+  "id": "s18",
+  "exam": "ssc",
+  "subject": "English",
+  "topic": "Error spotting",
+  "question": "Find the part with an error:\n'Each of the students / have submitted / their assignment / on time.'",
+  "options": [
+   "Each of the students",
+   "have submitted",
+   "their assignment",
+   "on time"
+  ],
+  "answer": 1,
+  "explanation": "'Each' takes a singular verb, so it should be 'has submitted'."
+ },
+ {
+  "id": "s19",
+  "exam": "ssc",
+  "subject": "English",
+  "topic": "Fill in the blanks",
+  "question": "She has been working here ____ 2019.",
+  "options": [
+   "for",
+   "since",
+   "from",
+   "by"
+  ],
+  "answer": 1,
+  "explanation": "Use 'since' with a point in time."
+ },
+ {
+  "id": "s20",
+  "exam": "ssc",
+  "subject": "English",
+  "topic": "One-word substitution",
+  "question": "One who cannot be corrected:",
+  "options": [
+   "Incorrigible",
+   "Invincible",
+   "Infallible",
+   "Indelible"
+  ],
+  "answer": 0,
+  "explanation": "Incorrigible means not able to be corrected or reformed."
+ },
+ {
+  "id": "s21",
+  "exam": "ssc",
+  "subject": "General Awareness",
+  "topic": "Modern India and freedom struggle",
+  "question": "In which year was the Battle of Plassey fought?",
+  "options": [
+   "1757",
+   "1764",
+   "1857",
+   "1748"
+  ],
+  "answer": 0,
+  "explanation": "Robert Clive's East India Company forces defeated Siraj-ud-Daulah at Plassey in 1757."
+ },
+ {
+  "id": "s22",
+  "exam": "ssc",
+  "subject": "General Awareness",
+  "topic": "Indian Polity",
+  "question": "Which Article of the Constitution protects life and personal liberty?",
+  "options": [
+   "Article 14",
+   "Article 19",
+   "Article 21",
+   "Article 32"
+  ],
+  "answer": 2,
+  "explanation": "Article 21: no person shall be deprived of life or personal liberty except by procedure established by law."
+ },
+ {
+  "id": "s23",
+  "exam": "ssc",
+  "subject": "General Awareness",
+  "topic": "General Science",
+  "question": "Which is the largest planet in the Solar System?",
+  "options": [
+   "Saturn",
+   "Jupiter",
+   "Neptune",
+   "Earth"
+  ],
+  "answer": 1,
+  "explanation": "Jupiter is the largest planet, more than 11 times Earth's diameter."
+ },
+ {
+  "id": "s24",
+  "exam": "ssc",
+  "subject": "General Awareness",
+  "topic": "General Science",
+  "question": "Deficiency of which vitamin causes scurvy?",
+  "options": [
+   "Vitamin A",
+   "Vitamin B12",
+   "Vitamin C",
+   "Vitamin D"
+  ],
+  "answer": 2,
+  "explanation": "Scurvy is caused by a lack of Vitamin C (ascorbic acid)."
+ },
+ {
+  "id": "s25",
+  "exam": "ssc",
+  "subject": "General Awareness",
+  "topic": "Ancient and medieval history",
+  "question": "Who founded the Arya Samaj in 1875?",
+  "options": [
+   "Raja Ram Mohan Roy",
+   "Swami Vivekananda",
+   "Swami Dayananda Saraswati",
+   "Ishwar Chandra Vidyasagar"
+  ],
+  "answer": 2,
+  "explanation": "Swami Dayananda Saraswati founded the Arya Samaj in Bombay in 1875."
+ },
+ {
+  "id": "s26",
+  "exam": "ssc",
+  "subject": "General Awareness",
+  "topic": "Geography",
+  "question": "Which river is known as the 'Dakshin Ganga'?",
+  "options": [
+   "Krishna",
+   "Kaveri",
+   "Godavari",
+   "Mahanadi"
+  ],
+  "answer": 2,
+  "explanation": "The Godavari, the longest river of peninsular India, is called Dakshin Ganga."
+ },
+ {
+  "id": "s27",
+  "exam": "ssc",
+  "subject": "General Awareness",
+  "topic": "General Science",
+  "question": "What is the chemical symbol for sodium?",
+  "options": [
+   "S",
+   "So",
+   "Na",
+   "Sd"
+  ],
+  "answer": 2,
+  "explanation": "Na comes from the Latin name natrium."
+ },
+ {
+  "id": "u1",
+  "exam": "upsc",
+  "subject": "Polity",
+  "topic": "Fundamental Rights and Duties",
+  "question": "Fundamental Duties were added to the Constitution by which amendment?",
+  "options": [
+   "24th Amendment, 1971",
+   "42nd Amendment, 1976",
+   "44th Amendment, 1978",
+   "52nd Amendment, 1985"
+  ],
+  "answer": 1,
+  "explanation": "The 42nd Amendment (1976) added Part IVA, Article 51A, on the Swaran Singh Committee's recommendation."
+ },
+ {
+  "id": "u2",
+  "exam": "upsc",
+  "subject": "Polity",
+  "topic": "DPSP",
+  "question": "The Directive Principles of State Policy were borrowed from the constitution of:",
+  "options": [
+   "USA",
+   "Ireland",
+   "Canada",
+   "Australia"
+  ],
+  "answer": 1,
+  "explanation": "India adopted the idea of Directive Principles from the Irish Constitution of 1937."
+ },
+ {
+  "id": "u3",
+  "exam": "upsc",
+  "subject": "Polity",
+  "topic": "Parliament",
+  "question": "Consider the following statements about the Rajya Sabha:\n1. It is a permanent body and is not subject to dissolution.\n2. One-third of its members retire every second year.\nWhich of the statements given above is/are correct?",
+  "options": [
+   "1 only",
+   "2 only",
+   "Both 1 and 2",
+   "Neither 1 nor 2"
+  ],
+  "answer": 2,
+  "explanation": "Both are correct under Article 83(1). Members serve six-year terms, with one-third retiring every two years."
+ },
+ {
+  "id": "u4",
+  "exam": "upsc",
+  "subject": "Polity",
+  "topic": "Constitutional and statutory bodies",
+  "question": "Who appoints the Comptroller and Auditor General of India?",
+  "options": [
+   "Prime Minister",
+   "President",
+   "Speaker of Lok Sabha",
+   "Chief Justice of India"
+  ],
+  "answer": 1,
+  "explanation": "The CAG is appointed by the President by warrant under hand and seal (Article 148)."
+ },
+ {
+  "id": "u5",
+  "exam": "upsc",
+  "subject": "Modern History",
+  "topic": "National movement 1918 to 1929",
+  "question": "Who presided over the 1929 Lahore session of the Indian National Congress, where Purna Swaraj was adopted?",
+  "options": [
+   "Motilal Nehru",
+   "Jawaharlal Nehru",
+   "Subhas Chandra Bose",
+   "Sardar Patel"
+  ],
+  "answer": 1,
+  "explanation": "Jawaharlal Nehru presided; the Purna Swaraj resolution was passed in December 1929."
+ },
+ {
+  "id": "u6",
+  "exam": "upsc",
+  "subject": "Modern History",
+  "topic": "Economic impact of British rule",
+  "question": "The Permanent Settlement of Bengal (1793) was introduced by=",
+  "options": [
+   "Warren Hastings",
+   "Lord Cornwallis",
+   "Lord Wellesley",
+   "Lord Dalhousie"
+  ],
+  "answer": 1,
+  "explanation": "Lord Cornwallis introduced the Permanent Settlement, fixing land revenue with zamindars."
+ },
+ {
+  "id": "u7",
+  "exam": "upsc",
+  "subject": "Ancient & Medieval History",
+  "topic": "Mauryan age",
+  "question": "Most of Ashoka's inscriptions were written in which script?",
+  "options": [
+   "Devanagari",
+   "Brahmi",
+   "Sharada",
+   "Grantha"
+  ],
+  "answer": 1,
+  "explanation": "Most edicts use Brahmi; those in the north-west use Kharosthi, and a few use Greek and Aramaic."
+ },
+ {
+  "id": "u8",
+  "exam": "upsc",
+  "subject": "Modern History",
+  "topic": "National movement 1885 to 1918",
+  "question": "The Champaran Satyagraha of 1917 was launched in support of=",
+  "options": [
+   "Mill workers",
+   "Indigo cultivators",
+   "Salt makers",
+   "Tea plantation labourers"
+  ],
+  "answer": 1,
+  "explanation": "Gandhi took up the cause of peasants forced to grow indigo under the tinkathia system."
+ },
+ {
+  "id": "u9",
+  "exam": "upsc",
+  "subject": "Geography",
+  "topic": "Indian geography",
+  "question": "The Tropic of Cancer does NOT pass through which of these states?",
+  "options": [
+   "Gujarat",
+   "Rajasthan",
+   "Madhya Pradesh",
+   "Odisha"
+  ],
+  "answer": 3,
+  "explanation": "It crosses Gujarat, Rajasthan, MP, Chhattisgarh, Jharkhand, West Bengal, Tripura and Mizoram, but not Odisha."
+ },
+ {
+  "id": "u10",
+  "exam": "upsc",
+  "subject": "Geography",
+  "topic": "Indian geography",
+  "question": "Which is the oldest mountain range in India?",
+  "options": [
+   "Himalayas",
+   "Western Ghats",
+   "Aravalli",
+   "Vindhya"
+  ],
+  "answer": 2,
+  "explanation": "The Aravallis are among the oldest fold mountains in the world."
+ },
+ {
+  "id": "u11",
+  "exam": "upsc",
+  "subject": "Geography",
+  "topic": "Indian geography",
+  "question": "Black soil is best suited for which crop?",
+  "options": [
+   "Rice",
+   "Tea",
+   "Cotton",
+   "Jute"
+  ],
+  "answer": 2,
+  "explanation": "Black (regur) soil retains moisture and is rich in lime and iron, ideal for cotton."
+ },
+ {
+  "id": "u12",
+  "exam": "upsc",
+  "subject": "Economy",
+  "topic": "Money and banking",
+  "question": "The repo rate is the rate at which=",
+  "options": [
+   "Banks lend to the public",
+   "The RBI lends to commercial banks",
+   "Banks park surplus funds with the RBI",
+   "The government borrows from the RBI"
+  ],
+  "answer": 1,
+  "explanation": "Repo is the rate at which the RBI lends short-term funds to banks against government securities."
+ },
+ {
+  "id": "u13",
+  "exam": "upsc",
+  "subject": "Economy",
+  "topic": "Taxation and public finance",
+  "question": "GST was introduced through which Constitutional Amendment Act?",
+  "options": [
+   "99th",
+   "100th",
+   "101st",
+   "103rd"
+  ],
+  "answer": 2,
+  "explanation": "The Constitution (One Hundred and First Amendment) Act, 2016 enabled GST from 1 July 2017."
+ },
+ {
+  "id": "u14",
+  "exam": "upsc",
+  "subject": "Environment",
+  "topic": "Protected areas",
+  "question": "Which of the following is a Ramsar site?",
+  "options": [
+   "Chilika Lake",
+   "Hussain Sagar",
+   "Ulsoor Lake",
+   "Powai Lake"
+  ],
+  "answer": 0,
+  "explanation": "Chilika Lake was one of India's first two Ramsar sites, designated in 1981 along with Keoladeo."
+ },
+ {
+  "id": "u15",
+  "exam": "upsc",
+  "subject": "Environment",
+  "topic": "Species",
+  "question": "Project Tiger was launched in which year?",
+  "options": [
+   "1972",
+   "1973",
+   "1980",
+   "1986"
+  ],
+  "answer": 1,
+  "explanation": "Project Tiger began on 1 April 1973 at Jim Corbett National Park."
+ },
+ {
+  "id": "u16",
+  "exam": "upsc",
+  "subject": "Science & Tech",
+  "topic": "Everyday science",
+  "question": "Which gas makes up the largest share of Earth's atmosphere?",
+  "options": [
+   "Oxygen",
+   "Nitrogen",
+   "Argon",
+   "Carbon dioxide"
+  ],
+  "answer": 1,
+  "explanation": "Nitrogen is about 78% of dry air by volume; oxygen is about 21%."
+ },
+ {
+  "id": "u17",
+  "exam": "upsc",
+  "subject": "Science & Tech",
+  "topic": "Space technology",
+  "question": "Chandrayaan-3's lander touched down near which region of the Moon?",
+  "options": [
+   "Equator",
+   "North pole region",
+   "South pole region",
+   "Far side centre"
+  ],
+  "answer": 2,
+  "explanation": "Vikram landed near the lunar south pole region on 23 August 2023."
+ },
+ {
+  "id": "u18",
+  "exam": "upsc",
+  "subject": "Environment",
+  "topic": "Pollution",
+  "question": "'Bharat Stage' norms in India relate to=",
+  "options": [
+   "Water quality",
+   "Vehicle emissions",
+   "Noise levels",
+   "Building safety"
+  ],
+  "answer": 1,
+  "explanation": "Bharat Stage (BS) norms set emission limits for vehicles; BS-VI applies from April 2020."
+ },
+ {
+  "id": "u19",
+  "exam": "upsc",
+  "subject": "Polity",
+  "topic": "Salient features and Preamble",
+  "question": "Consider the following statements:\n1. The words 'Socialist' and 'Secular' were added to the Preamble by the 42nd Amendment.\n2. In Kesavananda Bharati (1973), the Supreme Court held that the Preamble is part of the Constitution.\nWhich of the statements given above is/are correct?",
+  "options": [
+   "1 only",
+   "2 only",
+   "Both 1 and 2",
+   "Neither 1 nor 2"
+  ],
+  "answer": 2,
+  "explanation": "Both are correct. The 42nd Amendment (1976) added 'Socialist', 'Secular' and 'Integrity'. Kesavananda Bharati overruled the Berubari (1960) view that the Preamble is not part of the Constitution."
+ },
+ {
+  "id": "u20",
+  "exam": "upsc",
+  "subject": "Polity",
+  "topic": "Fundamental Rights and Duties",
+  "question": "Which writ does a higher court issue to quash an order already passed by a lower court that acted beyond its jurisdiction?",
+  "options": [
+   "Mandamus",
+   "Certiorari",
+   "Quo warranto",
+   "Habeas corpus"
+  ],
+  "answer": 1,
+  "explanation": "Certiorari quashes an order already made. Prohibition is used earlier, to stop proceedings that are still going on."
+ },
+ {
+  "id": "u21",
+  "exam": "upsc",
+  "subject": "Polity",
+  "topic": "Emergency provisions",
+  "question": "The 44th Amendment (1978) replaced which ground for proclaiming a national emergency under Article 352?",
+  "options": [
+   "'External aggression' with 'war'",
+   "'Internal disturbance' with 'armed rebellion'",
+   "'War' with 'armed conflict'",
+   "'Armed rebellion' with 'internal unrest'"
+  ],
+  "answer": 1,
+  "explanation": "After the 1975 Emergency, the 44th Amendment narrowed the ground from 'internal disturbance' to 'armed rebellion' and required written advice from the Cabinet."
+ },
+ {
+  "id": "u22",
+  "exam": "upsc",
+  "subject": "Polity",
+  "topic": "Anti-defection law",
+  "question": "The Tenth Schedule, which deals with disqualification on grounds of defection, was added by which Amendment?",
+  "options": [
+   "42nd Amendment, 1976",
+   "44th Amendment, 1978",
+   "52nd Amendment, 1985",
+   "91st Amendment, 2003"
+  ],
+  "answer": 2,
+  "explanation": "The 52nd Amendment (1985) added the Tenth Schedule. The 91st Amendment later removed the 'split' exception."
+ },
+ {
+  "id": "u23",
+  "exam": "upsc",
+  "subject": "Polity",
+  "topic": "Local government",
+  "question": "Consider the following statements about the 73rd Constitutional Amendment:\n1. It added the Eleventh Schedule listing 29 subjects.\n2. It reserves at least one-third of seats in panchayats for women.\n3. Panchayat elections are conducted by the State Election Commission.\nWhich of the statements given above is/are correct?",
+  "options": [
+   "1 and 2 only",
+   "2 and 3 only",
+   "1 and 3 only",
+   "1, 2 and 3"
+  ],
+  "answer": 3,
+  "explanation": "All three are correct (Articles 243G, 243D and 243K)."
+ },
+ {
+  "id": "u24",
+  "exam": "upsc",
+  "subject": "Polity",
+  "topic": "President and Vice-President",
+  "question": "The Vice-President of India is elected by:",
+  "options": [
+   "Elected members of both Houses of Parliament only",
+   "Members of both Houses of Parliament, including nominated members",
+   "Members of Parliament and of the state legislative assemblies",
+   "Members of the Rajya Sabha only"
+  ],
+  "answer": 1,
+  "explanation": "Under Article 66, the electoral college is all members of both Houses, nominated members included. State MLAs vote for the President, not the Vice-President."
+ },
+ {
+  "id": "u25",
+  "exam": "upsc",
+  "subject": "Polity",
+  "topic": "Constitutional and statutory bodies",
+  "question": "Which of the following is NOT a constitutional body?",
+  "options": [
+   "Finance Commission",
+   "Election Commission of India",
+   "NITI Aayog",
+   "Union Public Service Commission"
+  ],
+  "answer": 2,
+  "explanation": "NITI Aayog was created in 2015 by a Union Cabinet resolution. The others are set up under Articles 280, 324 and 315."
+ },
+ {
+  "id": "u26",
+  "exam": "upsc",
+  "subject": "Polity",
+  "topic": "Amendment and basic structure",
+  "question": "Consider the following statements about a Constitution Amendment Bill under Article 368:\n1. It can be introduced in either House of Parliament.\n2. It needs the President's prior recommendation.\n3. A joint sitting can be called if the two Houses disagree.\nWhich of the statements given above is/are correct?",
+  "options": [
+   "1 only",
+   "1 and 2 only",
+   "2 and 3 only",
+   "1, 2 and 3"
+  ],
+  "answer": 0,
+  "explanation": "Only 1 is correct. No prior Presidential recommendation is needed, and there is no joint sitting for amendment bills; each House must pass it separately."
+ },
+ {
+  "id": "u27",
+  "exam": "upsc",
+  "subject": "Ancient & Medieval History",
+  "topic": "Harappan civilisation",
+  "question": "Which Harappan site is known for a dockyard?",
+  "options": [
+   "Lothal",
+   "Kalibangan",
+   "Banawali",
+   "Rakhigarhi"
+  ],
+  "answer": 0,
+  "explanation": "Lothal in Gujarat had a brick dockyard linked to an old course of the Sabarmati. Kalibangan is known for a ploughed field and fire altars."
+ },
+ {
+  "id": "u28",
+  "exam": "upsc",
+  "subject": "Ancient & Medieval History",
+  "topic": "Vedic period",
+  "question": "Consider the following statements:\n1. The Rigveda is the oldest of the four Vedas.\n2. The Sama Veda is regarded as the source of Indian classical music.\nWhich of the statements given above is/are correct?",
+  "options": [
+   "1 only",
+   "2 only",
+   "Both 1 and 2",
+   "Neither 1 nor 2"
+  ],
+  "answer": 2,
+  "explanation": "Both are correct. The Sama Veda sets Rigvedic hymns to melodies for chanting."
+ },
+ {
+  "id": "u29",
+  "exam": "upsc",
+  "subject": "Ancient & Medieval History",
+  "topic": "Gupta age",
+  "question": "The Prayag Prashasti on the Allahabad pillar, composed by Harishena, describes the achievements of:",
+  "options": [
+   "Chandragupta I",
+   "Samudragupta",
+   "Chandragupta II",
+   "Skandagupta"
+  ],
+  "answer": 1,
+  "explanation": "Harishena was Samudragupta's court poet. The inscription lists his campaigns in north and south India."
+ },
+ {
+  "id": "u30",
+  "exam": "upsc",
+  "subject": "Ancient & Medieval History",
+  "topic": "Post-Gupta and southern dynasties",
+  "question": "Consider the following pairs of dynasty and capital:\n1. Pallavas : Kanchipuram\n2. Chalukyas of Badami : Vatapi\n3. Rashtrakutas : Manyakheta\nHow many of the pairs given above are correctly matched?",
+  "options": [
+   "Only one pair",
+   "Only two pairs",
+   "All three pairs",
+   "None of the pairs"
+  ],
+  "answer": 2,
+  "explanation": "All three pairs are correct. Vatapi is the old name of Badami; Manyakheta is in present-day Karnataka."
+ },
+ {
+  "id": "u31",
+  "exam": "upsc",
+  "subject": "Ancient & Medieval History",
+  "topic": "Delhi Sultanate",
+  "question": "Market reforms with fixed prices for grain and other goods are associated with which Sultan?",
+  "options": [
+   "Iltutmish",
+   "Balban",
+   "Alauddin Khalji",
+   "Muhammad bin Tughlaq"
+  ],
+  "answer": 2,
+  "explanation": "Alauddin Khalji fixed prices and set up market controllers (shahna-i-mandi) to supply a large army cheaply."
+ },
+ {
+  "id": "u32",
+  "exam": "upsc",
+  "subject": "Ancient & Medieval History",
+  "topic": "Vijayanagara and regional kingdoms",
+  "question": "The Vijayanagara Empire was founded in 1336 by:",
+  "options": [
+   "Krishnadevaraya",
+   "Harihara and Bukka",
+   "Deva Raya I",
+   "Ramaraya"
+  ],
+  "answer": 1,
+  "explanation": "The brothers Harihara and Bukka of the Sangama dynasty founded it. Krishnadevaraya of the Tuluva dynasty ruled later, from 1509."
+ },
+ {
+  "id": "u33",
+  "exam": "upsc",
+  "subject": "Ancient & Medieval History",
+  "topic": "Bhakti and Sufi movements",
+  "question": "Consider the following statements:\n1. Verses of Kabir are included in the Guru Granth Sahib.\n2. Mirabai composed devotional songs addressed to Krishna.\nWhich of the statements given above is/are correct?",
+  "options": [
+   "1 only",
+   "2 only",
+   "Both 1 and 2",
+   "Neither 1 nor 2"
+  ],
+  "answer": 2,
+  "explanation": "Both are correct. The Guru Granth Sahib includes compositions of several Bhakti saints besides the Sikh Gurus."
+ },
+ {
+  "id": "u34",
+  "exam": "upsc",
+  "subject": "Ancient & Medieval History",
+  "topic": "Mughal period",
+  "question": "The mansabdari system, which ranked officials by the number of troops they maintained, was introduced by:",
+  "options": [
+   "Babur",
+   "Humayun",
+   "Akbar",
+   "Shah Jahan"
+  ],
+  "answer": 2,
+  "explanation": "Akbar introduced the mansabdari system, with zat (personal rank) and sawar (cavalry) ranks."
+ },
+ {
+  "id": "u35",
+  "exam": "upsc",
+  "subject": "Modern History",
+  "topic": "Constitutional and administrative development",
+  "question": "Which Act ended the East India Company's monopoly of trade with India, except in tea and trade with China?",
+  "options": [
+   "Charter Act of 1793",
+   "Charter Act of 1813",
+   "Charter Act of 1833",
+   "Charter Act of 1853"
+  ],
+  "answer": 1,
+  "explanation": "The Charter Act of 1813 ended the trade monopoly and set aside ₹1 lakh a year for education. The 1833 Act ended the Company's commercial role entirely."
+ },
+ {
+  "id": "u36",
+  "exam": "upsc",
+  "subject": "Modern History",
+  "topic": "Advent of Europeans and British expansion",
+  "question": "The Doctrine of Lapse, under which Satara, Jhansi and Nagpur were annexed, is associated with:",
+  "options": [
+   "Lord Wellesley",
+   "Lord Dalhousie",
+   "Lord Hastings",
+   "Lord Canning"
+  ],
+  "answer": 1,
+  "explanation": "Dalhousie (1848 to 1856) annexed states whose rulers died without a natural heir. Wellesley is linked to Subsidiary Alliance."
+ },
+ {
+  "id": "u37",
+  "exam": "upsc",
+  "subject": "Modern History",
+  "topic": "National movement 1885 to 1918",
+  "question": "Consider the following statements about the Indian National Congress:\n1. Its first session was held in Bombay in 1885.\n2. W.C. Bonnerjee presided over the first session.\nWhich of the statements given above is/are correct?",
+  "options": [
+   "1 only",
+   "2 only",
+   "Both 1 and 2",
+   "Neither 1 nor 2"
+  ],
+  "answer": 2,
+  "explanation": "Both are correct. The session was held in December 1885 at Gokuldas Tejpal Sanskrit College, Bombay, with 72 delegates."
+ },
+ {
+  "id": "u38",
+  "exam": "upsc",
+  "subject": "Modern History",
+  "topic": "National movement 1885 to 1918",
+  "question": "The Partition of Bengal (1905) was carried out when the Viceroy was:",
+  "options": [
+   "Lord Ripon",
+   "Lord Curzon",
+   "Lord Minto",
+   "Lord Hardinge"
+  ],
+  "answer": 1,
+  "explanation": "Curzon announced the partition in 1905. It was annulled in 1911 under Hardinge."
+ },
+ {
+  "id": "u39",
+  "exam": "upsc",
+  "subject": "Modern History",
+  "topic": "National movement 1918 to 1929",
+  "question": "Which movement did Gandhi withdraw after the Chauri Chaura incident of February 1922?",
+  "options": [
+   "Khilafat Movement",
+   "Non-Cooperation Movement",
+   "Civil Disobedience Movement",
+   "Quit India Movement"
+  ],
+  "answer": 1,
+  "explanation": "After a crowd set fire to a police station at Chauri Chaura, Gandhi called off Non-Cooperation, saying people were not yet ready for non-violent struggle."
+ },
+ {
+  "id": "u40",
+  "exam": "upsc",
+  "subject": "Modern History",
+  "topic": "National movement 1930 to 1947",
+  "question": "The Poona Pact of 1932 was an agreement between:",
+  "options": [
+   "Gandhi and Jinnah",
+   "Gandhi and B.R. Ambedkar",
+   "Nehru and Ambedkar",
+   "Gandhi and Lord Irwin"
+  ],
+  "answer": 1,
+  "explanation": "It replaced separate electorates for the Depressed Classes (from the Communal Award) with reserved seats in joint electorates."
+ },
+ {
+  "id": "u41",
+  "exam": "upsc",
+  "subject": "Modern History",
+  "topic": "Peasant, tribal and socio-religious movements",
+  "question": "The Brahmo Samaj was founded in 1828 by:",
+  "options": [
+   "Debendranath Tagore",
+   "Keshab Chandra Sen",
+   "Raja Ram Mohan Roy",
+   "Ishwar Chandra Vidyasagar"
+  ],
+  "answer": 2,
+  "explanation": "Ram Mohan Roy founded the Brahmo Sabha in 1828, later called the Brahmo Samaj. Debendranath Tagore and Keshab Chandra Sen led it afterwards."
+ },
+ {
+  "id": "u42",
+  "exam": "upsc",
+  "subject": "Modern History",
+  "topic": "National movement 1930 to 1947",
+  "question": "Who among the following was NOT a member of the Cabinet Mission of 1946?",
+  "options": [
+   "Lord Pethick-Lawrence",
+   "Sir Stafford Cripps",
+   "A.V. Alexander",
+   "Lord Wavell"
+  ],
+  "answer": 3,
+  "explanation": "The three members were Pethick-Lawrence, Cripps and Alexander. Wavell was the Viceroy at the time."
+ },
+ {
+  "id": "u43",
+  "exam": "upsc",
+  "subject": "Modern History",
+  "topic": "Education, press and personalities",
+  "question": "Bal Gangadhar Tilak ran which of these newspapers?",
+  "options": [
+   "Kesari",
+   "Young India",
+   "Al-Hilal",
+   "Bombay Chronicle"
+  ],
+  "answer": 0,
+  "explanation": "Tilak ran Kesari (Marathi) and Mahratta (English). Young India was Gandhi's, Al-Hilal was Maulana Azad's, Bombay Chronicle was founded by Pherozeshah Mehta."
+ },
+ {
+  "id": "u44",
+  "exam": "upsc",
+  "subject": "Art & Culture",
+  "topic": "Temple architecture",
+  "question": "Which style of temple architecture is marked by a pyramidal vimana and large gateway towers called gopurams?",
+  "options": [
+   "Nagara",
+   "Dravida",
+   "Vesara",
+   "Indo-Saracenic"
+  ],
+  "answer": 1,
+  "explanation": "Dravida temples, like the Brihadeeswara at Thanjavur, have a stepped pyramidal vimana. Nagara temples have a curved shikhara."
+ },
+ {
+  "id": "u45",
+  "exam": "upsc",
+  "subject": "Art & Culture",
+  "topic": "Music, dance and martial arts",
+  "question": "Kathakali is a classical dance form of:",
+  "options": [
+   "Tamil Nadu",
+   "Karnataka",
+   "Kerala",
+   "Andhra Pradesh"
+  ],
+  "answer": 2,
+  "explanation": "Kathakali comes from Kerala, as does Mohiniyattam. Bharatanatyam is from Tamil Nadu and Kuchipudi from Andhra Pradesh."
+ },
+ {
+  "id": "u46",
+  "exam": "upsc",
+  "subject": "Art & Culture",
+  "topic": "Painting",
+  "question": "Consider the following pairs of painting style and state:\n1. Madhubani : Bihar\n2. Warli : Maharashtra\n3. Pattachitra : Odisha\nHow many of the pairs given above are correctly matched?",
+  "options": [
+   "Only one pair",
+   "Only two pairs",
+   "All three pairs",
+   "None of the pairs"
+  ],
+  "answer": 2,
+  "explanation": "All three are correct. Pattachitra is also practised in West Bengal, but it is most closely linked with Odisha."
+ },
+ {
+  "id": "u47",
+  "exam": "upsc",
+  "subject": "Art & Culture",
+  "topic": "Literature and culture",
+  "question": "Tolkappiyam is best described as:",
+  "options": [
+   "A Buddhist text in Pali",
+   "A work on Tamil grammar and poetics",
+   "A Sanskrit play by Kalidasa",
+   "A Jain text in Prakrit"
+  ],
+  "answer": 1,
+  "explanation": "Tolkappiyam is the oldest surviving work of Tamil grammar and covers letters, words and poetic subject matter."
+ },
+ {
+  "id": "u48",
+  "exam": "upsc",
+  "subject": "Art & Culture",
+  "topic": "Buddhism and Jainism",
+  "question": "Who was the 24th and last tirthankara of Jainism?",
+  "options": [
+   "Rishabhanatha",
+   "Parshvanatha",
+   "Mahavira",
+   "Neminatha"
+  ],
+  "answer": 2,
+  "explanation": "Mahavira was the 24th. Parshvanatha was the 23rd and Rishabhanatha the first."
+ },
+ {
+  "id": "u49",
+  "exam": "upsc",
+  "subject": "Art & Culture",
+  "topic": "Music, dance and martial arts",
+  "question": "'Kriti' is a form of composition in:",
+  "options": [
+   "Hindustani music",
+   "Carnatic music",
+   "Sufi music",
+   "Rabindra Sangeet"
+  ],
+  "answer": 1,
+  "explanation": "The kriti is the central form of Carnatic music, developed by composers like Tyagaraja, Muthuswami Dikshitar and Syama Sastri."
+ },
+ {
+  "id": "u50",
+  "exam": "upsc",
+  "subject": "Art & Culture",
+  "topic": "Architecture and sculpture",
+  "question": "Consider the following statements:\n1. The Ajanta caves are Buddhist.\n2. The Ellora caves include Buddhist, Hindu and Jain caves.\nWhich of the statements given above is/are correct?",
+  "options": [
+   "1 only",
+   "2 only",
+   "Both 1 and 2",
+   "Neither 1 nor 2"
+  ],
+  "answer": 2,
+  "explanation": "Both are correct. Ellora's Kailasa temple (Cave 16) was carved from a single rock under the Rashtrakutas."
+ },
+ {
+  "id": "u51",
+  "exam": "upsc",
+  "subject": "Art & Culture",
+  "topic": "Music, dance and martial arts",
+  "question": "Thang-ta is a traditional martial art of:",
+  "options": [
+   "Kerala",
+   "Punjab",
+   "Manipur",
+   "Assam"
+  ],
+  "answer": 2,
+  "explanation": "Thang-ta (sword and spear) is from Manipur. Kalaripayattu is from Kerala and Gatka from Punjab."
+ },
+ {
+  "id": "u52",
+  "exam": "upsc",
+  "subject": "Geography",
+  "topic": "Climatology",
+  "question": "Consider the following statements:\n1. Jet streams blow from west to east in the upper troposphere.\n2. Tropical cyclones generally need sea-surface temperatures above about 27°C.\nWhich of the statements given above is/are correct?",
+  "options": [
+   "1 only",
+   "2 only",
+   "Both 1 and 2",
+   "Neither 1 nor 2"
+  ],
+  "answer": 2,
+  "explanation": "Both are correct. Cyclones also need the Coriolis force, which is why they rarely form within 5° of the equator."
+ },
+ {
+  "id": "u53",
+  "exam": "upsc",
+  "subject": "Geography",
+  "topic": "Oceanography",
+  "question": "Which of these is a warm ocean current?",
+  "options": [
+   "Gulf Stream",
+   "Labrador Current",
+   "Canary Current",
+   "Humboldt Current"
+  ],
+  "answer": 0,
+  "explanation": "The Gulf Stream carries warm water from the Gulf of Mexico across the Atlantic. The other three are cold currents."
+ },
+ {
+  "id": "u54",
+  "exam": "upsc",
+  "subject": "Geography",
+  "topic": "Indian geography",
+  "question": "Which of these rivers flows west through a rift valley into the Arabian Sea?",
+  "options": [
+   "Godavari",
+   "Narmada",
+   "Krishna",
+   "Mahanadi"
+  ],
+  "answer": 1,
+  "explanation": "The Narmada (and the Tapi) flow west through rift valleys. The other three flow east into the Bay of Bengal."
+ },
+ {
+  "id": "u55",
+  "exam": "upsc",
+  "subject": "Geography",
+  "topic": "Indian geography",
+  "question": "Western Disturbances mainly bring winter rainfall to:",
+  "options": [
+   "Tamil Nadu",
+   "North-west India",
+   "North-east India",
+   "The Konkan coast"
+  ],
+  "answer": 1,
+  "explanation": "These Mediterranean low-pressure systems bring winter rain and snow to north-west India, which helps the rabi wheat crop."
+ },
+ {
+  "id": "u56",
+  "exam": "upsc",
+  "subject": "Geography",
+  "topic": "Maps: World",
+  "question": "The Strait of Malacca lies between:",
+  "options": [
+   "Sri Lanka and India",
+   "The Malay Peninsula and Sumatra",
+   "Java and Borneo",
+   "Taiwan and the Philippines"
+  ],
+  "answer": 1,
+  "explanation": "The Strait of Malacca joins the Andaman Sea to the South China Sea and is one of the busiest shipping lanes in the world."
+ },
+ {
+  "id": "u57",
+  "exam": "upsc",
+  "subject": "Geography",
+  "topic": "Indian geography",
+  "question": "Which soil forms by intense leaching in areas with high temperature and heavy rainfall?",
+  "options": [
+   "Alluvial soil",
+   "Black soil",
+   "Laterite soil",
+   "Desert soil"
+  ],
+  "answer": 2,
+  "explanation": "Heavy rain washes away silica and bases, leaving iron and aluminium oxides behind. Laterite is common in the Western Ghats and north-east."
+ },
+ {
+  "id": "u58",
+  "exam": "upsc",
+  "subject": "Geography",
+  "topic": "Maps: India",
+  "question": "Consider the following pairs of mountain pass and state:\n1. Shipki La : Himachal Pradesh\n2. Nathu La : Sikkim\n3. Bomdi La : Arunachal Pradesh\nHow many of the pairs given above are correctly matched?",
+  "options": [
+   "Only one pair",
+   "Only two pairs",
+   "All three pairs",
+   "None of the pairs"
+  ],
+  "answer": 2,
+  "explanation": "All three are correct. Shipki La is where the Sutlej enters India; Nathu La connects Sikkim with Tibet."
+ },
+ {
+  "id": "u59",
+  "exam": "upsc",
+  "subject": "Geography",
+  "topic": "Geomorphology",
+  "question": "Basalt is an example of:",
+  "options": [
+   "Intrusive igneous rock",
+   "Extrusive igneous rock",
+   "Sedimentary rock",
+   "Metamorphic rock"
+  ],
+  "answer": 1,
+  "explanation": "Basalt forms when lava cools quickly at the surface. Granite is intrusive, cooling slowly underground."
+ },
+ {
+  "id": "u60",
+  "exam": "upsc",
+  "subject": "Economy",
+  "topic": "Inflation",
+  "question": "Consider the following statements:\n1. The RBI uses CPI (Combined) inflation for its inflation target.\n2. The Wholesale Price Index includes services.\nWhich of the statements given above is/are correct?",
+  "options": [
+   "1 only",
+   "2 only",
+   "Both 1 and 2",
+   "Neither 1 nor 2"
+  ],
+  "answer": 0,
+  "explanation": "Only 1 is correct. The target is 4% CPI inflation within a 2% to 6% band. WPI covers goods only."
+ },
+ {
+  "id": "u61",
+  "exam": "upsc",
+  "subject": "Economy",
+  "topic": "Taxation and public finance",
+  "question": "Fiscal deficit is defined as:",
+  "options": [
+   "Revenue expenditure minus revenue receipts",
+   "Total expenditure minus total receipts excluding borrowings",
+   "Fiscal deficit minus interest payments",
+   "Total expenditure minus tax revenue"
+  ],
+  "answer": 1,
+  "explanation": "Fiscal deficit shows how much the government must borrow. Option 1 is the revenue deficit; option 3 describes the primary deficit."
+ },
+ {
+  "id": "u62",
+  "exam": "upsc",
+  "subject": "Economy",
+  "topic": "Money and banking",
+  "question": "Which of the following is a qualitative (selective) tool of monetary policy?",
+  "options": [
+   "Repo rate",
+   "Cash Reserve Ratio",
+   "Statutory Liquidity Ratio",
+   "Moral suasion"
+  ],
+  "answer": 3,
+  "explanation": "Moral suasion is persuasion by the RBI. Repo, CRR and SLR change the overall amount of money, so they are quantitative tools."
+ },
+ {
+  "id": "u63",
+  "exam": "upsc",
+  "subject": "Economy",
+  "topic": "Growth, planning and reforms",
+  "question": "GDP at market prices is equal to:",
+  "options": [
+   "GVA at basic prices + product taxes − product subsidies",
+   "GVA at basic prices − depreciation",
+   "GNP − net factor income from abroad − depreciation",
+   "NNP + depreciation − product taxes"
+  ],
+  "answer": 0,
+  "explanation": "This is how the National Statistics Office moves from GVA to GDP."
+ },
+ {
+  "id": "u64",
+  "exam": "upsc",
+  "subject": "Economy",
+  "topic": "Agriculture",
+  "question": "Consider the following statements about Minimum Support Prices:\n1. They are recommended by the Commission for Agricultural Costs and Prices.\n2. They are announced by the Union government.\nWhich of the statements given above is/are correct?",
+  "options": [
+   "1 only",
+   "2 only",
+   "Both 1 and 2",
+   "Neither 1 nor 2"
+  ],
+  "answer": 2,
+  "explanation": "Both are correct. The CACP recommends and the Cabinet Committee on Economic Affairs approves."
+ },
+ {
+  "id": "u65",
+  "exam": "upsc",
+  "subject": "Economy",
+  "topic": "External sector",
+  "question": "Which of these are recorded in the current account of India's balance of payments?\n1. Exports and imports of goods\n2. Remittances from Indians working abroad\n3. Foreign direct investment\nSelect the correct answer using the code below.",
+  "options": [
+   "1 only",
+   "1 and 2 only",
+   "2 and 3 only",
+   "1, 2 and 3"
+  ],
+  "answer": 1,
+  "explanation": "Goods trade and remittances (transfers) are in the current account. FDI is in the capital account."
+ },
+ {
+  "id": "u66",
+  "exam": "upsc",
+  "subject": "Economy",
+  "topic": "Securities market",
+  "question": "Consider the following statements:\n1. SEBI received statutory powers under an Act passed in 1992.\n2. The Sensex is made up of 30 companies listed on the BSE.\nWhich of the statements given above is/are correct?",
+  "options": [
+   "1 only",
+   "2 only",
+   "Both 1 and 2",
+   "Neither 1 nor 2"
+  ],
+  "answer": 2,
+  "explanation": "Both are correct. SEBI was set up in 1988 and made statutory by the SEBI Act, 1992."
+ },
+ {
+  "id": "u67",
+  "exam": "upsc",
+  "subject": "Economy",
+  "topic": "Human development, indices and concepts",
+  "question": "The Human Development Index is published by:",
+  "options": [
+   "World Bank",
+   "International Monetary Fund",
+   "United Nations Development Programme",
+   "World Economic Forum"
+  ],
+  "answer": 2,
+  "explanation": "UNDP publishes it in the Human Development Report, using life expectancy, education and per capita income."
+ },
+ {
+  "id": "u68",
+  "exam": "upsc",
+  "subject": "Environment",
+  "topic": "Ecology and ecosystems",
+  "question": "The flow of energy in an ecosystem is:",
+  "options": [
+   "Cyclic",
+   "Unidirectional",
+   "Bidirectional",
+   "Reversible"
+  ],
+  "answer": 1,
+  "explanation": "Energy enters as sunlight and leaves as heat at each level, so it flows one way. Nutrients, unlike energy, are recycled."
+ },
+ {
+  "id": "u69",
+  "exam": "upsc",
+  "subject": "Environment",
+  "topic": "Conventions, laws and organisations",
+  "question": "Consider the following statements:\n1. The Montreal Protocol deals with substances that deplete the ozone layer.\n2. The Kigali Amendment to it phases down hydrofluorocarbons (HFCs).\nWhich of the statements given above is/are correct?",
+  "options": [
+   "1 only",
+   "2 only",
+   "Both 1 and 2",
+   "Neither 1 nor 2"
+  ],
+  "answer": 2,
+  "explanation": "Both are correct. HFCs do not harm the ozone layer but are strong greenhouse gases, so Kigali (2016) brought them under the Protocol."
+ },
+ {
+  "id": "u70",
+  "exam": "upsc",
+  "subject": "Environment",
+  "topic": "Climate change",
+  "question": "Which of these gases has the highest global warming potential?",
+  "options": [
+   "Carbon dioxide",
+   "Methane",
+   "Nitrous oxide",
+   "Sulphur hexafluoride"
+  ],
+  "answer": 3,
+  "explanation": "SF₆ has a GWP of over 20,000 times CO₂ over 100 years. It is used in electrical switchgear."
+ },
+ {
+  "id": "u71",
+  "exam": "upsc",
+  "subject": "Environment",
+  "topic": "Species",
+  "question": "The IUCN Red List status of the Great Indian Bustard is:",
+  "options": [
+   "Vulnerable",
+   "Endangered",
+   "Critically Endangered",
+   "Near Threatened"
+  ],
+  "answer": 2,
+  "explanation": "It is Critically Endangered, with most of the remaining birds in Rajasthan. Power lines are a major cause of deaths."
+ },
+ {
+  "id": "u72",
+  "exam": "upsc",
+  "subject": "Environment",
+  "topic": "Conventions, laws and organisations",
+  "question": "The Wildlife (Protection) Act was passed in:",
+  "options": [
+   "1972",
+   "1980",
+   "1986",
+   "2002"
+  ],
+  "answer": 0,
+  "explanation": "The Wildlife (Protection) Act dates from 1972. The Forest (Conservation) Act is from 1980 and the Environment (Protection) Act from 1986."
+ },
+ {
+  "id": "u73",
+  "exam": "upsc",
+  "subject": "Environment",
+  "topic": "Agriculture and environment",
+  "question": "Eutrophication of a lake is mainly caused by:",
+  "options": [
+   "Excess salt from irrigation",
+   "Excess nitrates and phosphates",
+   "Rise in water temperature",
+   "Heavy metals from industry"
+  ],
+  "answer": 1,
+  "explanation": "Fertiliser and sewage nutrients feed algal blooms. When the algae die and decompose, dissolved oxygen falls and fish die."
+ },
+ {
+  "id": "u74",
+  "exam": "upsc",
+  "subject": "Environment",
+  "topic": "Protected areas",
+  "question": "UNESCO's Man and the Biosphere (MAB) programme is related to:",
+  "options": [
+   "Ramsar sites",
+   "World Heritage Sites",
+   "Biosphere reserves",
+   "Tiger reserves"
+  ],
+  "answer": 2,
+  "explanation": "Biosphere reserves are recognised under MAB. Ramsar sites are wetlands under the Ramsar Convention (1971)."
+ },
+ {
+  "id": "u75",
+  "exam": "upsc",
+  "subject": "Environment",
+  "topic": "Climate change",
+  "question": "'Blue carbon' refers to carbon stored by:",
+  "options": [
+   "Glaciers and ice sheets",
+   "Coastal and marine ecosystems such as mangroves and seagrass",
+   "Fossil fuel deposits under the sea",
+   "Carbon dioxide dissolved in rain"
+  ],
+  "answer": 1,
+  "explanation": "Mangroves, seagrass and salt marshes store large amounts of carbon in their soils, often more per hectare than land forests."
+ },
+ {
+  "id": "u76",
+  "exam": "upsc",
+  "subject": "Science & Tech",
+  "topic": "Biotechnology",
+  "question": "CRISPR-Cas9 technology is mainly used for:",
+  "options": [
+   "Gene editing",
+   "Carbon capture",
+   "Quantum computing",
+   "Water purification"
+  ],
+  "answer": 0,
+  "explanation": "Cas9 is an enzyme that a guide RNA directs to cut DNA at a chosen point, so genes can be removed or changed."
+ },
+ {
+  "id": "u77",
+  "exam": "upsc",
+  "subject": "Science & Tech",
+  "topic": "Space technology",
+  "question": "Consider the following statements about geostationary satellites:\n1. They orbit about 35,786 km above the equator.\n2. Their orbital period matches the Earth's rotation period.\nWhich of the statements given above is/are correct?",
+  "options": [
+   "1 only",
+   "2 only",
+   "Both 1 and 2",
+   "Neither 1 nor 2"
+  ],
+  "answer": 2,
+  "explanation": "Both are correct, which is why they appear fixed in the sky. India's GSAT and INSAT satellites use this orbit."
+ },
+ {
+  "id": "u78",
+  "exam": "upsc",
+  "subject": "Science & Tech",
+  "topic": "Health and diseases",
+  "question": "Which of these diseases is caused by a virus?",
+  "options": [
+   "Tuberculosis",
+   "Malaria",
+   "Hepatitis B",
+   "Cholera"
+  ],
+  "answer": 2,
+  "explanation": "Hepatitis B is viral. Tuberculosis and cholera are bacterial; malaria is caused by the protozoan Plasmodium."
+ },
+ {
+  "id": "u79",
+  "exam": "upsc",
+  "subject": "Science & Tech",
+  "topic": "Defence and nuclear technology",
+  "question": "BrahMos is a:",
+  "options": [
+   "Subsonic cruise missile built by India alone",
+   "Supersonic cruise missile from an India-Russia joint venture",
+   "Intercontinental ballistic missile",
+   "Anti-tank guided missile"
+  ],
+  "answer": 1,
+  "explanation": "BrahMos is named after the Brahmaputra and Moskva rivers and flies at about Mach 2.8 to 3."
+ },
+ {
+  "id": "u80",
+  "exam": "upsc",
+  "subject": "Science & Tech",
+  "topic": "Defence and nuclear technology",
+  "question": "In India's pressurised heavy-water reactors, heavy water is used mainly as:",
+  "options": [
+   "Fuel",
+   "Moderator",
+   "Control rod material",
+   "Shielding only"
+  ],
+  "answer": 1,
+  "explanation": "Heavy water slows down neutrons so they can sustain fission in natural uranium. It also serves as the coolant."
+ },
+ {
+  "id": "u81",
+  "exam": "upsc",
+  "subject": "Science & Tech",
+  "topic": "ICT and emerging tech",
+  "question": "A blockchain is best described as:",
+  "options": [
+   "A central database run by one bank",
+   "A distributed ledger shared and verified by many computers",
+   "A type of computer virus",
+   "A hardware chip for encryption"
+  ],
+  "answer": 1,
+  "explanation": "Each block links to the one before it, and copies are held by many participants, so past records are very hard to change."
+ },
+ {
+  "id": "u82",
+  "exam": "upsc",
+  "subject": "Science & Tech",
+  "topic": "Everyday science",
+  "question": "Insulin is produced by:",
+  "options": [
+   "The liver",
+   "Alpha cells of the pancreas",
+   "Beta cells of the islets of Langerhans in the pancreas",
+   "The adrenal glands"
+  ],
+  "answer": 2,
+  "explanation": "Beta cells make insulin, which lowers blood sugar. Alpha cells make glucagon, which raises it."
+ },
+ {
+  "id": "u83",
+  "exam": "upsc",
+  "subject": "Geography",
+  "topic": "Solar system and Earth",
+  "question": "A light-year is a unit of:",
+  "options": [
+   "Time",
+   "Distance",
+   "Speed",
+   "Brightness"
+  ],
+  "answer": 1,
+  "explanation": "It is the distance light travels in one year, about 9.46 trillion km."
+ },
+ {
+  "id": "u84",
+  "exam": "upsc",
+  "subject": "International Relations",
+  "topic": "Groupings and institutions",
+  "question": "Which of these countries is NOT a member of the Quad?",
+  "options": [
+   "Japan",
+   "Australia",
+   "South Korea",
+   "United States"
+  ],
+  "answer": 2,
+  "explanation": "The Quad's members are India, the United States, Japan and Australia."
+ },
+ {
+  "id": "u85",
+  "exam": "upsc",
+  "subject": "International Relations",
+  "topic": "Groupings and institutions",
+  "question": "Which of these countries became a full member of BRICS in January 2024?",
+  "options": [
+   "Egypt",
+   "Argentina",
+   "Mexico",
+   "Turkey"
+  ],
+  "answer": 0,
+  "explanation": "Egypt, Ethiopia, Iran and the UAE joined in 2024. Argentina was invited but declined."
+ },
+ {
+  "id": "u86",
+  "exam": "upsc",
+  "subject": "International Relations",
+  "topic": "Groupings and institutions",
+  "question": "The secretariat of the Shanghai Cooperation Organisation is located in:",
+  "options": [
+   "Moscow",
+   "Beijing",
+   "Tashkent",
+   "Astana"
+  ],
+  "answer": 1,
+  "explanation": "The secretariat is in Beijing. Its Regional Anti-Terrorist Structure (RATS) is in Tashkent. India became a full member in 2017."
+ },
+ {
+  "id": "u87",
+  "exam": "upsc",
+  "subject": "International Relations",
+  "topic": "Groupings and institutions",
+  "question": "Consider the following statements:\n1. India is one of the founding members of the United Nations.\n2. India is a permanent member of the UN Security Council.\nWhich of the statements given above is/are correct?",
+  "options": [
+   "1 only",
+   "2 only",
+   "Both 1 and 2",
+   "Neither 1 nor 2"
+  ],
+  "answer": 0,
+  "explanation": "Only 1 is correct. India signed the UN Charter in 1945 as an original member but is not a permanent member of the Security Council."
+ },
+ {
+  "id": "u88",
+  "exam": "upsc",
+  "subject": "International Relations",
+  "topic": "Current affairs and bilateral ties",
+  "question": "India hosted the G20 Leaders' Summit in New Delhi in:",
+  "options": [
+   "2021",
+   "2022",
+   "2023",
+   "2024"
+  ],
+  "answer": 2,
+  "explanation": "India held the G20 presidency in 2022 to 2023, and the summit took place in September 2023. The African Union became a permanent member there."
+ },
+ {
+  "id": "u89",
+  "exam": "upsc",
+  "subject": "International Relations",
+  "topic": "Current affairs and bilateral ties",
+  "question": "Chabahar port, which India is helping to develop, is located in:",
+  "options": [
+   "Pakistan",
+   "Oman",
+   "Iran",
+   "Afghanistan"
+  ],
+  "answer": 2,
+  "explanation": "Chabahar, on Iran's Gulf of Oman coast, gives India a route to Afghanistan and Central Asia that avoids Pakistan."
+ },
+ {
+  "id": "u90",
+  "exam": "upsc",
+  "subject": "International Relations",
+  "topic": "Groupings and institutions",
+  "question": "BIMSTEC is a regional grouping of countries around the:",
+  "options": [
+   "Arabian Sea",
+   "Bay of Bengal",
+   "Indian Ocean rim",
+   "Mekong river"
+  ],
+  "answer": 1,
+  "explanation": "Its seven members are Bangladesh, Bhutan, India, Myanmar, Nepal, Sri Lanka and Thailand."
+ }
+]

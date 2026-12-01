@@ -1,0 +1,12 @@
+import type { Page } from "@playwright/test";
+
+/** Skip the first-visit splash and tour, and block web fonts so tests do not depend on the network. */
+export async function prepare(page: Page, { onboarded = true } = {}) {
+  await page.route(/fonts\.(googleapis|gstatic)\.com/, (r) => r.abort());
+  if (onboarded) await page.addInitScript(() => localStorage.setItem("gyaan-onboarded", "1"));
+}
+
+/** Wait until entrance animations (Motion uses the Web Animations API) have finished. */
+export async function settle(page: Page) {
+  await page.waitForFunction(() => document.getAnimations().filter((a) => a.playState === "running" && a.effect?.getTiming().iterations !== Infinity).length === 0, null, { timeout: 5000 });
+}
