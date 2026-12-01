@@ -10,6 +10,7 @@ import { hasSupabase } from "@/lib/supabase/env";
 const TABS = [
   { href: "/", label: "Today" },
   { href: "/syllabus", label: "Syllabus" },
+  { href: "/notes", label: "Notes" },
   { href: "/practice", label: "Practice" },
   { href: "/mock", label: "Mock tests" },
   { href: "/affairs", label: "Current affairs" },

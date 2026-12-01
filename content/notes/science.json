@@ -1,0 +1,916 @@
+{
+ "brand": "GYAAN <b>LABS</b> · UPSC PRELIMS 2027 · GS3 MAINS",
+ "words": [
+  {
+   "t": "Science",
+   "yr": false
+  },
+  {
+   "t": "&",
+   "yr": false
+  },
+  {
+   "t": "Tech",
+   "yr": false
+  },
+  {
+   "t": "2026,",
+   "yr": true
+  },
+  {
+   "t": "notes",
+   "yr": false
+  },
+  {
+   "t": "by",
+   "yr": false
+  },
+  {
+   "t": "syllabus",
+   "yr": false
+  },
+  {
+   "t": "line",
+   "yr": false
+  }
+ ],
+ "intro": "Every topic sits under the exact line of the UPSC syllabus it serves. Each card gives the 2026 news hook, the concept you need, the traps examiners set and a Mains angle. Where movement explains the idea better than a still picture, the card carries a live diagram, and two of them are full 3D scenes you can turn with your finger.",
+ "stats": [
+  {
+   "n": 0,
+   "label": "topics",
+   "id": "s-topics"
+  },
+  {
+   "n": 7,
+   "label": "syllabus lines",
+   "id": null
+  },
+  {
+   "n": 0,
+   "label": "live diagrams",
+   "id": "s-anim"
+  },
+  {
+   "n": 12,
+   "label": "practice MCQs",
+   "id": null
+  }
+ ],
+ "helix": "B-form DNA, 10.5 base pairs a turn · A–T and G–C pairs in colour · the ringed pair is codon 6 of the HBB gene, where sickle cell swaps one letter (GAG → GTG) · drag to turn",
+ "source": "News hooks come from Science Reporter (CSIR-NIScPR), January to November 2026, restated in Gyaan's own words. Static facts (scheme outlays, Nobel years, limits) are from standard references and are worth checking against official sites before you quote them. All diagrams are original.",
+ "units": [
+  {
+   "id": "bio",
+   "syl": "GS3 · Biotechnology  ·  Prelims · General Science",
+   "title": "Biotech and health",
+   "q": "Science and Technology: developments and their applications and effects in everyday life; awareness in bio-technology",
+   "topics": [
+    {
+     "id": "crispr",
+     "tags": "pm",
+     "title": "CRISPR and BIRSA-101",
+     "anim": "crispr",
+     "news": "CSIR-IGIB unveiled BIRSA-101 on 19 Nov 2025, India's first home-grown CRISPR therapy for sickle cell disease, built on its own enzyme enFnCas9. Serum Institute signed for technology transfer.",
+     "concepts": [
+      "Sickle cell disease is a single-letter (point) mutation in the HBB gene on chromosome 11. Beta-globin gets valine instead of glutamic acid and red cells turn stiff and C-shaped.",
+      "CRISPR-Cas9 is a bacterial immune system turned into a gene editor: a guide RNA finds the target, Cas9 cuts both DNA strands, the cell repairs the cut.",
+      "India carries roughly 14.5% of the world's sickle cell burden, concentrated in tribal belts. The National Sickle Cell Anaemia Elimination Mission targets 2047."
+     ],
+     "table": null,
+     "trap": "CRISPR edits genes; RNAi only silences them. The 2020 Chemistry Nobel went to Charpentier and Doudna. Sickle cell is a point mutation; Down syndrome is chromosomal (trisomy 21).",
+     "mains": "Discuss the promise and the ethical limits of gene editing in treating inherited disorders in India.",
+     "photo": {
+      "src": "/media/notes/sci/crispr.webp",
+      "alt": "DNA double helix",
+      "w": 1200,
+      "h": 686
+     }
+    },
+    {
+     "id": "flu",
+     "tags": "pm",
+     "title": "Influenza: drift, shift and One Health",
+     "anim": "flu",
+     "news": "H5N1 bird flu is crossing into mammals, including cattle and cats in India. H3N2 drove a seasonal wave in 2026. The National One Health Mission (2024) plans a BSL-3/BSL-4 lab network.",
+     "concepts": [
+      "Influenza is named by two surface proteins: haemagglutinin (H) lets the virus enter cells, neuraminidase (N) lets new copies leave.",
+      "Drift: small mutations pile up every year, so the vaccine is updated yearly. Shift: whole RNA segments swap between strains, often inside a pig, producing a new subtype and pandemic risk (1957, 1968, 2009).",
+      "One Health links human, animal and environmental health because most new infections come from animals."
+     ],
+     "table": null,
+     "trap": "Influenza is an RNA virus but not a retrovirus. Oseltamivir blocks neuraminidase; antibiotics do nothing. WOAH, not WHO, handles animal health. India's first BSL-4 lab is NIV Pune.",
+     "mains": "Why is a One Health approach essential for pandemic preparedness? Illustrate with avian influenza.",
+     "photo": {
+      "src": "/media/notes/sci/flu.webp",
+      "alt": "Influenza virus with surface spikes",
+      "w": 1200,
+      "h": 686
+     }
+    },
+    {
+     "id": "vector",
+     "tags": "p",
+     "title": "Mosquitoes and the diseases they carry",
+     "anim": null,
+     "news": "Dengue cases surged after the 2026 monsoon; Science Reporter (Sep 2026) traced the role of the Aedes mosquito.",
+     "concepts": [
+      "Aedes aegypti bites by day and breeds in clean standing water (coolers, pots, tyres). It spreads dengue, chikungunya, Zika and yellow fever.",
+      "Anopheles spreads malaria, caused by Plasmodium, a protozoan. Culex breeds in dirty water and spreads Japanese encephalitis and filariasis.",
+      "Dengue virus has four serotypes. A second infection with a different serotype can be more severe."
+     ],
+     "table": null,
+     "trap": "Malaria is a protozoan disease, not viral. Wolbachia bacteria in Aedes reduce dengue spread; it is a biocontrol method, not a vaccine.",
+     "mains": "Climate change is expanding the range of vector-borne diseases in India. Examine and suggest measures.",
+     "photo": {
+      "src": "/media/notes/sci/vector.webp",
+      "alt": "Aedes mosquito with white-banded legs on a water container",
+      "w": 1200,
+      "h": 686
+     }
+    },
+    {
+     "id": "cell",
+     "tags": "p",
+     "title": "The cell and its newest organelle",
+     "anim": "cell",
+     "news": "Researchers imaged the hemifusome in 2025 with cryo-electron tomography: a pair of vesicles joined by a half-fused membrane.",
+     "concepts": [
+      "Animal cells have no cell wall and no chloroplasts. Ribosomes have no membrane and build proteins.",
+      "Mitochondria make ATP and carry their own DNA, inherited from the mother. Lysosomes hold digestive enzymes.",
+      "Intrinsically disordered proteins (IDPs) have no fixed shape yet do key jobs in signalling."
+     ],
+     "table": null,
+     "trap": "Plant cells have a cellulose wall and chloroplasts; animal cells have centrioles. Mitochondrial DNA is maternal only.",
+     "mains": "",
+     "photo": null
+    },
+    {
+     "id": "snake",
+     "tags": "p",
+     "title": "Snakebite and the Big Four",
+     "anim": null,
+     "news": "India records about half of the world's 81,000 to 138,000 snakebite deaths each year. A National Action Plan for snakebite was launched in 2024.",
+     "concepts": [
+      "The Big Four are the Indian cobra and common krait (neurotoxic) and Russell's viper and saw-scaled viper (haemotoxic).",
+      "Polyvalent antivenom is made by injecting horses with venom and collecting their antibodies. Camel nanobodies are a newer route.",
+      "WHO lists snakebite envenoming as a neglected tropical disease."
+     ],
+     "table": null,
+     "trap": "Kraits bite at night, often without pain. Antivenom is antibodies (passive immunity), not a vaccine.",
+     "mains": "",
+     "photo": null
+    },
+    {
+     "id": "breed",
+     "tags": "pm",
+     "title": "Three ways to breed a crop",
+     "anim": null,
+     "news": "BARC's radiation-bred groundnuts (Trombay TG series) featured in 2026; CSIR developed a GM cotton that resists pink bollworm.",
+     "concepts": [
+      "Conventional breeding crosses parents and selects the best offspring.",
+      "Mutation breeding uses gamma rays or X-rays to cause random changes, then selects useful plants. No foreign gene, so it is not GM. BARC has released 70+ varieties.",
+      "GM crops carry a gene from another species, such as Bt cotton's gene from Bacillus thuringiensis. GEAC approves environmental release."
+     ],
+     "table": null,
+     "trap": "GM mustard DMH-11 (2022) is the only GM food crop GEAC has cleared for environmental release. Bt brinjal is under a moratorium since 2010.",
+     "mains": "Should India expand GM crops to meet food and edible-oil security? Weigh the arguments.",
+     "photo": null
+    }
+   ]
+  },
+  {
+   "id": "space",
+   "syl": "GS3 · Space  ·  Prelims · Current events",
+   "title": "Space and the universe",
+   "q": "Awareness in the fields of IT, Space, Computers, robotics, nano-technology",
+   "topics": [
+    {
+     "id": "orbit",
+     "tags": "pm",
+     "title": "Orbits and India's new launches",
+     "anim": "orbit",
+     "news": "LVM3-M6 put BlueBird-6 (about 6,100 kg, direct-to-phone internet) into LEO on 24 Dec 2025, the heaviest satellite launched from India. Skyroot's Vikram-1 put SCOPE and Grahaa into LEO on 18 Jul 2026.",
+     "concepts": [
+      "LEO (160–2,000 km): ISS, Starlink, earth observation. MEO (~20,000 km): GPS, Galileo. GEO (35,786 km): communication and NavIC satellites that stay above one spot.",
+      "Sun-Earth L1 and L2 are 1.5 million km away: Aditya-L1 watches the Sun from L1; Webb sits at L2.",
+      "IN-SPACe regulates private space firms; NSIL is ISRO's commercial arm."
+     ],
+     "table": null,
+     "trap": "PSLV is the polar and sun-synchronous workhorse; LVM3 is the heavy lifter. Vikram-1 is Skyroot's rocket; Vikram is Chandrayaan-3's lander.",
+     "mains": "How has opening the space sector to private firms changed India's space economy? Discuss with recent examples.",
+     "photo": {
+      "src": "/media/notes/sci/cover.webp",
+      "alt": "Satellite above Earth at dawn",
+      "w": 1200,
+      "h": 686
+     }
+    },
+    {
+     "id": "moon",
+     "tags": "p",
+     "title": "Chandrayaan-3 and the lunar plasma",
+     "anim": null,
+     "news": "RAMBHA-LP on the Vikram lander took the first on-surface readings of lunar plasma near Shiv Shakti point: 380–600 electrons per cubic cm, at 3,000–8,000 K.",
+     "concepts": [
+      "Chandrayaan-3 landed near the lunar south pole on 23 Aug 2023, now National Space Day.",
+      "The lander is Vikram and the rover is Pragyan. RAMBHA-LP is a Langmuir probe.",
+      "Artemis II flew four astronauts around the Moon in 2026 on a free-return path using SLS and Orion."
+     ],
+     "table": null,
+     "trap": "Shiv Shakti is Chandrayaan-3's landing site; Tiranga point is where Chandrayaan-2 crashed.",
+     "mains": "",
+     "photo": null
+    },
+    {
+     "id": "ligo",
+     "tags": "pm",
+     "title": "LIGO-India and gravitational waves",
+     "anim": "ligo",
+     "news": "LIGO-India in Hingoli district, Maharashtra was formally inaugurated on 23 Apr 2026. It will be the fifth detector in the global network.",
+     "concepts": [
+      "Einstein's general relativity (1916) predicted ripples in spacetime. LIGO first detected one in 2015, from two merging black holes; Nobel 2017.",
+      "A detector is an L-shaped laser interferometer with 4 km arms that senses changes smaller than a proton.",
+      "Network: LIGO Hanford and Livingston (USA), Virgo (Italy), KAGRA (Japan, underground), LIGO-India."
+     ],
+     "table": null,
+     "trap": "Gravitational waves travel at the speed of light. LIGO-India is run by DAE and DST with the US NSF.",
+     "mains": "What will LIGO-India add to science and to Indian industry? Discuss.",
+     "photo": {
+      "src": "/media/notes/sci/ligo.webp",
+      "alt": "L-shaped laser observatory with two arms meeting at a corner station",
+      "w": 1200,
+      "h": 675
+     }
+    },
+    {
+     "id": "cosmos",
+     "tags": "p",
+     "title": "Dark energy and how stars end",
+     "anim": null,
+     "news": "A Yonsei team argued from Type Ia supernova data that cosmic expansion may be slowing; DESI data hint the universe may not look the same in every direction.",
+     "concepts": [
+      "The universe is about 68% dark energy, 27% dark matter and 5% ordinary matter.",
+      "Sun-like stars become red giants, then white dwarfs. Stars above about 8 solar masses explode as supernovae and leave a neutron star or black hole.",
+      "A white dwarf pushed past about 1.4 solar masses (Chandrasekhar limit) explodes as a Type Ia supernova, the 'standard candle'."
+     ],
+     "table": null,
+     "trap": "The 2011 Physics Nobel was for finding that expansion is accelerating. Dark matter is detected by its gravity, not light.",
+     "mains": "",
+     "photo": null
+    }
+   ]
+  },
+  {
+   "id": "energy",
+   "syl": "GS3 · Indigenisation of technology  ·  Energy",
+   "title": "Energy and nuclear",
+   "q": "Achievements of Indians in science & technology; indigenization of technology and developing new technology",
+   "topics": [
+    {
+     "id": "pfbr",
+     "tags": "pm",
+     "title": "PFBR and the three-stage programme",
+     "anim": "nuclear",
+     "news": "The 500 MWe Prototype Fast Breeder Reactor at Kalpakkam reached first criticality on 6 April 2026, formally starting Stage 2. BHAVINI runs it.",
+     "concepts": [
+      "Homi Bhabha's three stages exist because India has little uranium but about 25% of the world's thorium, mainly in Kerala and Odisha monazite sands.",
+      "Stage 1 PHWRs burn natural uranium and leave plutonium. Stage 2 fast breeders burn plutonium and breed U-233 from a thorium blanket. Stage 3 will run on thorium and U-233.",
+      "PFBR uses liquid sodium as coolant and MOX fuel."
+     ],
+     "table": null,
+     "trap": "Fast reactors use no moderator. Heavy water is the moderator in Stage 1 PHWRs. FBTR (1985) was the small test reactor before PFBR.",
+     "mains": "Why is thorium central to India's long-term energy security? Explain the three-stage plan.",
+     "photo": {
+      "src": "/media/notes/sci/nuclear.webp",
+      "alt": "Reactor hall",
+      "w": 1200,
+      "h": 686
+     }
+    },
+    {
+     "id": "h2",
+     "tags": "pm",
+     "title": "Green hydrogen",
+     "anim": "hydrogen",
+     "news": "CSIR's solid oxide electrolyser cell and a fuel-cell catamaran were among the CSIR at 85 technologies (Sep 2026).",
+     "concepts": [
+      "Grey hydrogen comes from natural gas with CO₂ released; blue captures that CO₂; green splits water using renewable power; pink uses nuclear power.",
+      "National Green Hydrogen Mission (Jan 2023): 5 million tonnes a year by 2030, outlay about ₹19,744 crore; SIGHT gives incentives for electrolysers.",
+      "A fuel cell turns hydrogen and oxygen into electricity with only water as exhaust."
+     ],
+     "table": null,
+     "trap": "Electrolyser and fuel cell are mirror images. India's first green hydrogen plant was SJVN's at Jhakri, Himachal Pradesh (2024).",
+     "mains": "What are the main barriers to scaling green hydrogen in India, and how does the Mission address them?",
+     "photo": {
+      "src": "/media/notes/sci/hydrogen.webp",
+      "alt": "Solar panels, wind turbines and hydrogen storage tanks",
+      "w": 1200,
+      "h": 686
+     }
+    },
+    {
+     "id": "solar",
+     "tags": "p",
+     "title": "Floating solar and CO₂ to fuel",
+     "anim": null,
+     "news": "Omkareshwar Floating Solar Park (MP) is planned at 600 MW with 278 MW commissioned. IIT Guwahati made a photocatalyst that turns CO₂ into methanol using sunlight.",
+     "concepts": [
+      "Floating panels save land and cut evaporation from reservoirs, and run cooler, so slightly more efficient.",
+      "Artificial photosynthesis copies plants with catalysts to make fuels such as hydrogen or methanol.",
+      "NITI Aayog's Methanol Economy plan backs methanol blending in petrol."
+     ],
+     "table": null,
+     "trap": "Other big floating plants: NTPC Ramagundam (100 MW) and Kayamkulam (92 MW).",
+     "mains": "",
+     "photo": null
+    }
+   ]
+  },
+  {
+   "id": "it",
+   "syl": "GS3 · IT, computers, nano-tech, IPR",
+   "title": "Quantum, materials and IPR",
+   "q": "Awareness in the fields of IT, Space, Computers, robotics, nano-technology, bio-technology and issues relating to intellectual property rights",
+   "topics": [
+    {
+     "id": "qkd",
+     "tags": "pm",
+     "title": "Quantum Key Distribution and the National Quantum Mission",
+     "anim": "qkd",
+     "news": "The National Quantum Mission (2023, about ₹6,003.65 crore to 2030-31) made QKD a core pillar. DRDO and IIT Delhi showed free-space quantum communication over 1 km.",
+     "concepts": [
+      "QKD shares an encryption key using single photons. Measuring a quantum state disturbs it, so any eavesdropper shows up as errors.",
+      "Security rests on physics (the no-cloning theorem), not on hard maths that a future quantum computer could break.",
+      "NQM hubs: computing, communication, sensing and metrology, materials and devices."
+     ],
+     "table": null,
+     "trap": "An eavesdropper cannot copy the key unnoticed. The 2022 Physics Nobel went to Aspect, Clauser and Zeilinger for entanglement experiments.",
+     "mains": "Why does quantum technology matter for national security? Discuss India's preparedness.",
+     "photo": {
+      "src": "/media/notes/sci/quantum.webp",
+      "alt": "Gold cryostat of a quantum computer",
+      "w": 1200,
+      "h": 686
+     }
+    },
+    {
+     "id": "nano",
+     "tags": "p",
+     "title": "Graphene and new materials",
+     "anim": null,
+     "news": "Science Reporter (Apr 2026) traced the benzene ring from Faraday to graphene and new plastic alternatives.",
+     "concepts": [
+      "Graphene is one atom-thick sheet of carbon in a honeycomb. It is extremely strong, flexible and conducts heat and electricity very well.",
+      "Geim and Novoselov won the 2010 Physics Nobel for isolating it. Graphite, diamond, fullerenes and nanotubes are other forms of carbon.",
+      "Benzene (C₆H₆) is a ring with electrons shared evenly; Kekulé proposed the ring in 1865."
+     ],
+     "table": null,
+     "trap": "Graphene, diamond and graphite are allotropes of carbon, not compounds.",
+     "mains": "",
+     "photo": null
+    },
+    {
+     "id": "ipr",
+     "tags": "m",
+     "title": "Intellectual property basics",
+     "anim": null,
+     "news": "CSIR's 85 technologies and BIRSA-101's technology transfer raise questions of patents and licensing.",
+     "concepts": [
+      "A patent protects an invention for 20 years. Copyright protects creative work (in India, the author's lifetime plus 60 years). A GI tag protects products tied to a place, such as Darjeeling tea.",
+      "Section 3(d) of India's Patents Act blocks patents on minor changes to known medicines (evergreening). The Supreme Court upheld it in the Novartis case (2013).",
+      "Compulsory licensing lets the government allow generic production in public interest."
+     ],
+     "table": null,
+     "trap": "A GI tag belongs to a community or region, not a single company. Traditional Knowledge Digital Library (TKDL) blocks patents on Indian traditional knowledge.",
+     "mains": "How does India balance patent protection with access to affordable medicines?",
+     "photo": null
+    }
+   ]
+  },
+  {
+   "id": "env",
+   "syl": "Prelims · Environment, biodiversity, climate change  ·  GS3 · Conservation, pollution",
+   "title": "Environment and climate",
+   "q": "General issues on environmental ecology, bio-diversity and climate change; conservation, environmental pollution and degradation",
+   "topics": [
+    {
+     "id": "heat",
+     "tags": "pm",
+     "title": "1.5°C, heat records and COP30",
+     "anim": "warm",
+     "news": "WMO confirmed 2024 as the first calendar year above 1.5°C. In late April 2026, 95 of the world's 100 hottest cities were in India. COP30 in Belém framed its text as a 'Global Mutirão' but left out a fossil-fuel roadmap.",
+     "concepts": [
+      "Chain: UNFCCC (Rio, 1992) → Kyoto (1997, binding cuts for rich countries) → Paris (2015, national pledges from all, aim well below 2°C and pursue 1.5°C).",
+      "COP28 (Dubai) gave the first global stocktake; COP29 (Baku) set a finance goal of $300 billion a year by 2035.",
+      "Oceans absorb about 90% of the extra heat."
+     ],
+     "table": null,
+     "trap": "Paris targets are 20-year averages, so one year above 1.5°C is not a breach. India's net-zero year is 2070.",
+     "mains": "Examine India's position on climate finance and equity at recent COPs.",
+     "photo": {
+      "src": "/media/notes/sci/climate.webp",
+      "alt": "Cracked dry earth under a hot sun",
+      "w": 1200,
+      "h": 686
+     }
+    },
+    {
+     "id": "enso",
+     "tags": "pm",
+     "title": "El Niño, La Niña and the monsoon",
+     "anim": "enso",
+     "news": "Science Reporter (Aug 2026) linked El Niño years to dengue and other disease outbreaks.",
+     "concepts": [
+      "Normally, trade winds push warm water west towards Indonesia; cold water wells up off Peru.",
+      "El Niño: winds weaken, warm water spreads east, India's monsoon usually weakens. La Niña: stronger winds, often a good monsoon.",
+      "The Indian Ocean Dipole (IOD) is a separate east-west swing in the Indian Ocean."
+     ],
+     "table": null,
+     "trap": "A positive IOD can cancel out El Niño and rescue the monsoon, as in 1997. El Niño years run hotter worldwide.",
+     "mains": "",
+     "photo": null
+    },
+    {
+     "id": "air",
+     "tags": "pm",
+     "title": "Particulate matter and AQI",
+     "anim": "pm",
+     "news": "Delhi-NCR's AQI touched about 380 ('Very poor') in winter 2025-26. Studies flag PM1 as more dangerous than PM2.5.",
+     "concepts": [
+      "India's AQI (CPCB) uses eight pollutants and reports the worst one: Good 0–50, Satisfactory 51–100, Moderate 101–200, Poor 201–300, Very poor 301–400, Severe 401–500.",
+      "NCAP (2019) targets a 40% cut in particulate levels in 130+ cities.",
+      "Smaller particles go deeper: PM10 nose and throat, PM2.5 deep lungs, PM1 the blood."
+     ],
+     "table": null,
+     "trap": "Ground-level ozone is a secondary pollutant formed from NOx and VOCs in sunlight. WHO's 2021 annual PM2.5 guideline is 5 µg/m³.",
+     "mains": "Why have city air plans under NCAP had limited success? Suggest reforms.",
+     "photo": {
+      "src": "/media/notes/sci/air.webp",
+      "alt": "City skyline in winter smog",
+      "w": 1200,
+      "h": 686
+     }
+    },
+    {
+     "id": "bio2",
+     "tags": "p",
+     "title": "Species in the news",
+     "anim": null,
+     "news": "2026 stories covered the Ganges river dolphin, gaur in the Palani Hills, elephant learning in Rajaji, saltwater crocodile genetics and Western Ghats sky islands.",
+     "concepts": [
+      "Sky islands (Shola grasslands) are high peaks cut off by valleys, so species evolve in isolation."
+     ],
+     "table": [
+      [
+       "Species",
+       "Key fact",
+       "IUCN"
+      ],
+      [
+       "Ganges river dolphin",
+       "Almost blind, uses echolocation; National Aquatic Animal",
+       "Endangered"
+      ],
+      [
+       "Indian gaur",
+       "World's largest wild cattle",
+       "Vulnerable"
+      ],
+      [
+       "Asian elephant",
+       "National Heritage Animal",
+       "Endangered"
+      ],
+      [
+       "Saltwater crocodile",
+       "Bhitarkanika, Sundarbans, Andaman; WPA Schedule I",
+       "Least Concern"
+      ],
+      [
+       "Indian skimmer",
+       "Lower bill longer than upper",
+       "Endangered"
+      ]
+     ],
+     "trap": "IUCN status and Indian legal protection are separate. The saltwater crocodile is Least Concern on IUCN yet in Schedule I.",
+     "mains": "",
+     "photo": null
+    },
+    {
+     "id": "water",
+     "tags": "pm",
+     "title": "Heavy metals in water",
+     "anim": null,
+     "news": "IIT Guwahati's electrocoagulation unit removes about 99% of arsenic in minutes; its E-Eye sensor detects heavy metals instantly.",
+     "concepts": [
+      "BIS limit for arsenic in drinking water is 0.01 mg/L."
+     ],
+     "table": [
+      [
+       "Metal",
+       "Disease",
+       "Where"
+      ],
+      [
+       "Arsenic",
+       "Skin lesions, cancer",
+       "WB, Bihar, Assam groundwater"
+      ],
+      [
+       "Fluoride",
+       "Fluorosis",
+       "Rajasthan and dry belts"
+      ],
+      [
+       "Mercury",
+       "Minamata disease",
+       "Japan, 1956"
+      ],
+      [
+       "Cadmium",
+       "Itai-itai disease",
+       "Japan"
+      ],
+      [
+       "Lead",
+       "Neurotoxicity",
+       "Old paint, batteries"
+      ]
+     ],
+     "trap": "Blue baby syndrome is caused by nitrate, not a heavy metal.",
+     "mains": "",
+     "photo": null
+    },
+    {
+     "id": "sea",
+     "tags": "pm",
+     "title": "Maritime zones and the blue economy",
+     "anim": null,
+     "news": "Science Reporter (Jan 2026) covered India's blue economy and deep-ocean minerals.",
+     "concepts": [
+      "Territorial sea 0–12 nm (full sovereignty); contiguous zone to 24 nm; EEZ to 200 nm (sole rights to resources); continental shelf up to 350 nm with UN approval.",
+      "India's EEZ is about 2.37 million sq km. Deep Ocean Mission and Samudrayaan target polymetallic nodules.",
+      "Blue carbon is carbon stored by mangroves, seagrass and salt marshes."
+     ],
+     "table": null,
+     "trap": "Foreign ships can sail through an EEZ. The International Seabed Authority governs the seabed beyond national limits.",
+     "mains": "",
+     "photo": null
+    }
+   ]
+  },
+  {
+   "id": "dm",
+   "syl": "GS3 · Disaster and disaster management",
+   "title": "Disasters",
+   "q": "Disaster and disaster management",
+   "topics": [
+    {
+     "id": "glof",
+     "tags": "pm",
+     "title": "Glacial lake outburst floods",
+     "anim": "glof",
+     "news": "In 2026 a glacier and rock mass collapsed on the Nepal-Tibet border and sent a flood down the Bhote Koshi and Trishuli rivers.",
+     "concepts": [
+      "Warming melts glaciers and swells lakes held back by loose moraine. An ice or rock fall, or an earthquake, can breach the wall.",
+      "NDMA issued GLOF guidelines in 2020. Early warning, lowering lake levels and land-use zoning cut risk.",
+      "South Lhonak lake (Sikkim, Oct 2023) destroyed the Teesta III dam."
+     ],
+     "table": null,
+     "trap": "A limnic eruption is different: a deep lake suddenly releases dissolved CO₂ (Lake Nyos, Cameroon, 1986).",
+     "mains": "Himalayan states face rising GLOF risk. Evaluate India's preparedness.",
+     "photo": {
+      "src": "/media/notes/sci/disaster.webp",
+      "alt": "Glacial lake below a Himalayan glacier",
+      "w": 1200,
+      "h": 686
+     }
+    },
+    {
+     "id": "heatwave",
+     "tags": "m",
+     "title": "Heatwaves as a disaster",
+     "anim": null,
+     "news": "95 of the world's 100 hottest cities were in India in late April 2026.",
+     "concepts": [
+      "IMD declares a heatwave when plains reach 40°C and the temperature is 4.5°C or more above normal (or 45°C outright).",
+      "Heat action plans, first in Ahmedabad (2013), use early warning, cool roofs and shifted work hours.",
+      "Heatwaves are not a notified disaster under the National Disaster Response Fund list, though states can use part of their SDRF."
+     ],
+     "table": null,
+     "trap": "Wet-bulb temperature, not air temperature alone, sets the limit of human survival (about 35°C).",
+     "mains": "Should heatwaves be notified as a national disaster? Argue both sides.",
+     "photo": null
+    }
+   ]
+  },
+  {
+   "id": "ind",
+   "syl": "GS3 · Achievements of Indians in S&T",
+   "title": "Indian institutions and days",
+   "q": "Achievements of Indians in science & technology",
+   "topics": [
+    {
+     "id": "inst",
+     "tags": "pm",
+     "title": "Who built what in 2026",
+     "anim": null,
+     "news": "CSIR marked 85 years in September 2026 with a list of 85 technologies.",
+     "concepts": [
+      "National Science Day 28 Feb (Raman effect, 1928). Technology Day 11 May (Pokhran-II, 1998). Space Day 23 Aug. Mathematics Day 22 Dec (Ramanujan)."
+     ],
+     "table": [
+      [
+       "Development",
+       "Institution"
+      ],
+      [
+       "BIRSA-101 CRISPR therapy",
+       "CSIR-IGIB"
+      ],
+      [
+       "PFBR criticality",
+       "BHAVINI / DAE"
+      ],
+      [
+       "Drishti runway visibility system",
+       "CSIR-NAL"
+      ],
+      [
+       "SkyCast weather technology",
+       "IITM Pune"
+      ],
+      [
+       "SAMUDRA app for fishers",
+       "INCOIS"
+      ],
+      [
+       "Vikram-1 rocket",
+       "Skyroot Aerospace"
+      ],
+      [
+       "Radiation-bred TG groundnuts",
+       "BARC"
+      ],
+      [
+       "Lavender 'Purple Revolution'",
+       "CSIR-CIMAP (Aroma Mission)"
+      ]
+     ],
+     "trap": "Science Day marks Raman's discovery, not his Nobel (1930). Drishti is CSIR-NAL; SkyCast is IITM.",
+     "mains": "",
+     "photo": null
+    }
+   ]
+  }
+ ],
+ "anims": {
+  "crispr": {
+   "cap": "Guide RNA leads Cas9 along the DNA, Cas9 cuts both strands at the faulty letter, and the cell repairs the cut.",
+   "svg": "<svg viewBox=\"0 0 340 180\" role=\"img\" aria-label=\"CRISPR Cas9 finding and cutting DNA\">\n<rect x=\"10\" y=\"70\" width=\"320\" height=\"10\" rx=\"5\" fill=\"var(--violet)\"/><rect x=\"10\" y=\"100\" width=\"320\" height=\"10\" rx=\"5\" fill=\"var(--lilac)\"/>\n<line x1=\"20\" y1=\"80\" x2=\"20\" y2=\"100\" stroke=\"var(--line)\" stroke-width=\"3\"/><line x1=\"40\" y1=\"80\" x2=\"40\" y2=\"100\" stroke=\"var(--line)\" stroke-width=\"3\"/><line x1=\"60\" y1=\"80\" x2=\"60\" y2=\"100\" stroke=\"var(--line)\" stroke-width=\"3\"/><line x1=\"80\" y1=\"80\" x2=\"80\" y2=\"100\" stroke=\"var(--line)\" stroke-width=\"3\"/><line x1=\"100\" y1=\"80\" x2=\"100\" y2=\"100\" stroke=\"var(--line)\" stroke-width=\"3\"/><line x1=\"120\" y1=\"80\" x2=\"120\" y2=\"100\" stroke=\"var(--line)\" stroke-width=\"3\"/><line x1=\"140\" y1=\"80\" x2=\"140\" y2=\"100\" stroke=\"var(--line)\" stroke-width=\"3\"/><line x1=\"160\" y1=\"80\" x2=\"160\" y2=\"100\" stroke=\"var(--line)\" stroke-width=\"3\"/><line x1=\"180\" y1=\"80\" x2=\"180\" y2=\"100\" stroke=\"var(--line)\" stroke-width=\"3\"/><line x1=\"200\" y1=\"80\" x2=\"200\" y2=\"100\" stroke=\"var(--line)\" stroke-width=\"3\"/><line x1=\"220\" y1=\"80\" x2=\"220\" y2=\"100\" stroke=\"var(--line)\" stroke-width=\"3\"/><line x1=\"240\" y1=\"80\" x2=\"240\" y2=\"100\" stroke=\"var(--line)\" stroke-width=\"3\"/><line x1=\"260\" y1=\"80\" x2=\"260\" y2=\"100\" stroke=\"var(--line)\" stroke-width=\"3\"/><line x1=\"280\" y1=\"80\" x2=\"280\" y2=\"100\" stroke=\"var(--line)\" stroke-width=\"3\"/><line x1=\"300\" y1=\"80\" x2=\"300\" y2=\"100\" stroke=\"var(--line)\" stroke-width=\"3\"/><line x1=\"320\" y1=\"80\" x2=\"320\" y2=\"100\" stroke=\"var(--line)\" stroke-width=\"3\"/>\n<rect x=\"236\" y=\"78\" width=\"12\" height=\"24\" fill=\"var(--bad)\"/><text x=\"226\" y=\"130\" font-size=\"11\" class=\"n-mut\">faulty letter</text>\n<g style=\"animation:sci-slide 6s ease-in-out infinite\"><ellipse cx=\"92\" cy=\"90\" rx=\"34\" ry=\"30\" fill=\"var(--accent)\" opacity=\".85\"/><text x=\"72\" y=\"94\" font-size=\"13\" font-weight=\"700\" fill=\"#1B1238\">Cas9</text><path d=\"M60 50 q30 -20 60 0\" stroke=\"var(--ok)\" stroke-width=\"4\" fill=\"none\"/><text x=\"66\" y=\"38\" font-size=\"11\" fill=\"var(--ok)\">guide RNA</text></g>\n<g style=\"animation:sci-cut 6s infinite\"><line x1=\"242\" y1=\"62\" x2=\"242\" y2=\"118\" stroke=\"var(--fg)\" stroke-width=\"3\" stroke-dasharray=\"4 3\"/><text x=\"252\" y=\"58\" font-size=\"12\" class=\"n-acc\">cut</text></g>\n<g style=\"animation:sci-heal 6s infinite\"><rect x=\"236\" y=\"78\" width=\"12\" height=\"24\" fill=\"var(--ok)\"/><text x=\"196\" y=\"160\" font-size=\"12\" fill=\"var(--ok)\">repaired or switched off</text></g>\n</svg>",
+   "controls": null
+  },
+  "flu": {
+   "cap": "Shift: a bird strain and a human strain infect the same pig, swap whole RNA segments, and a new subtype comes out.",
+   "svg": "<svg viewBox=\"0 0 340 190\" role=\"img\" aria-label=\"Antigenic shift animation\">\n<circle cx=\"170\" cy=\"100\" r=\"58\" fill=\"var(--surface2)\" stroke=\"var(--line)\"/><text x=\"148\" y=\"172\" font-size=\"12\" class=\"n-mut\">pig cell</text>\n<g style=\"--dx:95px;--dy:0px;animation:sci-mix 6s ease-in-out infinite\"><circle cx=\"40\" cy=\"70\" r=\"22\" fill=\"none\" stroke=\"var(--accent)\" stroke-width=\"3\" stroke-dasharray=\"5 3\"/><rect x=\"30\" y=\"62\" width=\"4\" height=\"16\" fill=\"var(--accent)\"/><rect x=\"36\" y=\"62\" width=\"4\" height=\"16\" fill=\"var(--accent)\"/><rect x=\"42\" y=\"62\" width=\"4\" height=\"16\" fill=\"var(--accent)\"/><rect x=\"48\" y=\"62\" width=\"4\" height=\"16\" fill=\"var(--accent)\"/><text x=\"18\" y=\"108\" font-size=\"11\" class=\"n-acc\">bird</text></g>\n<g style=\"--dx:95px;--dy:0px;animation:sci-mix 6s ease-in-out infinite\"><circle cx=\"40\" cy=\"140\" r=\"22\" fill=\"none\" stroke=\"var(--lilac)\" stroke-width=\"3\" stroke-dasharray=\"5 3\"/><rect x=\"30\" y=\"132\" width=\"4\" height=\"16\" fill=\"var(--lilac)\"/><rect x=\"36\" y=\"132\" width=\"4\" height=\"16\" fill=\"var(--lilac)\"/><rect x=\"42\" y=\"132\" width=\"4\" height=\"16\" fill=\"var(--lilac)\"/><rect x=\"48\" y=\"132\" width=\"4\" height=\"16\" fill=\"var(--lilac)\"/><text x=\"14\" y=\"178\" font-size=\"11\" fill=\"var(--lilac)\">human</text></g>\n<g style=\"animation:sci-emerge 6s ease-out infinite\"><circle cx=\"296\" cy=\"100\" r=\"26\" fill=\"none\" stroke=\"var(--bad)\" stroke-width=\"3\" stroke-dasharray=\"5 3\"/><rect x=\"284\" y=\"92\" width=\"4\" height=\"16\" fill=\"var(--lilac)\"/><rect x=\"290\" y=\"92\" width=\"4\" height=\"16\" fill=\"var(--accent)\"/><rect x=\"296\" y=\"92\" width=\"4\" height=\"16\" fill=\"var(--lilac)\"/><rect x=\"302\" y=\"92\" width=\"4\" height=\"16\" fill=\"var(--accent)\"/><text x=\"262\" y=\"146\" font-size=\"11\" fill=\"var(--bad)\">new subtype</text></g>\n</svg>",
+   "controls": null
+  },
+  "orbit": {
+   "cap": "Lower orbits move faster. A LEO satellite laps Earth in about 90 minutes; a GEO satellite takes 24 hours, so it seems to hang over one spot.",
+   "svg": "<svg viewBox=\"0 0 340 240\" role=\"img\" aria-label=\"Satellites at LEO, MEO and GEO\">\n<g transform=\"translate(170 120)\">\n<circle r=\"34\" fill=\"#3B6FD8\"/><text x=\"-16\" y=\"5\" font-size=\"12\" font-weight=\"700\" fill=\"#fff\">Earth</text>\n<circle r=\"52\" fill=\"none\" stroke=\"var(--line)\" stroke-dasharray=\"3 4\"/><circle r=\"80\" fill=\"none\" stroke=\"var(--line)\" stroke-dasharray=\"3 4\"/><circle r=\"108\" fill=\"none\" stroke=\"var(--line)\" stroke-dasharray=\"3 4\"/>\n<g style=\"animation:sci-spin 3s linear infinite\"><circle cx=\"52\" r=\"6\" fill=\"var(--accent)\"/></g>\n<g style=\"animation:sci-spin 9s linear infinite\"><circle cx=\"80\" r=\"6\" fill=\"var(--lilac)\"/></g>\n<g style=\"animation:sci-spin 24s linear infinite\"><circle cx=\"108\" r=\"7\" fill=\"var(--violet)\"/></g>\n</g>\n<text x=\"8\" y=\"20\" font-size=\"12\" class=\"n-acc\">● LEO 160–2,000 km</text><text x=\"8\" y=\"38\" font-size=\"12\" fill=\"var(--lilac)\">● MEO ~20,000 km (GPS)</text><text x=\"8\" y=\"56\" font-size=\"12\" fill=\"var(--violet)\">● GEO 35,786 km</text>\n</svg>",
+   "controls": null
+  },
+  "ligo": {
+   "cap": "A passing gravitational wave stretches one 4 km arm while squeezing the other, then swaps. The laser beams fall out of step and the detector sees it.",
+   "svg": "<svg viewBox=\"0 0 340 220\" role=\"img\" aria-label=\"LIGO arms stretching and squeezing\">\n<circle cx=\"70\" cy=\"160\" r=\"4\" fill=\"none\" stroke=\"var(--lilac)\" style=\"animation:sci-ring 3s linear infinite\"/>\n<circle cx=\"70\" cy=\"160\" r=\"4\" fill=\"none\" stroke=\"var(--lilac)\" style=\"animation:sci-ring 3s linear 1.5s infinite\"/>\n<g style=\"transform-origin:70px 160px;animation:sci-armx 3s ease-in-out infinite\"><rect x=\"70\" y=\"157\" width=\"240\" height=\"6\" fill=\"var(--bad)\"/><rect x=\"306\" y=\"140\" width=\"8\" height=\"40\" rx=\"3\" fill=\"var(--fg)\"/></g>\n<g style=\"transform-origin:70px 160px;animation:sci-army 3s ease-in-out infinite\"><rect x=\"67\" y=\"20\" width=\"6\" height=\"140\" fill=\"var(--bad)\"/><rect x=\"50\" y=\"14\" width=\"40\" height=\"8\" rx=\"3\" fill=\"var(--fg)\"/></g>\n<rect x=\"58\" y=\"148\" width=\"24\" height=\"24\" transform=\"rotate(45 70 160)\" fill=\"var(--lilac)\"/>\n<text x=\"150\" y=\"190\" font-size=\"12\" class=\"n-acc\">arm 1 · 4 km</text><text x=\"86\" y=\"80\" font-size=\"12\" class=\"n-acc\">arm 2 · 4 km</text>\n<text x=\"10\" y=\"210\" font-size=\"11\" class=\"n-mut\">Real change: less than a proton's width (exaggerated here)</text>\n</svg>",
+   "controls": null
+  },
+  "nuclear": {
+   "cap": "Stage 1 makes plutonium, Stage 2 burns it and breeds U-233 from a thorium blanket, Stage 3 runs on thorium and U-233.",
+   "svg": "<svg viewBox=\"0 0 340 170\" role=\"img\" aria-label=\"India's three-stage nuclear fuel flow\">\n<rect x=\"10\" y=\"40\" width=\"100\" height=\"70\" rx=\"12\" fill=\"var(--surface2)\" stroke=\"var(--line)\" stroke-width=\"1\"/><text x=\"22\" y=\"66\" font-size=\"14\" font-weight=\"700\">Stage 1</text><text x=\"22\" y=\"88\" font-size=\"11\" class=\"n-mut\">PHWR · U-238</text><rect x=\"120\" y=\"40\" width=\"100\" height=\"70\" rx=\"12\" fill=\"var(--surface2)\" stroke=\"var(--accent)\" stroke-width=\"3\"/><text x=\"132\" y=\"66\" font-size=\"14\" font-weight=\"700\">Stage 2</text><text x=\"132\" y=\"88\" font-size=\"11\" class=\"n-mut\">PFBR · Pu</text><rect x=\"230\" y=\"40\" width=\"100\" height=\"70\" rx=\"12\" fill=\"var(--surface2)\" stroke=\"var(--line)\" stroke-width=\"1\"/><text x=\"242\" y=\"66\" font-size=\"14\" font-weight=\"700\">Stage 3</text><text x=\"242\" y=\"88\" font-size=\"11\" class=\"n-mut\">Th + U-233</text>\n<line x1=\"110\" y1=\"75\" x2=\"120\" y2=\"75\" stroke=\"var(--accent)\" stroke-width=\"4\"/><line x1=\"220\" y1=\"75\" x2=\"230\" y2=\"75\" stroke=\"var(--accent)\" stroke-width=\"4\"/>\n<path d=\"M60 120 C60 150 170 150 170 120\" stroke=\"var(--accent)\" stroke-width=\"3\" fill=\"none\" stroke-dasharray=\"6 6\" style=\"animation:sci-flow 1.2s linear infinite\"/>\n<path d=\"M170 120 C170 150 280 150 280 120\" stroke=\"var(--ok)\" stroke-width=\"3\" fill=\"none\" stroke-dasharray=\"6 6\" style=\"animation:sci-flow 1.2s linear infinite\"/>\n<text x=\"92\" y=\"160\" font-size=\"11\" class=\"n-acc\">plutonium</text><text x=\"206\" y=\"160\" font-size=\"11\" fill=\"var(--ok)\">U-233</text>\n<text x=\"128\" y=\"28\" font-size=\"11\" class=\"n-acc\">● now · 6 Apr 2026</text>\n</svg>",
+   "controls": null
+  },
+  "hydrogen": {
+   "cap": "Electrolysis splits water: hydrogen bubbles at the cathode, oxygen at the anode, two parts hydrogen to one of oxygen. Green hydrogen uses renewable power for this.",
+   "svg": "<svg viewBox=\"0 0 340 210\" role=\"img\" aria-label=\"Electrolysis of water\">\n<rect x=\"60\" y=\"60\" width=\"220\" height=\"130\" rx=\"12\" fill=\"var(--sea)\" opacity=\".35\" stroke=\"var(--line)\"/>\n<rect x=\"105\" y=\"40\" width=\"14\" height=\"140\" fill=\"var(--fg)\"/><rect x=\"221\" y=\"40\" width=\"14\" height=\"140\" fill=\"var(--fg)\"/>\n<text x=\"80\" y=\"30\" font-size=\"12\">cathode (−)</text><text x=\"200\" y=\"30\" font-size=\"12\">anode (+)</text>\n<circle cx=\"96\" cy=\"180\" r=\"5\" fill=\"var(--lilac)\" style=\"animation:sci-bubble 2.4s 0s linear infinite\"/><circle cx=\"108\" cy=\"180\" r=\"5\" fill=\"var(--lilac)\" style=\"animation:sci-bubble 2.4s 0.4s linear infinite\"/><circle cx=\"120\" cy=\"180\" r=\"5\" fill=\"var(--lilac)\" style=\"animation:sci-bubble 2.4s 0.8s linear infinite\"/><circle cx=\"96\" cy=\"180\" r=\"5\" fill=\"var(--lilac)\" style=\"animation:sci-bubble 2.4s 1.2000000000000002s linear infinite\"/><circle cx=\"108\" cy=\"180\" r=\"5\" fill=\"var(--lilac)\" style=\"animation:sci-bubble 2.4s 1.6s linear infinite\"/><circle cx=\"120\" cy=\"180\" r=\"5\" fill=\"var(--lilac)\" style=\"animation:sci-bubble 2.4s 2s linear infinite\"/>\n<circle cx=\"216\" cy=\"180\" r=\"5\" fill=\"var(--accent)\" style=\"animation:sci-bubble 2.4s 0s linear infinite\"/><circle cx=\"230\" cy=\"180\" r=\"5\" fill=\"var(--accent)\" style=\"animation:sci-bubble 2.4s 0.8s linear infinite\"/><circle cx=\"216\" cy=\"180\" r=\"5\" fill=\"var(--accent)\" style=\"animation:sci-bubble 2.4s 1.6s linear infinite\"/>\n<text x=\"20\" y=\"120\" font-size=\"13\" font-weight=\"700\" fill=\"var(--lilac)\">H₂</text><text x=\"292\" y=\"120\" font-size=\"13\" font-weight=\"700\" class=\"n-acc\">O₂</text>\n<text x=\"96\" y=\"206\" font-size=\"11\" class=\"n-mut\">2H₂O → 2H₂ + O₂ · fuel cell runs it backwards</text>\n</svg>",
+   "controls": null
+  },
+  "enso": {
+   "cap": "Switch the state. Strong trade winds keep warm water in the west (La Niña or normal). When they weaken, warm water spreads east (El Niño) and India's monsoon usually weakens.",
+   "svg": "<svg viewBox=\"0 0 340 170\" role=\"img\" aria-label=\"Pacific warm pool moving between La Niña and El Niño\">\n<rect x=\"10\" y=\"60\" width=\"320\" height=\"70\" rx=\"12\" fill=\"var(--sea)\"/>\n<rect class=\"n-pool\" x=\"20\" y=\"72\" width=\"130\" height=\"46\" rx=\"23\" fill=\"var(--warm)\" style=\"transition:transform 1.2s ease,width 1.2s ease\"/>\n<text x=\"30\" y=\"100\" font-size=\"12\" font-weight=\"600\" fill=\"#fff\" class=\"n-pooltxt\" style=\"transition:transform 1.2s ease\">warm water</text>\n<text x=\"10\" y=\"150\" font-size=\"11\" class=\"n-mut\">Indonesia · Australia</text><text x=\"300\" y=\"150\" font-size=\"11\" class=\"n-mut\">Peru</text>\n<text class=\"n-wind\" x=\"110\" y=\"44\" font-size=\"13\" fill=\"var(--lilac)\">◀◀ strong trade winds</text>\n<text class=\"n-mon\" x=\"10\" y=\"20\" font-size=\"13\" font-weight=\"700\" fill=\"var(--ok)\">India: monsoon normal or strong</text>\n</svg>",
+   "controls": [
+    {
+     "label": "La Niña / normal",
+     "state": "lanina"
+    },
+    {
+     "label": "El Niño",
+     "state": "elnino"
+    }
+   ]
+  },
+  "warm": {
+   "cap": "Warming above 1850–1900 in °C, rounded decade averages. 2024 is the first calendar year above 1.5°C, but Paris counts 20-year averages.",
+   "svg": "<svg viewBox=\"0 0 340 210\" role=\"img\" aria-label=\"Bar chart of global warming by decade\">\n<line x1=\"34\" y1=\"170\" x2=\"330\" y2=\"170\" stroke=\"var(--muted)\"/>\n<line x1=\"34\" y1=\"35\" x2=\"330\" y2=\"35\" stroke=\"var(--accent)\" stroke-width=\"2\" stroke-dasharray=\"6 4\"/>\n<text x=\"38\" y=\"29\" font-size=\"11\" class=\"n-acc\">1.5°C Paris limit</text>\n<text x=\"4\" y=\"174\" font-size=\"10\" class=\"n-mut\">0</text><text x=\"4\" y=\"84\" font-size=\"10\" class=\"n-mut\">1.0</text>\n<rect x=\"42\" y=\"147.5\" width=\"26\" height=\"22.5\" rx=\"4\" fill=\"var(--violet)\" style=\"transform-origin:55px 170px;animation:sci-grow 1.4s 0s ease-out both\"/><text x=\"42\" y=\"186\" font-size=\"10\" class=\"n-mut\">50s</text><text x=\"44\" y=\"141.5\" font-size=\"10\">0.25</text><rect x=\"78\" y=\"143\" width=\"26\" height=\"27\" rx=\"4\" fill=\"var(--violet)\" style=\"transform-origin:91px 170px;animation:sci-grow 1.4s 0.12s ease-out both\"/><text x=\"78\" y=\"186\" font-size=\"10\" class=\"n-mut\">60s</text><text x=\"80\" y=\"137\" font-size=\"10\">0.3</text><rect x=\"114\" y=\"138.5\" width=\"26\" height=\"31.499999999999996\" rx=\"4\" fill=\"var(--violet)\" style=\"transform-origin:127px 170px;animation:sci-grow 1.4s 0.24s ease-out both\"/><text x=\"114\" y=\"186\" font-size=\"10\" class=\"n-mut\">70s</text><text x=\"116\" y=\"132.5\" font-size=\"10\">0.35</text><rect x=\"150\" y=\"125\" width=\"26\" height=\"45\" rx=\"4\" fill=\"var(--violet)\" style=\"transform-origin:163px 170px;animation:sci-grow 1.4s 0.36s ease-out both\"/><text x=\"150\" y=\"186\" font-size=\"10\" class=\"n-mut\">80s</text><text x=\"152\" y=\"119\" font-size=\"10\">0.5</text><rect x=\"186\" y=\"111.5\" width=\"26\" height=\"58.5\" rx=\"4\" fill=\"var(--violet)\" style=\"transform-origin:199px 170px;animation:sci-grow 1.4s 0.48s ease-out both\"/><text x=\"186\" y=\"186\" font-size=\"10\" class=\"n-mut\">90s</text><text x=\"188\" y=\"105.5\" font-size=\"10\">0.65</text><rect x=\"222\" y=\"93.5\" width=\"26\" height=\"76.5\" rx=\"4\" fill=\"var(--violet)\" style=\"transform-origin:235px 170px;animation:sci-grow 1.4s 0.6s ease-out both\"/><text x=\"222\" y=\"186\" font-size=\"10\" class=\"n-mut\">00s</text><text x=\"224\" y=\"87.5\" font-size=\"10\">0.85</text><rect x=\"258\" y=\"70.99999999999999\" width=\"26\" height=\"99.00000000000001\" rx=\"4\" fill=\"var(--violet)\" style=\"transform-origin:271px 170px;animation:sci-grow 1.4s 0.72s ease-out both\"/><text x=\"258\" y=\"186\" font-size=\"10\" class=\"n-mut\">10s</text><text x=\"260\" y=\"64.99999999999999\" font-size=\"10\">1.1</text><rect x=\"294\" y=\"30.5\" width=\"26\" height=\"139.5\" rx=\"4\" fill=\"var(--accent)\" style=\"transform-origin:307px 170px;animation:sci-grow 1.4s 0.84s ease-out both\"/><text x=\"294\" y=\"186\" font-size=\"10\" class=\"n-mut\">2024</text><text x=\"296\" y=\"24.5\" font-size=\"10\">1.55</text>\n</svg>",
+   "controls": null
+  },
+  "pm": {
+   "cap": "The smaller the particle, the deeper it travels: PM10 stops in the nose and throat, PM2.5 reaches the deep lungs, PM1 can enter the blood.",
+   "svg": "<svg viewBox=\"0 0 340 200\" role=\"img\" aria-label=\"Particles travelling into the body\">\n<path d=\"M30 30 L120 70 L200 120 L290 170\" stroke=\"var(--line)\" stroke-width=\"22\" stroke-linecap=\"round\" fill=\"none\"/>\n<text x=\"10\" y=\"20\" font-size=\"12\">nose</text><text x=\"100\" y=\"56\" font-size=\"12\">throat</text><text x=\"190\" y=\"104\" font-size=\"12\">lungs</text><text x=\"250\" y=\"196\" font-size=\"12\">blood</text>\n<circle cx=\"40\" cy=\"34\" r=\"9\" fill=\"var(--lilac)\" style=\"animation:sci-dive1 3s 0s ease-in infinite\"/><circle cx=\"40\" cy=\"34\" r=\"9\" fill=\"var(--lilac)\" style=\"animation:sci-dive1 3s 1s ease-in infinite\"/><circle cx=\"40\" cy=\"34\" r=\"9\" fill=\"var(--lilac)\" style=\"animation:sci-dive1 3s 2s ease-in infinite\"/>\n<circle cx=\"40\" cy=\"34\" r=\"5.5\" fill=\"var(--violet)\" style=\"animation:sci-dive2 3s 0.3s ease-in infinite\"/><circle cx=\"40\" cy=\"34\" r=\"5.5\" fill=\"var(--violet)\" style=\"animation:sci-dive2 3s 1.3s ease-in infinite\"/><circle cx=\"40\" cy=\"34\" r=\"5.5\" fill=\"var(--violet)\" style=\"animation:sci-dive2 3s 2.3s ease-in infinite\"/>\n<circle cx=\"40\" cy=\"34\" r=\"3\" fill=\"var(--accent)\" style=\"animation:sci-dive3 3s 0.6s ease-in infinite\"/><circle cx=\"40\" cy=\"34\" r=\"3\" fill=\"var(--accent)\" style=\"animation:sci-dive3 3s 1.6s ease-in infinite\"/><circle cx=\"40\" cy=\"34\" r=\"3\" fill=\"var(--accent)\" style=\"animation:sci-dive3 3s 2.6s ease-in infinite\"/>\n<text x=\"200\" y=\"30\" font-size=\"12\" fill=\"var(--lilac)\">● PM10</text><text x=\"200\" y=\"48\" font-size=\"12\" fill=\"var(--violet)\">● PM2.5</text><text x=\"200\" y=\"66\" font-size=\"12\" class=\"n-acc\">● PM1</text>\n</svg>",
+   "controls": null
+  },
+  "qkd": {
+   "cap": "Turn the eavesdropper on. Measuring a photon disturbs it, so Eve's tapping shows up as errors and Alice and Bob throw the key away.",
+   "svg": "<svg viewBox=\"0 0 340 160\" role=\"img\" aria-label=\"Quantum key distribution with and without an eavesdropper\">\n<rect x=\"10\" y=\"60\" width=\"50\" height=\"40\" rx=\"8\" fill=\"var(--surface2)\" stroke=\"var(--line)\"/><text x=\"18\" y=\"85\" font-size=\"12\">Alice</text>\n<rect x=\"280\" y=\"60\" width=\"50\" height=\"40\" rx=\"8\" fill=\"var(--surface2)\" stroke=\"var(--line)\"/><text x=\"292\" y=\"85\" font-size=\"12\">Bob</text>\n<line x1=\"60\" y1=\"80\" x2=\"280\" y2=\"80\" stroke=\"var(--line)\" stroke-dasharray=\"3 4\"/>\n<circle class=\"n-ph\" cx=\"64\" cy=\"80\" r=\"6\" fill=\"var(--ok)\" style=\"animation:sci-travel 2.4s 0s linear infinite\"/><circle class=\"n-ph\" cx=\"64\" cy=\"80\" r=\"6\" fill=\"var(--ok)\" style=\"animation:sci-travel 2.4s 0.6s linear infinite\"/><circle class=\"n-ph\" cx=\"64\" cy=\"80\" r=\"6\" fill=\"var(--ok)\" style=\"animation:sci-travel 2.4s 1.2s linear infinite\"/><circle class=\"n-ph\" cx=\"64\" cy=\"80\" r=\"6\" fill=\"var(--ok)\" style=\"animation:sci-travel 2.4s 1.7999999999999998s linear infinite\"/>\n<g class=\"n-eve\" style=\"opacity:0;transition:opacity .4s\"><circle cx=\"170\" cy=\"40\" r=\"16\" fill=\"var(--bad)\"/><text x=\"160\" y=\"45\" font-size=\"12\" fill=\"#fff\">Eve</text><line x1=\"170\" y1=\"56\" x2=\"170\" y2=\"74\" stroke=\"var(--bad)\" stroke-width=\"2\"/></g>\n<text class=\"n-qtxt\" x=\"80\" y=\"130\" font-size=\"12\" fill=\"var(--ok)\">Errors low: key is safe to use</text>\n</svg>",
+   "controls": [
+    {
+     "label": "No eavesdropper",
+     "state": "off"
+    },
+    {
+     "label": "Eve listening",
+     "state": "on"
+    }
+   ]
+  },
+  "glof": {
+   "cap": "A glacial lake held back by loose moraine fills with meltwater. An ice or rock fall, or heavy rain, breaks the wall and a flood races down the valley.",
+   "svg": "<svg viewBox=\"0 0 340 190\" role=\"img\" aria-label=\"Glacial lake outburst flood\">\n<path d=\"M0 60 L90 20 L150 60 Z\" fill=\"var(--lilac)\" opacity=\".7\"/><text x=\"40\" y=\"16\" font-size=\"11\" class=\"n-mut\">glacier</text>\n<path d=\"M90 70 L190 70 L190 110 L90 110 Z\" fill=\"var(--sea)\"/>\n<rect x=\"90\" y=\"70\" width=\"100\" height=\"40\" fill=\"#5B8CFF\" style=\"transform-origin:140px 110px;animation:sci-rise 5s ease-in-out infinite\"/>\n<path d=\"M190 60 L210 110 L180 110 Z\" fill=\"var(--muted)\"/><text x=\"196\" y=\"56\" font-size=\"11\" class=\"n-mut\">moraine wall</text>\n<path d=\"M200 110 C240 120 260 150 330 170\" stroke=\"#5B8CFF\" stroke-width=\"10\" fill=\"none\" stroke-linecap=\"round\" style=\"animation:sci-burst 5s infinite\"/>\n<text x=\"240\" y=\"186\" font-size=\"11\" fill=\"var(--bad)\">flash flood downstream</text>\n<text x=\"96\" y=\"132\" font-size=\"11\" class=\"n-mut\">meltwater keeps rising</text>\n</svg>",
+   "controls": null
+  },
+  "cell": {
+   "cap": "Organelles pulse in turn. The hemifusome (orange) is the newly imaged one: two vesicles half-fused, thought to sort and recycle cargo.",
+   "svg": "<svg viewBox=\"0 0 340 200\" role=\"img\" aria-label=\"Animal cell organelles\">\n<ellipse cx=\"150\" cy=\"100\" rx=\"140\" ry=\"88\" fill=\"var(--surface2)\" stroke=\"var(--violet)\" stroke-width=\"3\"/>\n<circle cx=\"150\" cy=\"100\" r=\"34\" fill=\"var(--violet)\" opacity=\".7\"/><text x=\"128\" y=\"104\" font-size=\"11\" fill=\"#fff\">nucleus</text>\n<ellipse cx=\"60\" cy=\"80\" rx=\"24\" ry=\"12\" fill=\"var(--bad)\" style=\"animation:sci-pulse 4s infinite\"/><text x=\"40\" y=\"66\" font-size=\"10\">mitochondria</text>\n<rect x=\"210\" y=\"60\" width=\"40\" height=\"22\" rx=\"10\" fill=\"var(--ok)\" style=\"animation:sci-pulse 4s 1s infinite\"/><text x=\"210\" y=\"54\" font-size=\"10\">Golgi</text>\n<circle cx=\"90\" cy=\"150\" r=\"10\" fill=\"#F5D547\" style=\"animation:sci-pulse 4s 2s infinite\"/><text x=\"104\" y=\"154\" font-size=\"10\">lysosome</text>\n<g style=\"animation:sci-pulse 4s 3s infinite\"><circle cx=\"232\" cy=\"136\" r=\"12\" fill=\"var(--accent)\"/><circle cx=\"250\" cy=\"136\" r=\"9\" fill=\"var(--accent)\"/></g><text x=\"210\" y=\"166\" font-size=\"10\" class=\"n-acc\">hemifusome · new</text>\n</svg>",
+   "controls": null
+  }
+ },
+ "flashcards": [
+  {
+   "front": "Fast breeder moderator?",
+   "back": "None. Fast neutrons are needed; sodium is the coolant."
+  },
+  {
+   "front": "Drift vs shift",
+   "back": "Drift: small yearly mutations. Shift: segment swap, new subtype."
+  },
+  {
+   "front": "GEO altitude",
+   "back": "35,786 km. Satellite matches Earth's spin."
+  },
+  {
+   "front": "Paris 1.5°C counts…",
+   "back": "20-year averages, not one year."
+  },
+  {
+   "front": "Itai-itai",
+   "back": "Cadmium poisoning (Japan)."
+  },
+  {
+   "front": "Section 3(d)",
+   "back": "Blocks evergreening of medicine patents."
+  },
+  {
+   "front": "Positive IOD",
+   "back": "Helps India's monsoon; can offset El Niño."
+  },
+  {
+   "front": "Green hydrogen",
+   "back": "Water split by electrolysis using renewable power."
+  }
+ ],
+ "quiz": [
+  {
+   "q": "Which statement about BIRSA-101 is NOT correct?",
+   "options": [
+    "It is a CRISPR therapy from CSIR-IGIB",
+    "It targets the beta-globin gene",
+    "Sickle cell disease comes from an extra chromosome",
+    "It uses the enzyme enFnCas9"
+   ],
+   "answer": 2,
+   "why": "Sickle cell is a point mutation; an extra chromosome describes Down syndrome."
+  },
+  {
+   "q": "Antigenic shift in influenza means:",
+   "options": [
+    "Small mutations each year",
+    "Exchange of whole genome segments between strains",
+    "Loss of neuraminidase",
+    "Resistance to oseltamivir"
+   ],
+   "answer": 1,
+   "why": "Small yearly changes are drift."
+  },
+  {
+   "q": "India's PFBR uses:",
+   "options": [
+    "Heavy water as moderator",
+    "Liquid sodium as coolant",
+    "Ordinary water as coolant",
+    "Graphite as moderator"
+   ],
+   "answer": 1,
+   "why": "Fast reactors have no moderator; sodium cools them."
+  },
+  {
+   "q": "Which particle can enter the bloodstream directly?",
+   "options": [
+    "PM10 only",
+    "PM2.5 and PM10",
+    "PM1 and ultrafine particles",
+    "None"
+   ],
+   "answer": 2,
+   "why": "PM10 stops in the upper airways."
+  },
+  {
+   "q": "The Exclusive Economic Zone extends:",
+   "options": [
+    "12 nm from baseline",
+    "200 nm from baseline",
+    "24 nm from baseline",
+    "Only over the seabed"
+   ],
+   "answer": 1,
+   "why": "12 nm is the territorial sea."
+  },
+  {
+   "q": "Mutation breeding at BARC involves:",
+   "options": [
+    "Inserting bacterial genes",
+    "Exposing seeds to radiation",
+    "Tissue culture cloning",
+    "Crossing two species"
+   ],
+   "answer": 1,
+   "why": "No foreign gene, so it is not GM."
+  },
+  {
+   "q": "Main vector of dengue, chikungunya and Zika:",
+   "options": [
+    "Anopheles",
+    "Culex",
+    "Aedes",
+    "Mansonia"
+   ],
+   "answer": 2,
+   "why": "Aedes bites by day."
+  },
+  {
+   "q": "QKD's security rests on:",
+   "options": [
+    "Hard mathematics",
+    "The laws of physics",
+    "Long passwords",
+    "Secret hardware"
+   ],
+   "answer": 1,
+   "why": "Measuring a quantum state disturbs it."
+  },
+  {
+   "q": "Order by distance from Earth: ISS, GEO satellite, Webb telescope",
+   "options": [
+    "ISS-GEO-Webb",
+    "GEO-ISS-Webb",
+    "ISS-Webb-GEO",
+    "Webb-GEO-ISS"
+   ],
+   "answer": 0,
+   "why": "About 400 km, 35,786 km, 1.5 million km."
+  },
+  {
+   "q": "A limnic eruption is:",
+   "options": [
+    "Lava flowing into a lake",
+    "Sudden release of dissolved CO₂ from a deep lake",
+    "A glacial lake flood",
+    "An algal bloom"
+   ],
+   "answer": 1,
+   "why": "Lake Nyos, Cameroon, 1986."
+  },
+  {
+   "q": "Correct pair:",
+   "options": [
+    "IITM Pune: Drishti",
+    "CSIR-NAL: SkyCast",
+    "INCOIS: SAMUDRA app",
+    "BARC: BIRSA-101"
+   ],
+   "answer": 2,
+   "why": "Drishti is CSIR-NAL, SkyCast is IITM, BIRSA-101 is CSIR-IGIB."
+  },
+  {
+   "q": "One calendar year above 1.5°C means:",
+   "options": [
+    "Paris is breached",
+    "Nothing under Paris, which uses 20-year averages",
+    "India must revise its NDC",
+    "COP is suspended"
+   ],
+   "answer": 1,
+   "why": "Paris counts long-term averages."
+  }
+ ]
+}

@@ -1,0 +1,78 @@
+import { expect, test } from "@playwright/test";
+import AxeBuilder from "@axe-core/playwright";
+import { prepare, settle } from "./helpers";
+
+test("syllabus links to the notes, and marking a topic studied there ticks the syllabus", async ({ page }) => {
+  await prepare(page);
+  await page.goto("/");
+  await page.getByRole("button", { name: "UPSC Prelims" }).click();
+  await expect(page.getByRole("heading", { name: /Today's plan for UPSC Prelims/ })).toBeVisible();
+  await page.goto("/syllabus");
+  await page.getByRole("link", { name: "Notes on Fundamental Rights and Duties" }).click();
+  await expect(page).toHaveURL(/\/notes\/gs\/polity#/);
+  const topic = page.locator("article.n-topic", { has: page.getByRole("heading", { name: /Fundamental Rights/ }) }).first();
+  await expect(topic).toBeVisible();
+  await topic.getByRole("button", { name: /Mark as studied/ }).click();
+  await expect(topic.getByRole("button", { name: /Studied/ })).toHaveAttribute("aria-pressed", "true");
+  await page.goto("/syllabus");
+  await expect(page.getByRole("checkbox", { name: "Fundamental Rights and Duties" })).toBeChecked();
+});
+
+test("notes home opens each set", async ({ page }) => {
+  await prepare(page);
+  await page.goto("/notes");
+  await page.getByRole("link", { name: /EPW current affairs 2026/ }).click();
+  await expect(page.getByRole("heading", { level: 1 })).toBeVisible();
+  await expect(page.getByRole("tab", { name: "GS2" })).toBeVisible();
+});
+
+test("EPW: tabs switch papers, flip cards and the self-test work", async ({ page }) => {
+  await prepare(page);
+  await page.goto("/notes/epw");
+  await page.getByRole("tab", { name: "GS3" }).click();
+  await expect(page.locator("#gs3")).toBeVisible();
+  await expect(page.locator("#gs1")).toBeHidden();
+  await page.getByRole("tab", { name: /Prelims/ }).click();
+  const card = page.locator(".n-flip").first();
+  await card.click();
+  await expect(card).toHaveAttribute("aria-pressed", "true");
+  await page.getByRole("tab", { name: /test/i }).click();
+  const q = page.locator(".n-q").first();
+  await q.locator(".n-opt").first().click();
+  await expect(q.locator(".n-why")).toBeVisible();
+  await settle(page);
+  const axe = await new AxeBuilder({ page }).withTags(["wcag2a", "wcag2aa", "wcag21aa"]).analyze();
+  expect(axe.violations.map((v) => v.id)).toEqual([]);
+});
+
+test("science: filter, search and the El Niño diagram", async ({ page }) => {
+  await prepare(page);
+  await page.goto("/notes/science");
+  await page.getByRole("searchbox", { name: "Search the science notes" }).fill("CRISPR");
+  await expect(page.locator('article.n-topic[data-id="crispr"]')).toBeVisible();
+  await expect(page.locator('article.n-topic[data-id="enso"]')).toBeHidden();
+  await page.getByRole("searchbox", { name: "Search the science notes" }).fill("zzzz-no-match");
+  await expect(page.locator("#sci-none")).toBeVisible();
+  await page.getByRole("searchbox", { name: "Search the science notes" }).fill("");
+  const viz = page.locator('.n-viz[data-k="enso"]');
+  await viz.getByRole("button", { name: "El Niño" }).click();
+  await expect(viz.locator(".n-mon")).toHaveText("India: monsoon usually weaker");
+  const fc = page.locator(".n-fc").first();
+  await fc.click();
+  await expect(fc).toHaveAttribute("aria-pressed", "true");
+});
+
+test("GS: the infographic opens in a viewer and a subject quiz scores", async ({ page }) => {
+  await prepare(page);
+  await page.goto("/notes/gs");
+  await page.locator("a.n-ig").first().click();
+  const dlg = page.getByRole("dialog");
+  await expect(dlg).toBeVisible();
+  await page.keyboard.press("Escape");
+  await expect(dlg).toBeHidden();
+  await page.goto("/notes/gs/polity");
+  const q = page.locator(".n-qq").first();
+  await q.locator('.n-qo[data-ok="1"]').click();
+  await expect(q.locator(".n-qo.n-right")).toHaveCount(1);
+  await expect(page.locator(".n-qscore").first()).toContainText("1");
+});

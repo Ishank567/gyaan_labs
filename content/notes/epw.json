@@ -1,0 +1,815 @@
+{
+ "hero": {
+  "eyebrow": "Gyaan Labs · UPSC current affairs",
+  "title": "EPW 2026, mapped to the <span>GS syllabus</span>",
+  "lede": "Revision notes built from all 45 issues of the Economic and Political Weekly (3 Jan to 7 Nov 2026). Every topic gives the syllabus line, the core debate, answer keywords, a Prelims hook and a live diagram. Original wording; EPW issue numbers cited.",
+  "stats": [
+   {
+    "n": 45,
+    "label": "EPW issues read"
+   },
+   {
+    "n": 25,
+    "label": "syllabus topics"
+   },
+   {
+    "n": 36,
+    "label": "Prelims flip cards"
+   },
+   {
+    "n": 12,
+    "label": "practice questions"
+   }
+  ]
+ },
+ "tabs": [
+  {
+   "id": "gs1",
+   "label": "GS1 Society"
+  },
+  {
+   "id": "gs2",
+   "label": "GS2 Polity & IR"
+  },
+  {
+   "id": "gs3",
+   "label": "GS3 Economy"
+  },
+  {
+   "id": "gs4",
+   "label": "GS4 & Essay"
+  },
+  {
+   "id": "prelims",
+   "label": "Prelims cards"
+  },
+  {
+   "id": "test",
+   "label": "Self-test"
+  }
+ ],
+ "papers": [
+  {
+   "id": "gs1",
+   "title": "GS1 · Society, geography, history",
+   "intro": "Four themes dominate: caste counting, women's work, ageing and how cities are planned. Each has a data release or policy behind it (Census 2027, PLFS, LASI, Bihar survey), which makes it a likely Mains question.",
+   "extras": [],
+   "topics": [
+    {
+     "id": "g1-1",
+     "full": false,
+     "no": "GS1 · Topic 1",
+     "title": "Caste: counting, sub-classification, new assertions",
+     "syllabus": "salient features of Indian society; social empowerment; communalism, regionalism, secularism.",
+     "image": {
+      "src": "/media/notes/epw/gyaan-epw-01-caste-census.webp",
+      "alt": "Census forms and a clipboard on a panchayat office desk",
+      "caption": "Image: Adobe Firefly",
+      "w": 1200,
+      "h": 685
+     },
+     "html": "<div>\n      <ul class=\"n-pts\">\n        <li><b>Census 2027 will count caste</b>, the first full count since 1931. The hard part is turning thousands of self-reported names into usable categories: local-language lists, regional experts, pre-tests. <span class=\"n-cite\">(Nos 25, 36)</span></li>\n        <li><b>Bihar caste survey</b> shows caste still explains under-representation, and also a poor \"underclass\" that cuts across castes. Caste and class overlap. <span class=\"n-cite\">(No 23)</span></li>\n        <li><b>SC sub-classification</b> after the Supreme Court's 2024 verdict: dominant SC groups took most benefits in Andhra Pradesh and Telangana; Haryana's commission report called thin. <span class=\"n-cite\">(Nos 21, 24)</span></li>\n        <li><b>Conversion and SC status:</b> still denied to Dalit Christians and Muslims; critics call the basis scripture-centric. <span class=\"n-cite\">(Nos 19, 25)</span></li>\n        <li><b>UGC Equity Regulations 2026</b> drew an upper-caste backlash mixing assertion and a sense of victimhood. <span class=\"n-cite\">(Nos 11, 16)</span></li>\n      </ul>\n      <div class=\"n-kw\"><span>creamy layer within SCs</span><span>intersectionality</span><span>class character of caste</span><span>enumeration vs classification</span></div>\n      <div class=\"n-hook\"><b>Prelims hook</b>Article 341 (SC list by Presidential order), Article 342 (ST list). The Constitution (SC) Order 1950 limits SC status to Hindus, Sikhs and Buddhists.</div>\n    </div>\n    <div class=\"n-vis n-anim\"><div class=\"n-vis-t\">How a caste census becomes policy <button data-replay=\"\">Replay</button></div>\n      <div class=\"n-flow\">\n        <div class=\"n-fs\"><i>1</i><div><b>Self-reported name</b><small>Respondent states caste in own words</small></div></div>\n        <div class=\"n-arrow-d\"></div>\n        <div class=\"n-fs\"><i>2</i><div><b>Coded against a local list</b><small>Built with regional experts, in local languages</small></div></div>\n        <div class=\"n-arrow-d\"></div>\n        <div class=\"n-fs\"><i>3</i><div><b>Grouped into categories</b><small>SC, ST, OBC sub-groups, others</small></div></div>\n        <div class=\"n-arrow-d\"></div>\n        <div class=\"n-fs n-key\"><i>4</i><div><b>Policy use</b><small>Reservation, sub-classification, welfare targeting</small></div></div>\n      </div>\n      <p class=\"n-cap\">Counting is easy. Coding free-text names consistently decides whether the data is usable.</p>\n    </div>"
+    },
+    {
+     "id": "g1-2",
+     "full": false,
+     "no": "GS1 · Topic 2",
+     "title": "Women and work",
+     "syllabus": "role of women and women's organisations; population and associated issues.",
+     "image": {
+      "src": "/media/notes/epw/gyaan-epw-02-women-work.webp",
+      "alt": "A sickle and basket resting beside a paddy field at sunrise",
+      "caption": "Image: Adobe Firefly",
+      "w": 1200,
+      "h": 685
+     },
+     "html": "<div>\n      <ul class=\"n-pts\">\n        <li><b>Female labour force participation fell for decades, then rose sharply after 2017–18</b>, mostly as self-employment and unpaid family work in farming. <span class=\"n-cite\">(No 1)</span></li>\n        <li><b>Distress reading:</b> working hours shorter, real earnings flat or falling; tracks rural distress. <span class=\"n-cite\">(Nos 8, 10, 12)</span></li>\n        <li><b>Opportunity reading:</b> more unpaid family workers can raise farm output. <span class=\"n-cite\">(No 5)</span></li>\n        <li><b>Occupational segregation by gender rose</b> from 1993–94 to 2023–24, mainly in rural casual work. <span class=\"n-cite\">(No 45)</span></li>\n        <li><b>Proxy representation:</b> Pasmanda women panchayat heads in Bihar often hold office while men exercise power. <span class=\"n-cite\">(No 45)</span></li>\n      </ul>\n      <div class=\"n-kw\"><span>feminisation of agriculture</span><span>U-shaped FLFP curve</span><span>sarpanch pati</span><span>care economy</span></div>\n      <div class=\"n-hook\"><b>Prelims hook</b>PLFS is run by NSO (MoSPI). Usual status (ps+ss) differs from current weekly status.</div>\n    </div>\n    <div class=\"n-vis n-anim n-scale\"><div class=\"n-vis-t\">Weigh the two readings <button data-tilt=\"\">Add the hours data</button></div>\n      <svg viewBox=\"0 0 300 190\" role=\"img\" aria-label=\"A balance scale weighing distress against opportunity\">\n        <rect x=\"146\" y=\"60\" width=\"8\" height=\"110\" rx=\"3\" fill=\"var(--violet)\"></rect>\n        <rect x=\"100\" y=\"166\" width=\"100\" height=\"10\" rx=\"5\" fill=\"var(--violet)\"></rect>\n        <g class=\"n-beam\" id=\"beam\">\n          <rect x=\"30\" y=\"56\" width=\"240\" height=\"8\" rx=\"4\" fill=\"var(--deep)\"></rect>\n          <line x1=\"50\" y1=\"64\" x2=\"50\" y2=\"104\" stroke=\"var(--muted)\" stroke-width=\"2\"></line>\n          <line x1=\"250\" y1=\"64\" x2=\"250\" y2=\"104\" stroke=\"var(--muted)\" stroke-width=\"2\"></line>\n          <rect x=\"6\" y=\"104\" width=\"88\" height=\"44\" rx=\"10\" fill=\"var(--bad-tint)\" stroke=\"var(--bad)\"></rect>\n          <text x=\"50\" y=\"124\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"600\" style=\"fill:var(--bad)\">Distress</text>\n          <text x=\"50\" y=\"140\" text-anchor=\"middle\" font-size=\"10\" style=\"fill:var(--muted)\">hours, wages</text>\n          <rect x=\"206\" y=\"104\" width=\"88\" height=\"44\" rx=\"10\" fill=\"var(--good-tint)\" stroke=\"var(--good)\"></rect>\n          <text x=\"250\" y=\"124\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"600\" style=\"fill:var(--good)\">Opportunity</text>\n          <text x=\"250\" y=\"140\" text-anchor=\"middle\" font-size=\"10\" style=\"fill:var(--muted)\">jobs, output</text>\n        </g>\n        <circle cx=\"150\" cy=\"60\" r=\"9\" fill=\"var(--gold)\"></circle>\n      </svg>\n      <p class=\"n-cap\" id=\"tiltCap\">Both readings start equal. Tap the button to see how the PLFS hours and earnings evidence moves the balance.</p>\n    </div>"
+    },
+    {
+     "id": "g1-3",
+     "full": false,
+     "no": "GS1 · Topic 3",
+     "title": "Ageing and demography",
+     "syllabus": "population and associated issues.",
+     "image": {
+      "src": "/media/notes/epw/gyaan-epw-03-ageing.webp",
+      "alt": "A walking stick and reading glasses in a village courtyard",
+      "caption": "Image: Adobe Firefly",
+      "w": 1200,
+      "h": 685
+     },
+     "html": "<div>\n      <ul class=\"n-pts\">\n        <li><b>India is ageing fast and unevenly.</b> Old-age support rests on a shifting mix of family, self and state. <span class=\"n-cite\">(No 9)</span></li>\n        <li><b>Older women are worse off:</b> a gender gap of about 11% in social insurance coverage, and widowhood reduces social participation. <span class=\"n-cite\">(No 9)</span> <span class=\"n-verify\">verify</span></li>\n        <li><b>Unmet healthcare need</b> among the elderly (LASI data); rural elderly are \"policy invisible\". <span class=\"n-cite\">(Nos 9, 26–27)</span></li>\n        <li><b>Fertility politics:</b> Andhra Pradesh's draft policy pays for a second or third child; the fertility transition is uneven across regions. <span class=\"n-cite\">(Nos 19, 32)</span></li>\n      </ul>\n      <div class=\"n-kw\"><span>demographic dividend window</span><span>feminisation of ageing</span><span>silver economy</span><span>TFR 2.1</span></div>\n      <div class=\"n-hook\"><b>Prelims hook</b>LASI and NFHS are both run by IIPS, Mumbai. Replacement-level fertility is a TFR of 2.1.</div>\n    </div>\n    <div class=\"n-vis n-anim\"><div class=\"n-vis-t\">Who supports the elderly?</div>\n      <svg viewBox=\"0 0 300 220\" role=\"img\" aria-label=\"Triangle of family, self and state\">\n        <polygon class=\"n-draw\" style=\"--len:640\" points=\"150,22 270,196 30,196\" fill=\"none\" stroke=\"var(--violet)\" stroke-width=\"4\" stroke-linejoin=\"round\"></polygon>\n        <circle cx=\"150\" cy=\"22\" r=\"18\" fill=\"var(--violet)\"></circle><text x=\"150\" y=\"27\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"700\" style=\"fill:#fff\">F</text>\n        <circle cx=\"270\" cy=\"196\" r=\"18\" fill=\"var(--gold)\"></circle><text x=\"270\" y=\"201\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"700\" style=\"fill:#2A0E5C\">S</text>\n        <circle cx=\"30\" cy=\"196\" r=\"18\" fill=\"var(--deep)\" stroke=\"var(--violet)\" stroke-width=\"2\"></circle><text x=\"30\" y=\"201\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"700\" style=\"fill:#fff\">Me</text>\n        <text x=\"150\" y=\"60\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"600\">Family</text>\n        <text x=\"150\" y=\"76\" text-anchor=\"middle\" font-size=\"10\" style=\"fill:var(--muted)\">weakening as families shrink</text>\n        <text x=\"215\" y=\"170\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"600\">State</text>\n        <text x=\"80\" y=\"170\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"600\">Self</text>\n        <text x=\"150\" y=\"132\" text-anchor=\"middle\" font-size=\"11\" style=\"fill:var(--muted)\">older women fall</text>\n        <text x=\"150\" y=\"146\" text-anchor=\"middle\" font-size=\"11\" style=\"fill:var(--muted)\">through the gaps</text>\n      </svg>\n      <p class=\"n-cap\">Answer frame: as the family corner weakens, pensions and health cover (the state corner) must grow.</p>\n    </div>"
+    },
+    {
+     "id": "g1-4",
+     "full": false,
+     "no": "GS1 · Topic 4",
+     "title": "Urbanisation and planning",
+     "syllabus": "urbanisation, its problems and remedies.",
+     "image": {
+      "src": "/media/notes/epw/gyaan-epw-04-cities.webp",
+      "alt": "A city bus depot at dusk with a metro line beyond",
+      "caption": "Image: Adobe Firefly",
+      "w": 1200,
+      "h": 685
+     },
+     "html": "<div>\n      <ul class=\"n-pts\">\n        <li><b>Participatory planning works:</b> Kerala's Chittur–Thathamangalam Master Plan 2042 was drawn up with residents, replacing the department's draft. <span class=\"n-cite\">(No 6)</span></li>\n        <li><b>Air pollution is a planning failure:</b> moving polluting units to Hyderabad's edge created new hotspots; Delhi's smog is not only weather. <span class=\"n-cite\">(Nos 3, 10)</span></li>\n        <li><b>Clean city, dirty water:</b> Indore's drinking water contamination in early 2026 despite top Swachh ranks. <span class=\"n-cite\">(No 24)</span></li>\n        <li><b>Buses beat metros on ridership per rupee</b>; Delhi EV Policy 2.0. <span class=\"n-cite\">(Nos 23, 28, 36)</span></li>\n        <li><b>Heritage vs redevelopment</b> in Delhi; the case for new towns. <span class=\"n-cite\">(No 37)</span></li>\n      </ul>\n      <div class=\"n-kw\"><span>peri-urbanisation</span><span>blue-green infrastructure</span><span>74th Amendment</span><span>transit-oriented development</span></div>\n      <div class=\"n-hook\"><b>Prelims hook</b>The 74th Amendment (1992) added the 12th Schedule with 18 municipal functions.</div>\n    </div>\n    <div class=\"n-vis n-anim\"><div class=\"n-vis-t\">Metro or bus? <button data-replay=\"\">Replay</button></div>\n      <div class=\"n-bars\">\n        <div class=\"n-br\"><span>Build time</span><div class=\"n-tr\"><div class=\"n-fl\" style=\"width:90%\"></div></div><b>Metro</b></div>\n        <div class=\"n-br\"><span></span><div class=\"n-tr\"><div class=\"n-fl n-g\" style=\"width:18%\"></div></div><b>Bus</b></div>\n        <div class=\"n-br\"><span>Cost per km</span><div class=\"n-tr\"><div class=\"n-fl\" style=\"width:95%\"></div></div><b>Metro</b></div>\n        <div class=\"n-br\"><span></span><div class=\"n-tr\"><div class=\"n-fl n-g\" style=\"width:10%\"></div></div><b>Bus</b></div>\n        <div class=\"n-br\"><span>Riders per ₹</span><div class=\"n-tr\"><div class=\"n-fl\" style=\"width:35%\"></div></div><b>Metro</b></div>\n        <div class=\"n-br\"><span></span><div class=\"n-tr\"><div class=\"n-fl n-g\" style=\"width:85%\"></div></div><b>Bus</b></div>\n      </div>\n      <p class=\"n-cap\">Relative sizes only, to show the argument in EPW Nos 23 and 36. Use city data for real numbers.</p>\n    </div>"
+    },
+    {
+     "id": "g1-5",
+     "full": false,
+     "no": "GS1 · Topic 5",
+     "title": "Regionalism, identity and the North East",
+     "syllabus": "regionalism; diversity of India; communalism.",
+     "image": {
+      "src": "/media/notes/epw/gyaan-epw-05-north-east.webp",
+      "alt": "Misty hills and a winding road in the North East",
+      "caption": "Image: Adobe Firefly",
+      "w": 1200,
+      "h": 685
+     },
+     "html": "<div>\n      <ul class=\"n-pts\">\n        <li><b>Permanent Residential Certificate protests</b> in Arunachal over non-APST communities such as the Morans. <span class=\"n-cite\">(Nos 8, 19)</span></li>\n        <li><b>ST status politics in Assam:</b> six communities (Tai-Ahom, Moran, Matak, Chutia and others) seek ST status; existing STs object. <span class=\"n-cite\">(Nos 15, 42)</span></li>\n        <li><b>D-voters in Assam</b> live between citizen and non-citizen; Bengali Muslim labourers face racialised exploitation. <span class=\"n-cite\">(Nos 15, 18)</span></li>\n        <li><b>Language assertion</b> in Karnataka over Hindi–Kannada asymmetry; class basis of classical language status. <span class=\"n-cite\">(Nos 7, 41)</span></li>\n        <li><b>North East migrants</b> face slurs and precarious work in mainland cities. <span class=\"n-cite\">(Nos 31, 43)</span></li>\n      </ul>\n      <div class=\"n-kw\"><span>sons of the soil</span><span>Inner Line Permit</span><span>Sixth Schedule</span><span>linguistic reorganisation</span></div>\n      <div class=\"n-hook\"><b>Prelims hook</b>ILP: Arunachal, Nagaland, Mizoram, Manipur. Sixth Schedule: tribal areas of Assam, Meghalaya, Tripura, Mizoram.</div>\n    </div>\n    <div class=\"n-vis n-anim\"><div class=\"n-vis-t\">Which protection applies where?</div>\n      <p style=\"font-size:13px;font-weight:600;margin-bottom:6px\">Inner Line Permit</p>\n      <div class=\"n-chips\"><span class=\"n-v\">Arunachal Pradesh</span><span class=\"n-v\">Nagaland</span><span class=\"n-g\">Mizoram</span><span class=\"n-v\">Manipur</span></div>\n      <p style=\"font-size:13px;font-weight:600;margin:14px 0 6px\">Sixth Schedule areas</p>\n      <div class=\"n-chips\"><span>Assam</span><span>Meghalaya</span><span>Tripura</span><span class=\"n-g\">Mizoram</span></div>\n      <p class=\"n-cap\">Gold = Mizoram, the only state on both lists. A favourite Prelims trap.</p>\n    </div>"
+    },
+    {
+     "id": "g1-6",
+     "full": false,
+     "no": "GS1 · Topic 6",
+     "title": "History and culture",
+     "syllabus": "modern Indian history; art and culture.",
+     "image": null,
+     "html": "<div>\n      <ul class=\"n-pts\">\n        <li><b>Cambridge and Oxford Majlis</b> as anti-colonial student networks. <span class=\"n-cite\">(No 3)</span></li>\n        <li><b>Bengal famine 1943–44</b> and a parallel \"cloth famine\". <span class=\"n-cite\">(No 15)</span></li>\n        <li><b>Majur Mahajan</b> (Textile Labour Association, Ahmedabad) and Gandhian labour politics. <span class=\"n-cite\">(No 39)</span></li>\n        <li><b>Phoolwalon ki Sair</b>, a 19th-century Delhi festival revived in 1961 as a secular state tradition. <span class=\"n-cite\">(No 13)</span></li>\n        <li><b>Vidyapati</b> and Hindu–Muslim interaction in 15th-century Mithila; Allama Prabhu and Shaiva mysticism. <span class=\"n-cite\">(Nos 24, 32)</span></li>\n      </ul>\n      <div class=\"n-hook\"><b>Prelims hook</b>Obituaries in 2026: K N Panikkar, Sumit Sarkar, André Béteille, Kumar Shahani, Shereen Ratnagar.</div>\n    </div>\n    <div class=\"n-vis n-anim\"><div class=\"n-vis-t\">Events EPW revisited <button data-replay=\"\">Replay</button></div>\n      <div class=\"n-tl\"><div class=\"n-run\"></div>\n        <div class=\"n-te\"><b>1918</b><p>Ahmedabad mill strike; roots of the Majur Mahajan</p></div>\n        <div class=\"n-te n-key\"><b>1943</b><p>Bengal famine, with a cloth famine alongside</p></div>\n        <div class=\"n-te\"><b>1961</b><p>Phoolwalon ki Sair revived in Delhi</p></div>\n        <div class=\"n-te\"><b>1971</b><p>Bangladesh war</p></div>\n      </div>\n    </div>"
+    }
+   ]
+  },
+  {
+   "id": "gs2",
+   "title": "GS2 · Polity, governance, social justice, IR",
+   "intro": "The richest paper of the year. Four big stories: delimitation, the Sixteenth Finance Commission, the replacement of MGNREGA and the overhaul of higher education regulation. West Asia and US tariffs lead IR.",
+   "extras": [],
+   "topics": [
+    {
+     "id": "g2-1",
+     "full": false,
+     "no": "GS2 · Topic 1",
+     "title": "Delimitation and representation",
+     "syllabus": "Parliament and state legislatures; Representation of the People Act; federalism.",
+     "image": {
+      "src": "/media/notes/epw/gyaan-epw-06-delimitation.webp",
+      "alt": "An empty legislative chamber with rows of seats",
+      "caption": "Image: Adobe Firefly",
+      "w": 1200,
+      "h": 685
+     },
+     "html": "<div>\n      <ul class=\"n-pts\">\n        <li><b>The freeze:</b> seats per state frozen on the 1971 Census since 1976 (42nd Amendment), extended in 2001 (84th) until the first census after 2026.</li>\n        <li><b>Core dilemma:</b> equal value of each vote vs federal balance. Southern states that controlled population fear losing seats. <span class=\"n-cite\">(Nos 24, 29)</span></li>\n        <li><b>Middle paths:</b> keep the 543 seats and share only new seats by population, or share new seats by \"demographic performance\". <span class=\"n-cite\">(No 29)</span></li>\n        <li><b>SC/ST seats</b> are frozen too, so they no longer track current population. <span class=\"n-cite\">(No 23)</span></li>\n        <li><b>Gerrymandering</b> is a separate risk from unequal seat sizes. <span class=\"n-cite\">(No 24)</span></li>\n      </ul>\n      <div class=\"n-kw\"><span>malapportionment</span><span>one person, one vote, one value</span><span>federal asymmetry</span><span>demographic penalty</span></div>\n      <div class=\"n-hook\"><b>Prelims hook</b>Article 82 (readjustment after each census), Article 170 (state assemblies), Article 329 (delimitation orders cannot be questioned in court).</div>\n    </div>\n    <div class=\"n-vis n-anim\"><div class=\"n-vis-t\">Three ways to end the freeze <button data-replay=\"\">Replay</button></div>\n      <div class=\"n-flow\">\n        <div class=\"n-fs\"><i>A</i><div><b>Redistribute all 543 seats</b><small>Strict vote equality. Fast-growing states gain most.</small></div></div>\n        <div class=\"n-fs n-key\"><i>B</i><div><b>Keep 543, share only new seats</b><small>Existing seats stay. New seats follow population.</small></div></div>\n        <div class=\"n-fs\"><i>C</i><div><b>New seats reward demography</b><small>Existing seats stay. New seats follow a performance rule.</small></div></div>\n      </div>\n      <p class=\"n-cap\">B and C protect states that controlled population; A follows strict vote equality.</p>\n    </div>"
+    },
+    {
+     "id": "g2-2",
+     "full": false,
+     "no": "GS2 · Topic 2",
+     "title": "Sixteenth Finance Commission and fiscal federalism",
+     "syllabus": "federal structure; devolution of powers and finances to local levels.",
+     "image": {
+      "src": "/media/notes/epw/gyaan-epw-07-finance-commission.webp",
+      "alt": "Stacks of rupee coins beside a ledger",
+      "caption": "Image: Adobe Firefly",
+      "w": 1200,
+      "h": 685
+     },
+     "html": "<div>\n      <ul class=\"n-pts\">\n        <li><b>EPW No 19 carries seven papers on the 16th FC</b>; the overall view is that it limits states' fiscal room.</li>\n        <li><b>Contribution to GDP</b> added as a criterion, but a square-root transformation dilutes it. <span class=\"n-cite\">(No 19)</span></li>\n        <li><b>No post-devolution revenue deficit grants:</b> rich states may run surpluses while hill and North East states slip into deficit. <span class=\"n-cite\">(No 19)</span></li>\n        <li><b>Forest-cover transfers</b> grow in share but stay untied; panchayats risk becoming scheme \"delivery agents\". <span class=\"n-cite\">(No 19)</span></li>\n        <li><b>Related:</b> NITI Aayog's Fiscal Health Index may penalise welfare spending; states carry more social spending in Budget 2026–27. <span class=\"n-cite\">(Nos 12, 14, 42)</span></li>\n      </ul>\n      <div class=\"n-kw\"><span>vertical and horizontal devolution</span><span>divisible pool</span><span>cesses and surcharges</span><span>Article 275 grants</span></div>\n      <div class=\"n-hook\"><b>Prelims hook</b>Article 280. Award period 2026–27 to 2030–31. The 15th FC set vertical devolution at 41%. <span class=\"n-verify\">verify</span> the 16th FC share.</div>\n    </div>\n    <div class=\"n-vis n-anim\"><div class=\"n-vis-t\">How a tax rupee reaches a state <button data-replay=\"\">Replay</button></div>\n      <div class=\"n-flow\">\n        <div class=\"n-fs\"><i>1</i><div><b>Gross tax revenue</b><small>Everything the Union collects</small></div></div>\n        <div class=\"n-fs n-cut\"><i>−</i><div><b>Cesses and surcharges</b><small>Kept by the Centre, not shared</small></div></div>\n        <div class=\"n-fs\"><i>2</i><div><b>Divisible pool</b><small>The part that is shared</small></div></div>\n        <div class=\"n-fs\"><i>3</i><div><b>States' share</b><small>Vertical split set by the FC</small></div></div>\n        <div class=\"n-fs n-key\"><i>4</i><div><b>Each state</b><small>Horizontal formula: income distance, population, area, forest, GDP contribution</small></div></div>\n      </div>\n      <p class=\"n-cap\">A bigger cess means a smaller pool, so states can lose money at the same percentage share.</p>\n    </div>"
+    },
+    {
+     "id": "g2-3",
+     "full": false,
+     "no": "GS2 · Topic 3",
+     "title": "Employment guarantee: MGNREGA to the new Act",
+     "syllabus": "welfare schemes for vulnerable sections and their performance.",
+     "image": {
+      "src": "/media/notes/epw/gyaan-epw-08-employment-guarantee.webp",
+      "alt": "Shovels and iron pans beside a village pond being dug",
+      "caption": "Image: Adobe Firefly",
+      "w": 1200,
+      "h": 685
+     },
+     "html": "<div>\n      <ul class=\"n-pts\">\n        <li><b>The change:</b> the Viksit Bharat–Guarantee for Rozgar and Ajeevika Mission (Gramin) Act replaced MGNREGA in December 2025. <span class=\"n-cite\">(No 15)</span></li>\n        <li><b>Critique:</b> a demand-driven legal right becomes a centrally planned, capped programme, called \"repeal in lieu of repair\". <span class=\"n-cite\">(Nos 3, 15)</span></li>\n        <li><b>Counterpoint:</b> nearly 90% of farm households are net sellers of labour and gain from a guarantee. <span class=\"n-cite\">(No 39)</span></li>\n        <li><b>Related labour policy:</b> the Employment-Linked Incentive rewards headcount, not job quality; Labour Codes and the April 2026 Noida protest. <span class=\"n-cite\">(Nos 10, 31)</span></li>\n      </ul>\n      <div class=\"n-kw\"><span>demand-driven vs supply-driven</span><span>rights-based welfare</span><span>normative allocation</span><span>fiscal capping</span></div>\n      <div class=\"n-hook\"><b>Prelims hook</b>MGNREGA (2005) guaranteed 100 days of wage work per rural household a year. <span class=\"n-verify\">verify</span> the new Act's days in the gazette.</div>\n    </div>\n    <div class=\"n-vis\"><div class=\"n-vis-t\">Before and after</div>\n      <div class=\"n-switch\" role=\"group\" aria-label=\"Choose law\"><button aria-pressed=\"true\" data-law=\"old\">MGNREGA 2005</button><button aria-pressed=\"false\" data-law=\"new\">New Act 2025</button></div>\n      <div class=\"n-cmp\" id=\"cmp\">\n        <div><span class=\"n-k\">Trigger</span><span class=\"n-v\" data-old=\"A worker asks for work\" data-new=\"A central plan sets the work\">A worker asks for work</span></div>\n        <div><span class=\"n-k\">Budget</span><span class=\"n-v\" data-old=\"Grows with demand\" data-new=\"Fixed normative cap\">Grows with demand</span></div>\n        <div><span class=\"n-k\">Nature</span><span class=\"n-v\" data-old=\"Legal right, 100 days\" data-new=\"Planned flagship programme\">Legal right, 100 days</span></div>\n        <div><span class=\"n-k\">Decides</span><span class=\"n-v\" data-old=\"Worker and gram panchayat\" data-new=\"Centre's plan and allocation\">Worker and gram panchayat</span></div>\n      </div>\n      <p class=\"n-cap\">Toggle to compare. The core change is who triggers the work.</p>\n    </div>"
+    },
+    {
+     "id": "g2-4",
+     "full": false,
+     "no": "GS2 · Topic 4",
+     "title": "Higher education and school governance",
+     "syllabus": "issues relating to education and human resources.",
+     "image": null,
+     "html": "<div>\n      <ul class=\"n-pts\">\n        <li><b>Viksit Bharat Shiksha Adhishthan Bill, 2025:</b> one regulator, three councils (regulation, accreditation, standards), funding kept outside. Critics fear centralisation and commercialisation. <span class=\"n-cite\">(Nos 13, 34, 45)</span></li>\n        <li><b>UGC Equity Regulations 2026</b> and the backlash. <span class=\"n-cite\">(Nos 11, 16)</span></li>\n        <li><b>Entrance tests:</b> the NEET fiasco and the NTA; CUET rewards conformity; youth protests after leaks. <span class=\"n-cite\">(Nos 24, 34, 41)</span></li>\n        <li><b>Schools:</b> elite schools escape RTE inclusion; mergers hurt rural access; TET a weak proxy for quality. <span class=\"n-cite\">(Nos 4, 7, 36)</span></li>\n      </ul>\n      <div class=\"n-kw\"><span>regulatory capture</span><span>light but tight regulation</span><span>foundational literacy</span><span>25% RTE quota</span></div>\n      <div class=\"n-hook\"><b>Prelims hook</b>RTE Act 2009, Section 12(1)(c): 25% seats for disadvantaged children in private unaided schools. Article 21A.</div>\n    </div>\n    <div class=\"n-vis n-anim\"><div class=\"n-vis-t\">The proposed structure</div>\n      <div class=\"n-tree\">\n        <div class=\"n-root\">Viksit Bharat Shiksha Adhishthan<br><small style=\"font-weight:400;opacity:.85\">one apex body</small></div>\n        <div class=\"n-stem\"></div><div class=\"n-hl\"></div>\n        <div class=\"n-kids\"><div class=\"n-kid\"><span>Regulation</span></div><div class=\"n-kid\"><span>Accreditation</span></div><div class=\"n-kid\"><span>Standards</span></div></div>\n        <div class=\"n-out\">Funding stays outside</div>\n      </div>\n    </div>"
+    },
+    {
+     "id": "g2-5",
+     "full": false,
+     "no": "GS2 · Topic 5",
+     "title": "Judiciary, rights and criminal justice",
+     "syllabus": "structure and functioning of the judiciary; fundamental rights; statutory bodies.",
+     "image": {
+      "src": "/media/notes/epw/gyaan-epw-09-judiciary.webp",
+      "alt": "A gavel, law books and the scales of justice",
+      "caption": "Image: Adobe Firefly · symbolic (Indian courts do not use a gavel)",
+      "w": 1200,
+      "h": 685
+     },
+     "html": "<div>\n      <ul class=\"n-pts\">\n        <li><b>Judges:</b> flaws in impeachment exposed when Justice Yashwant Verma resigned mid-process; collegium; per curiam judgments. <span class=\"n-cite\">(Nos 18, 25, 38)</span></li>\n        <li><b>Bail and detention:</b> pre-trial detention as punishment; surveillance bail conditions; UAPA's \"perpetual accused\". <span class=\"n-cite\">(Nos 1, 6, 12, 22)</span></li>\n        <li><b>Police:</b> extrajudicial and custodial deaths; the colonial Police Act 1861. <span class=\"n-cite\">(Nos 4, 21, 30)</span></li>\n        <li><b>Rights:</b> Transgender Persons (Amendment) Act 2026; right to protest under Art 19(1)(a), (b); anti-conversion laws; Art 300A. <span class=\"n-cite\">(Nos 25, 26–27, 33, 40)</span></li>\n        <li><b>Election Commission:</b> CEC immunity under Section 16 may breach Article 14. <span class=\"n-cite\">(No 42)</span></li>\n      </ul>\n      <div class=\"n-kw\"><span>bail is the rule</span><span>due process</span><span>chilling effect</span><span>transformative constitutionalism</span></div>\n      <div class=\"n-hook\"><b>Prelims hook</b>Art 124(4) and the Judges (Inquiry) Act 1968. Art 300A has been a constitutional (not fundamental) right since the 44th Amendment.</div>\n    </div>\n    <div class=\"n-vis n-anim\"><div class=\"n-vis-t\">Removing a judge <button data-replay=\"\">Replay</button></div>\n      <div class=\"n-flow\">\n        <div class=\"n-fs\"><i>1</i><div><b>Motion</b><small>100 Lok Sabha or 50 Rajya Sabha MPs sign</small></div></div>\n        <div class=\"n-fs\"><i>2</i><div><b>Admission</b><small>Speaker or Chairman decides</small></div></div>\n        <div class=\"n-fs n-cut\"><i>3</i><div><b>Inquiry committee</b><small>SC judge, HC Chief Justice, jurist. 2026: the judge resigned here, so no finding</small></div></div>\n        <div class=\"n-fs\"><i>4</i><div><b>Special majority</b><small>Both Houses, same session</small></div></div>\n        <div class=\"n-fs n-key\"><i>5</i><div><b>President's order</b><small>No judge has ever been removed this way</small></div></div>\n      </div>\n    </div>"
+    },
+    {
+     "id": "g2-6",
+     "full": false,
+     "no": "GS2 · Topic 6",
+     "title": "Health and the social sector",
+     "syllabus": "social sector services relating to health; hunger and poverty.",
+     "image": null,
+     "html": "<div>\n      <ul class=\"n-pts\">\n        <li><b>Insurance:</b> coverage rose but the poorest are under-covered and schemes overlap. <span class=\"n-cite\">(No 23)</span></li>\n        <li><b>Costs:</b> healthcare costs soaring; drug prices too high. <span class=\"n-cite\">(Nos 34, 44)</span></li>\n        <li><b>Nutrition:</b> anaemia persists even among wealthier women; the Thali Index finds 40% of rural people cannot afford two thali meals a day. <span class=\"n-cite\">(Nos 20, 45)</span> <span class=\"n-verify\">verify</span></li>\n        <li><b>Data gaps</b> in CRS, SRS and NFHS. <span class=\"n-cite\">(No 39)</span></li>\n      </ul>\n      <div class=\"n-hook\"><b>Prelims hook</b>AB-PMJAY gives ₹5 lakh cover per family per year.</div>\n    </div>\n    <div class=\"n-vis n-anim\"><div class=\"n-vis-t\">Thali Index, rural India <button data-replay=\"\">Replay</button></div>\n      <svg viewBox=\"0 0 300 170\" role=\"img\" aria-label=\"Donut: 40 percent cannot afford two thalis a day\">\n        <circle cx=\"85\" cy=\"85\" r=\"60\" fill=\"none\" stroke=\"var(--surface)\" stroke-width=\"22\"></circle>\n        <circle class=\"n-draw\" style=\"--len:377\" cx=\"85\" cy=\"85\" r=\"60\" fill=\"none\" stroke=\"var(--bad)\" stroke-width=\"22\" stroke-dasharray=\"151 377\" transform=\"rotate(-90 85 85)\"></circle>\n        <text x=\"85\" y=\"92\" text-anchor=\"middle\" font-size=\"26\" font-weight=\"700\" style=\"font-family:var(--serif)\">40%</text>\n        <text x=\"170\" y=\"72\" font-size=\"13\" font-weight=\"600\">cannot afford</text>\n        <text x=\"170\" y=\"90\" font-size=\"13\" font-weight=\"600\">two thali meals</text>\n        <text x=\"170\" y=\"108\" font-size=\"11\" style=\"fill:var(--muted)\">a day (EPW No 20)</text>\n      </svg>\n    </div>"
+    },
+    {
+     "id": "g2-7",
+     "full": false,
+     "no": "GS2 · Topic 7",
+     "title": "International relations",
+     "syllabus": "India and its neighbourhood; groupings; effect of developed countries' policies on India.",
+     "image": {
+      "src": "/media/notes/epw/gyaan-epw-10-west-asia.webp",
+      "alt": "An oil tanker crossing a strait at sunset",
+      "caption": "Image: Adobe Firefly",
+      "w": 1200,
+      "h": 685
+     },
+     "html": "<div>\n      <ul class=\"n-pts\">\n        <li><b>West Asia war:</b> escalation from March, a US–Iran peace deal in June, a brittle peace after. India urged to rethink its strategy; LPG supply hit. <span class=\"n-cite\">(Nos 10–13, 25, 28, 30)</span></li>\n        <li><b>Weaponised finance:</b> tariffs, sanctions and payment-network control as coercion; India's options are alternative payment systems and currency deals. <span class=\"n-cite\">(Nos 7, 15, 23)</span></li>\n        <li><b>Trade:</b> India–EU FTA; WTO MC14 failed; Fisheries Subsidies Agreement in force, not ratified by India. <span class=\"n-cite\">(Nos 7, 23, 30)</span></li>\n        <li><b>Neighbourhood:</b> China's pull in South Asia, Nepal's new leadership, Bangladesh after its 2026 election, Sri Lanka's debt deal. <span class=\"n-cite\">(Nos 18, 21, 30, 38)</span></li>\n        <li><b>BRICS:</b> a successful summit and a BRICS+ clearing account at the NDB. <span class=\"n-cite\">(Nos 38, 44)</span></li>\n      </ul>\n      <div class=\"n-kw\"><span>strategic autonomy</span><span>multi-alignment</span><span>de-dollarisation</span><span>Neighbourhood First</span></div>\n      <div class=\"n-hook\"><b>Prelims hook</b>The WTO Ministerial Conference meets every two years. MC14 was held in Yaoundé, Cameroon. <span class=\"n-verify\">verify</span></div>\n    </div>\n    <div class=\"n-vis n-anim\"><div class=\"n-vis-t\">West Asia, 2026 <button data-replay=\"\">Replay</button></div>\n      <div class=\"n-tl\"><div class=\"n-run\"></div>\n        <div class=\"n-te\"><b>March</b><p>Strikes on Iran; war turns regional</p></div>\n        <div class=\"n-te\"><b>Late March</b><p>Oil, shipping and remittance costs rise</p></div>\n        <div class=\"n-te n-key\"><b>June</b><p>US–Iran peace deal</p></div>\n        <div class=\"n-te\"><b>July to October</b><p>Peace looks brittle; LPG supply strain in India</p></div>\n      </div>\n      <p class=\"n-cap\">Months follow EPW issue dates. Check exact event dates with MEA before quoting.</p>\n    </div>"
+    }
+   ]
+  },
+  {
+   "id": "gs3",
+   "title": "GS3 · Economy, agriculture, environment, S&T, security",
+   "intro": "A year of new statistics: GDP rebased to 2022–23, a new CPI and IIP, and a first Producer Price Index. Expect questions on what each measures and why it matters.",
+   "extras": [],
+   "topics": [
+    {
+     "id": "g3-1",
+     "full": false,
+     "no": "GS3 · Topic 1",
+     "title": "New statistical architecture",
+     "syllabus": "Indian economy; planning, mobilisation of resources, growth and development.",
+     "image": {
+      "src": "/media/notes/epw/gyaan-epw-11-new-statistics.webp",
+      "alt": "Printed economic charts, a pen and a calculator",
+      "caption": "Image: Adobe Firefly",
+      "w": 1200,
+      "h": 685
+     },
+     "html": "<div>\n      <ul class=\"n-pts\">\n        <li><b>GDP base year moved from 2011–12 to 2022–23</b>, changing the economy's measured structure. <span class=\"n-cite\">(Nos 10, 24)</span></li>\n        <li><b>New CPI:</b> questions on rural housing and on pricing items that became free. <span class=\"n-cite\">(No 20)</span></li>\n        <li><b>New IIP:</b> item weights unpublished; may understate output. <span class=\"n-cite\">(No 45)</span></li>\n        <li><b>Producer Price Index launched June 2026</b>, a break in price statistics. <span class=\"n-cite\">(No 44)</span></li>\n        <li><b>Consumption gap:</b> HCES and national accounts keep diverging. <span class=\"n-cite\">(Nos 3, 5)</span></li>\n      </ul>\n      <div class=\"n-kw\"><span>base-year revision</span><span>weighting diagram</span><span>deflator</span><span>PPI vs WPI</span></div>\n      <div class=\"n-hook\"><b>Prelims hook</b>NSO (MoSPI) compiles GDP, CPI and IIP. WPI is compiled by the Office of the Economic Adviser, DPIIT.</div>\n    </div>\n    <div class=\"n-vis n-anim\"><div class=\"n-vis-t\">Four yardsticks <button data-replay=\"\">Replay</button></div>\n      <div class=\"n-quad\">\n        <div><b>GDP</b>Base 2022–23. Size and growth of the economy.</div>\n        <div><b>CPI</b>New series. Retail prices households pay.</div>\n        <div><b>IIP</b>New series. Mining, manufacturing, power.</div>\n        <div style=\"background:var(--gold-tint)\"><b style=\"color:var(--gold-ink)\">PPI</b>June 2026. Prices producers receive.</div>\n      </div>\n      <p class=\"n-cap\">All changed in one year, so old and new series need a linking factor before comparison.</p>\n    </div>"
+    },
+    {
+     "id": "g3-2",
+     "full": false,
+     "no": "GS3 · Topic 2",
+     "title": "Poverty, inequality and consumption",
+     "syllabus": "inclusive growth; poverty.",
+     "image": null,
+     "html": "<div>\n      <ul class=\"n-pts\">\n        <li><b>Extreme poverty fell sharply:</b> 21.9% (2011–12) to 2.3% (2023–24) at the Tendulkar line, per one estimate. <span class=\"n-cite\">(No 10)</span> <span class=\"n-verify\">verify</span></li>\n        <li><b>But:</b> inequality fell unevenly; many of the old poor moved only to the 20th–40th deciles. <span class=\"n-cite\">(Nos 16, 33)</span></li>\n        <li><b>Other lenses:</b> Thali Index; mismatch between multidimensional and monetary poverty. <span class=\"n-cite\">(Nos 20, 37)</span></li>\n        <li><b>Concentration:</b> World Inequality Report 2026; land and corporate concentration. <span class=\"n-cite\">(Nos 2, 15, 18)</span></li>\n      </ul>\n      <div class=\"n-kw\"><span>Tendulkar vs Rangarajan line</span><span>MPI</span><span>Gini</span><span>consumption mobility</span></div>\n      <div class=\"n-hook\"><b>Prelims hook</b>HCES 2022–23 and 2023–24 used the Modified Mixed Reference Period (MMRP).</div>\n    </div>\n    <div class=\"n-vis n-anim\"><div class=\"n-vis-t\">Extreme poverty, Tendulkar line <button data-replay=\"\">Replay</button></div>\n      <div class=\"n-bars\">\n        <div class=\"n-br\"><span>2011–12</span><div class=\"n-tr\"><div class=\"n-fl\" style=\"width:100%\"></div></div><b>21.9%</b></div>\n        <div class=\"n-br\"><span>2023–24</span><div class=\"n-tr\"><div class=\"n-fl n-g\" style=\"width:10.5%\"></div></div><b>2.3%</b></div>\n      </div>\n      <p class=\"n-cap\">Bars drawn to scale (21.9% = full width). Figures from an EPW paper (No 10); confirm with the official HCES-based estimate.</p>\n    </div>"
+    },
+    {
+     "id": "g3-3",
+     "full": false,
+     "no": "GS3 · Topic 3",
+     "title": "Money, banking and inflation",
+     "syllabus": "mobilisation of resources; monetary policy.",
+     "image": {
+      "src": "/media/notes/epw/gyaan-epw-12-inflation.webp",
+      "alt": "Baskets of tomatoes, onions and potatoes at a market stall",
+      "caption": "Image: Adobe Firefly",
+      "w": 1200,
+      "h": 685
+     },
+     "html": "<div>\n      <ul class=\"n-pts\">\n        <li><b>Inflation targeting works:</b> average inflation fell from 7.4% before adoption to 4.6% after, with steadier expectations. <span class=\"n-cite\">(No 31)</span> <span class=\"n-verify\">verify</span></li>\n        <li><b>Dissent:</b> inflation was falling across emerging markets anyway. <span class=\"n-cite\">(No 3)</span></li>\n        <li><b>Rupee pressure</b> from capital outflows and oil prices. <span class=\"n-cite\">(Nos 20, 31)</span></li>\n        <li><b>Household stress:</b> net savings fell; moneylender rates of 50–100% in some states. <span class=\"n-cite\">(Nos 36, 43, 45)</span></li>\n        <li><b>Banking:</b> green credit only 1.09% of non-farm credit; UPI fees opposed; Unified Pension Scheme vs NPS. <span class=\"n-cite\">(Nos 31, 32, 43)</span></li>\n      </ul>\n      <div class=\"n-kw\"><span>flexible inflation targeting</span><span>monetary transmission</span><span>MPC</span><span>financial repression</span></div>\n      <div class=\"n-hook\"><b>Prelims hook</b>RBI Act Section 45ZA sets the target (4% ± 2%). The MPC has six members, three from the RBI.</div>\n    </div>\n    <div class=\"n-vis n-anim\"><div class=\"n-vis-t\">Before and after targeting <button data-replay=\"\">Replay</button></div>\n      <div class=\"n-bignums\">\n        <div><div class=\"n-bn\" data-num=\"7.4\">7.4%</div><div class=\"n-bn-cap\">average before</div></div>\n        <div style=\"font-size:30px;color:var(--muted)\">→</div>\n        <div><div class=\"n-bn n-gold\" data-num=\"4.6\">4.6%</div><div class=\"n-bn-cap\">average after</div></div>\n      </div>\n      <div class=\"n-band\">\n        <div class=\"n-trk\"></div><div class=\"n-ok\"></div><div class=\"n-tg\"></div><div class=\"n-needle\" id=\"needle\" style=\"left:46%\"></div>\n        <span class=\"n-lb n-t\" style=\"left:40%\">target 4%</span>\n        <span class=\"n-lb\" style=\"left:20%\">2%</span><span class=\"n-lb\" style=\"left:60%\">6%</span>\n        <span class=\"n-lb\" style=\"left:3%\">0%</span><span class=\"n-lb\" style=\"left:96%\">10%</span>\n      </div>\n      <p class=\"n-cap\">The needle moves from 7.4% to 4.6%, back inside the 2–6% band.</p>\n    </div>"
+    },
+    {
+     "id": "g3-4",
+     "full": false,
+     "no": "GS3 · Topic 4",
+     "title": "Budget, fiscal policy and tax",
+     "syllabus": "government budgeting.",
+     "image": null,
+     "html": "<div>\n      <ul class=\"n-pts\">\n        <li><b>Budget 2026–27 special issue:</b> consolidation amid crisis, a shift to manufacturing and exports, falling welfare commitment, eroding fiscal federalism. <span class=\"n-cite\">(No 14)</span></li>\n        <li><b>Agriculture budget</b> moves from subsidy to investment; gender budget reframed. <span class=\"n-cite\">(Nos 14, 41)</span></li>\n        <li><b>GST rate cuts</b> affect states very differently. <span class=\"n-cite\">(No 11)</span></li>\n        <li><b>Implicit carbon prices</b> are highest on petroleum, lowest on coal; firms face about $22 per tonne of CO₂. <span class=\"n-cite\">(No 44)</span></li>\n      </ul>\n      <div class=\"n-hook\"><b>Prelims hook</b>FRBM Act 2003. GST Council under Article 279A.</div>\n    </div>\n    <div class=\"n-vis n-anim\"><div class=\"n-vis-t\">Implicit carbon price by fuel <button data-replay=\"\">Replay</button></div>\n      <div class=\"n-bars\">\n        <div class=\"n-br\"><span>Petroleum</span><div class=\"n-tr\"><div class=\"n-fl\" style=\"width:92%\"></div></div><b>High</b></div>\n        <div class=\"n-br\"><span>Gas</span><div class=\"n-tr\"><div class=\"n-fl\" style=\"width:50%\"></div></div><b>Mid</b></div>\n        <div class=\"n-br\"><span>Coal</span><div class=\"n-tr\"><div class=\"n-fl n-g\" style=\"width:14%\"></div></div><b>Low</b></div>\n      </div>\n      <p class=\"n-cap\">Ranking from EPW No 44; bar lengths show order, not exact values.</p>\n    </div>"
+    },
+    {
+     "id": "g3-5",
+     "full": false,
+     "no": "GS3 · Topic 5",
+     "title": "Industry, trade and value chains",
+     "syllabus": "industrial policy; effects of liberalisation; infrastructure.",
+     "image": null,
+     "html": "<div>\n      <ul class=\"n-pts\">\n        <li><b>Industrial transformation:</b> dual structure, regional divergence, a few star firms. <span class=\"n-cite\">(No 16)</span></li>\n        <li><b>Global value chains:</b> FTAs barely drove participation; GVC plants hire more women but more contract labour. <span class=\"n-cite\">(No 40)</span></li>\n        <li><b>Exports:</b> services overtook merchandise; textiles hit by US tariffs; pharma must move from volume to value. <span class=\"n-cite\">(Nos 15, 22, 44)</span></li>\n        <li><b>State exports</b> track FDI, logistics and industrial ecosystems. <span class=\"n-cite\">(No 25)</span></li>\n        <li><b>Missions:</b> India Semiconductor Mission 2.0; GIs to grow from 697 to 10,000. <span class=\"n-cite\">(Nos 29, 40)</span></li>\n      </ul>\n      <div class=\"n-kw\"><span>premature deindustrialisation</span><span>jobless growth</span><span>GVC backward participation</span><span>China+1</span></div>\n      <div class=\"n-hook\"><b>Prelims hook</b>GI Act 1999. Darjeeling tea was India's first GI (2004).</div>\n    </div>\n    <div class=\"n-vis n-anim\"><div class=\"n-vis-t\">Trade as a weapon <button data-replay=\"\">Replay</button></div>\n      <div class=\"n-flow\">\n        <div class=\"n-fs\"><i>1</i><div><b>Tariffs</b><small>US tariffs of 2025 hit Indian textiles</small></div></div>\n        <div class=\"n-fs\"><i>2</i><div><b>Secondary sanctions</b><small>Pressure on trading partners</small></div></div>\n        <div class=\"n-fs\"><i>3</i><div><b>Payment networks</b><small>Control over how money moves</small></div></div>\n        <div class=\"n-fs n-key\"><i>✓</i><div><b>India's options</b><small>Diversify markets, alternative payment rails, rupee trade</small></div></div>\n      </div>\n    </div>"
+    },
+    {
+     "id": "g3-6",
+     "full": false,
+     "no": "GS3 · Topic 6",
+     "title": "Agriculture",
+     "syllabus": "major crops; farm subsidies; food processing; land reforms.",
+     "image": {
+      "src": "/media/notes/epw/gyaan-epw-13-rice-wheat-water.webp",
+      "alt": "A tubewell pumping water into a channel beside a wheat field",
+      "caption": "Image: Adobe Firefly",
+      "w": 1200,
+      "h": 685
+     },
+     "html": "<div>\n      <ul class=\"n-pts\">\n        <li><b>Cotton:</b> falling yield and area, rising imports; a cotton productivity mission. <span class=\"n-cite\">(Nos 9, 24)</span></li>\n        <li><b>Millets:</b> the International Year was mostly rhetoric; farmers stick to rice and wheat for steadier returns. <span class=\"n-cite\">(Nos 29, 42)</span></li>\n        <li><b>FPOs</b> raise efficiency; women-centric FPOs help women more. <span class=\"n-cite\">(Nos 2, 10)</span></li>\n        <li><b>Groundwater in Punjab:</b> large farmers earn more despite low water productivity; small farmers lose. <span class=\"n-cite\">(No 25)</span></li>\n        <li><b>TOP crops</b> (tomato, onion, potato) prices move against each other. <span class=\"n-cite\">(No 42)</span></li>\n      </ul>\n      <div class=\"n-hook\"><b>Prelims hook</b>Kisan Credit Card started in 1998. Operation Greens covers TOP crops.</div>\n    </div>\n    <div class=\"n-vis\"><div class=\"n-vis-t\">The rice–wheat water trap</div>\n      <div class=\"n-loop\">\n        <div class=\"n-ring\"></div>\n        <div class=\"n-nd n-hot\" style=\"left:50%;top:12%\"><b>Assured returns</b>steady prices</div>\n        <div class=\"n-nd\" style=\"left:84%;top:50%\"><b>More paddy</b>millets skipped</div>\n        <div class=\"n-nd\" style=\"left:50%;top:88%\"><b>Water table falls</b>Punjab aquifers</div>\n        <div class=\"n-nd\" style=\"left:16%;top:50%\"><b>Small farmers lose</b>pumping costs</div>\n      </div>\n      <p class=\"n-cap\">Way out: make millets pay as reliably as rice, through procurement and markets.</p>\n    </div>"
+    },
+    {
+     "id": "g3-7",
+     "full": false,
+     "no": "GS3 · Topic 7",
+     "title": "Environment and disaster management",
+     "syllabus": "conservation; pollution; EIA; disaster management.",
+     "image": {
+      "src": "/media/notes/epw/gyaan-epw-14-heat.webp",
+      "alt": "A lone dry tree on cracked earth under a hot sun",
+      "caption": "Image: Adobe Firefly",
+      "w": 1200,
+      "h": 685
+     },
+     "html": "<div>\n      <ul class=\"n-pts\">\n        <li><b>Heat stress</b> on rural workers and ASHAs; air pollution as a structural crisis. <span class=\"n-cite\">(Nos 3, 10, 21, 29)</span></li>\n        <li><b>Project flashpoints:</b> Ken–Betwa link, Great Nicobar, Upper Indravati displacement, uranium mining in Meghalaya. <span class=\"n-cite\">(Nos 2, 11, 22, 45)</span></li>\n        <li><b>Mangroves</b> are key carbon sinks, but changing area makes stocks hard to measure. <span class=\"n-cite\">(No 23)</span></li>\n        <li><b>Solar PV waste</b> has no framework despite the 500 GW target for 2030. <span class=\"n-cite\">(No 44)</span></li>\n        <li><b>Disaster Management (Amendment) Act 2025</b> moves from relief to anticipation. IMO carbon levy on shipping. <span class=\"n-cite\">(No 25)</span></li>\n      </ul>\n      <div class=\"n-kw\"><span>just transition</span><span>polluter pays</span><span>eco-sensitive zones</span><span>anticipatory action</span></div>\n      <div class=\"n-hook\"><b>Prelims hook</b>India's net zero year is 2070 (COP26, Glasgow).</div>\n    </div>\n    <div class=\"n-vis n-anim\"><div class=\"n-vis-t\">The disaster cycle, old vs new <button data-replay=\"\">Replay</button></div>\n      <svg viewBox=\"0 0 300 210\" role=\"img\" aria-label=\"Disaster cycle with four stages\">\n        <circle class=\"n-draw\" style=\"--len:440\" cx=\"150\" cy=\"105\" r=\"70\" fill=\"none\" stroke=\"var(--violet)\" stroke-width=\"5\" stroke-dasharray=\"440\"></circle>\n        <rect x=\"104\" y=\"14\" width=\"92\" height=\"30\" rx=\"10\" fill=\"var(--gold)\"></rect><text x=\"150\" y=\"34\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"700\" style=\"fill:#2A0E5C\">Prepare</text>\n        <rect x=\"214\" y=\"90\" width=\"80\" height=\"30\" rx=\"10\" fill=\"var(--surface)\" stroke=\"var(--line)\"></rect><text x=\"254\" y=\"110\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"600\">Respond</text>\n        <rect x=\"104\" y=\"166\" width=\"92\" height=\"30\" rx=\"10\" fill=\"var(--surface)\" stroke=\"var(--line)\"></rect><text x=\"150\" y=\"186\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"600\">Recover</text>\n        <rect x=\"6\" y=\"90\" width=\"80\" height=\"30\" rx=\"10\" fill=\"var(--gold)\"></rect><text x=\"46\" y=\"110\" text-anchor=\"middle\" font-size=\"12\" font-weight=\"700\" style=\"fill:#2A0E5C\">Mitigate</text>\n        <text x=\"150\" y=\"102\" text-anchor=\"middle\" font-size=\"11\" style=\"fill:var(--muted)\">2025 Act shifts</text>\n        <text x=\"150\" y=\"117\" text-anchor=\"middle\" font-size=\"11\" style=\"fill:var(--muted)\">weight to gold stages</text>\n      </svg>\n    </div>"
+    },
+    {
+     "id": "g3-8",
+     "full": false,
+     "no": "GS3 · Topic 8",
+     "title": "Science, technology and AI",
+     "syllabus": "awareness in IT, computers, robotics; indigenisation of technology.",
+     "image": {
+      "src": "/media/notes/epw/gyaan-epw-15-ai-tech.webp",
+      "alt": "A data centre corridor lit in violet",
+      "caption": "Image: Adobe Firefly",
+      "w": 1200,
+      "h": 685
+     },
+     "html": "<div>\n      <ul class=\"n-pts\">\n        <li><b>Political economy of AI:</b> who captures the gains; the case for India's own frontier AI. <span class=\"n-cite\">(Nos 32, 36, 41)</span></li>\n        <li><b>AI and work:</b> may widen wage gaps; productivity gains held back by labour effects. <span class=\"n-cite\">(Nos 9, 20)</span></li>\n        <li><b>Digital public infrastructure</b> needs a governance reset; Aadhaar authentication errors exclude welfare users. <span class=\"n-cite\">(Nos 17, 29)</span></li>\n        <li><b>DPI gives AI in banking a head start</b> in India. <span class=\"n-cite\">(No 31)</span></li>\n        <li><b>R&amp;D spending</b> must catch up. <span class=\"n-cite\">(No 32)</span></li>\n      </ul>\n    </div>\n    <div class=\"n-vis n-anim\"><div class=\"n-vis-t\">AI policy choices <button data-replay=\"\">Replay</button></div>\n      <div class=\"n-quad\">\n        <div><b>Open models, public compute</b>Widest access; needs public investment.</div>\n        <div><b>Closed models, public compute</b>State-led champions.</div>\n        <div><b>Open models, private compute</b>Start-up led; risk of concentration in cloud.</div>\n        <div><b>Closed models, private compute</b>Big Tech capture; least sovereignty.</div>\n      </div>\n      <p class=\"n-cap\">Use this 2x2 to structure a 250-word answer on AI sovereignty.</p>\n    </div>"
+    },
+    {
+     "id": "g3-9",
+     "full": false,
+     "no": "GS3 · Topic 9",
+     "title": "Internal security",
+     "syllabus": "development and extremism; border-area security; role of media.",
+     "image": {
+      "src": "/media/notes/epw/gyaan-epw-16-internal-security.webp",
+      "alt": "A watchtower on a snowy Himalayan border road",
+      "caption": "Image: Adobe Firefly",
+      "w": 1200,
+      "h": 685
+     },
+     "html": "<div>\n      <ul class=\"n-pts\">\n        <li><b>Kashmiris rejected the Pahalgam attack</b> (April 2025), undercutting militancy; the Pir Panjal belt is under-served. <span class=\"n-cite\">(Nos 24, 33)</span></li>\n        <li><b>Manipur's ethnic conflict renewed.</b> <span class=\"n-cite\">(No 18)</span></li>\n        <li><b>Special laws:</b> Maharashtra Special Public Security Act 2024, UAPA, FCRA Amendment Bill 2026. <span class=\"n-cite\">(Nos 4, 6, 41)</span></li>\n        <li><b>Protest policing</b> through pre-emptive surveillance in Delhi. <span class=\"n-cite\">(No 42)</span></li>\n      </ul>\n    </div>\n    <div class=\"n-vis\"><div class=\"n-vis-t\">Security vs liberty</div>\n      <div class=\"n-chips\"><span class=\"n-v\">UAPA</span><span class=\"n-v\">Maharashtra SPSA 2024</span><span class=\"n-v\">FCRA Amendment 2026</span><span class=\"n-g\">Art 19 rights</span><span class=\"n-g\">Due process</span><span class=\"n-g\">Judicial review</span></div>\n      <p class=\"n-cap\">Violet = state powers; gold = checks. A good answer names both and the balancing test.</p>\n    </div>"
+    }
+   ]
+  },
+  {
+   "id": "gs4",
+   "title": "GS4 · Ethics angles and essay themes",
+   "intro": "EPW is not an ethics journal, but many 2026 pieces turn on a value conflict that fits a case study or essay frame.",
+   "extras": [],
+   "topics": [
+    {
+     "id": "g4-1",
+     "full": false,
+     "no": "GS4 · Case practice",
+     "title": "The 70-hour week",
+     "syllabus": "work culture; quality of service delivery; compassion; ethical dilemmas in organisations. Theme from EPW Nos 6, 25, 33.",
+     "image": {
+      "src": "/media/notes/epw/gyaan-epw-17-gs4-ethics.webp",
+      "alt": "An office desk late at night with stacked files and a clock",
+      "caption": "Image: Adobe Firefly",
+      "w": 1200,
+      "h": 685
+     },
+     "html": "<div class=\"n-case\">\n      <div class=\"n-cs\"><b>Situation</b>You lead a team. Leadership wants 70-hour weeks to meet a deadline. Two staff are near burnout.</div>\n      <div class=\"n-cs\"><b>Stakeholders</b>Employees, their families, the organisation, the public it serves.</div>\n      <div class=\"n-cs\"><b>Values in conflict</b>Duty and results vs compassion, dignity and health.</div>\n    </div>\n    <div class=\"n-vis\"><div class=\"n-vis-t\">What would you do?</div>\n      <div class=\"n-opts\" id=\"caseOpts\">\n        <button class=\"n-opt\" data-ok=\"0\">Comply fully and push the team</button>\n        <button class=\"n-opt\" data-ok=\"0\">Refuse the order outright</button>\n        <button class=\"n-opt\" data-ok=\"1\">Re-plan the scope, share the load, protect rest, and tell leadership the real cost with data</button>\n      </div>\n      <div class=\"n-reveal\" id=\"caseReveal\" hidden=\"\"><b>Best course:</b> option 3 balances duty with care. It meets the goal where possible, keeps staff healthy, and gives leadership honest information to decide.</div>\n    </div>"
+    },
+    {
+     "id": "g4-2",
+     "full": true,
+     "no": "GS4 · Theme bank",
+     "title": "Ten value conflicts from the year",
+     "syllabus": "",
+     "image": null,
+     "html": "<div class=\"n-tbl\" tabindex=\"0\" role=\"region\" aria-label=\"GS4 themes table, scrolls sideways\"><table>\n      <thead><tr><th>Theme</th><th>Value conflict</th><th>Use it for</th><th>EPW</th></tr></thead>\n      <tbody>\n        <tr><td>Booth-level officers falling ill in roll revision</td><td>Efficiency vs duty of care</td><td>Case: a DM under deadline</td><td>6</td></tr>\n        <tr><td>Custodial deaths and \"few bad apples\"</td><td>Individual vs institutional accountability</td><td>Probity in governance</td><td>4, 30</td></tr>\n        <tr><td>Student suicides and coaching pressure</td><td>Merit vs compassion</td><td>Case; essay on education</td><td>8, 39</td></tr>\n        <tr><td>Organ donation below 1 per million</td><td>Altruism vs incentives</td><td>Public health ethics</td><td>1</td></tr>\n        <tr><td>Informed consent in genetic research</td><td>Autonomy vs research benefit</td><td>Medical ethics</td><td>3</td></tr>\n        <tr><td>AI in warfare</td><td>Military advantage vs humanitarian law</td><td>Ethics of technology</td><td>1</td></tr>\n        <tr><td>Writing with generative AI</td><td>Convenience vs human judgment</td><td>Essay on technology</td><td>44</td></tr>\n        <tr><td>Thinkers and personal conduct</td><td>Public intellect vs integrity</td><td>Integrity of thinkers</td><td>16</td></tr>\n        <tr><td>Political funding reform</td><td>Transparency vs donor privacy</td><td>Probity; GS2</td><td>20, 33</td></tr>\n        <tr><td>Performance pay in the Pay Commission</td><td>Accountability vs job security</td><td>Civil service work culture</td><td>33</td></tr>\n      </tbody></table></div>"
+    },
+    {
+     "id": "g4-3",
+     "full": true,
+     "no": "Essay",
+     "title": "Essay themes the year supports",
+     "syllabus": "",
+     "image": {
+      "src": "/media/notes/epw/gyaan-epw-18-essay.webp",
+      "alt": "An open notebook and fountain pen by a rainy window",
+      "caption": "Image: Adobe Firefly",
+      "w": 1200,
+      "h": 685
+     },
+     "html": "<div class=\"n-essay\">\n      <div><q>Growth of what?</q><small>Employment-centred development · No 1</small></div>\n      <div><q>The city belongs to those who build it</q><small>Migrant housing · No 6</small></div>\n      <div><q>Counting is a political act</q><small>Census and caste census · Nos 25, 36</small></div>\n      <div><q>Waiting as a way of life for India's youth</q><small>Exams and jobs · No 41</small></div>\n      <div><q>Climate and AI: twin tests of our century</q><small>No 45</small></div>\n    </div>"
+    }
+   ]
+  }
+ ],
+ "prelims": {
+  "title": "Prelims flip cards",
+  "intro": "Tap a card to flip it. Filter by paper. Each fact should be checked against the official source before it becomes a Gyaan question."
+ },
+ "test": {
+  "title": "Self-test",
+  "intro": "Twelve original questions built from these notes. Pick an answer to see the explanation."
+ },
+ "source": "Gyaan Labs · Padho · Samjho · Selection pao. Notes written in original words from EPW Vol 61 (2026) contents and summaries; EPW is cited as a research source and its text is not reproduced. Items marked verify should be checked against the latest official data before you quote them.",
+ "facts": [
+  {
+   "name": "G RAM G Act (Gramin)",
+   "kind": "Act, Dec 2025",
+   "fact": "Replaced MGNREGA; centrally planned, capped funding",
+   "paper": "GS2",
+   "issue": "15"
+  },
+  {
+   "name": "Viksit Bharat Shiksha Adhishthan Bill",
+   "kind": "Bill, 2025",
+   "fact": "One higher education regulator with three councils",
+   "paper": "GS2",
+   "issue": "13, 34, 45"
+  },
+  {
+   "name": "UGC Equity Regulations",
+   "kind": "Regulation, 2026",
+   "fact": "Anti-discrimination rules in universities",
+   "paper": "GS2",
+   "issue": "11"
+  },
+  {
+   "name": "Transgender Persons (Amendment) Act",
+   "kind": "Act, 2026",
+   "fact": "Amends the 2019 Act",
+   "paper": "GS2",
+   "issue": "33"
+  },
+  {
+   "name": "Disaster Management (Amendment) Act",
+   "kind": "Act, 2025",
+   "fact": "Shift to anticipatory, science-based governance",
+   "paper": "GS3",
+   "issue": "25"
+  },
+  {
+   "name": "FCRA Amendment Bill",
+   "kind": "Bill, 2026",
+   "fact": "Assets vest with the state on non-renewal",
+   "paper": "GS3",
+   "issue": "41"
+  },
+  {
+   "name": "Karnataka Platform-based Gig Workers Act",
+   "kind": "State Act, 2025",
+   "fact": "Welfare board funded by a fee on platforms",
+   "paper": "GS2",
+   "issue": "23"
+  },
+  {
+   "name": "Maharashtra Special Public Security Act",
+   "kind": "State Act, 2024",
+   "fact": "Power to declare organisations unlawful",
+   "paper": "GS3",
+   "issue": "4"
+  },
+  {
+   "name": "Sixteenth Finance Commission",
+   "kind": "Body, Art 280",
+   "fact": "Award 2026–31; adds GDP contribution criterion",
+   "paper": "GS2",
+   "issue": "19"
+  },
+  {
+   "name": "Census 2027",
+   "kind": "Survey",
+   "fact": "First full caste enumeration since 1931",
+   "paper": "GS1",
+   "issue": "36"
+  },
+  {
+   "name": "Producer Price Index",
+   "kind": "Index, June 2026",
+   "fact": "New; separate from WPI",
+   "paper": "GS3",
+   "issue": "44"
+  },
+  {
+   "name": "GDP base year",
+   "kind": "Statistics",
+   "fact": "Moved to 2022–23 from 2011–12",
+   "paper": "GS3",
+   "issue": "24"
+  },
+  {
+   "name": "India Semiconductor Mission 2.0",
+   "kind": "Scheme",
+   "fact": "Second phase of ISM",
+   "paper": "GS3",
+   "issue": "29"
+  },
+  {
+   "name": "Employment-Linked Incentive",
+   "kind": "Scheme",
+   "fact": "Subsidy to firms per new job",
+   "paper": "GS3",
+   "issue": "10"
+  },
+  {
+   "name": "Jal Jeevan Mission",
+   "kind": "Scheme",
+   "fact": "Rural tap coverage claimed to rise from 17% (2019) to about 77%",
+   "paper": "GS2",
+   "issue": "7"
+  },
+  {
+   "name": "Atal Pension Yojana",
+   "kind": "Scheme",
+   "fact": "Auto-enrolment criticised",
+   "paper": "GS2",
+   "issue": "7"
+  },
+  {
+   "name": "PM Ujjwala Yojana",
+   "kind": "Scheme",
+   "fact": "Low sustained LPG use in the North East",
+   "paper": "GS3",
+   "issue": "38"
+  },
+  {
+   "name": "Unified Pension Scheme",
+   "kind": "Scheme",
+   "fact": "Assured pension alternative to NPS",
+   "paper": "GS3",
+   "issue": "43"
+  },
+  {
+   "name": "One District One Product",
+   "kind": "Scheme",
+   "fact": "Benefits concentrated in urban districts",
+   "paper": "GS3",
+   "issue": "37"
+  },
+  {
+   "name": "Aspirational Districts Programme",
+   "kind": "Scheme",
+   "fact": "Effect on disparities in Jharkhand studied",
+   "paper": "GS2",
+   "issue": "10"
+  },
+  {
+   "name": "e-Shram",
+   "kind": "Portal",
+   "fact": "National registry of unorganised workers",
+   "paper": "GS2",
+   "issue": "2"
+  },
+  {
+   "name": "WTO Fisheries Subsidies Agreement",
+   "kind": "Treaty",
+   "fact": "In force; India yet to ratify",
+   "paper": "GS3",
+   "issue": "30"
+  },
+  {
+   "name": "WTO MC14",
+   "kind": "Conference",
+   "fact": "Ended without a work programme",
+   "paper": "GS2",
+   "issue": "23"
+  },
+  {
+   "name": "IMO global carbon levy",
+   "kind": "Proposal",
+   "fact": "First global levy on shipping emissions",
+   "paper": "GS3",
+   "issue": "25"
+  },
+  {
+   "name": "World Inequality Report 2026",
+   "kind": "Report",
+   "fact": "By the World Inequality Lab",
+   "paper": "GS3",
+   "issue": "2"
+  },
+  {
+   "name": "World Investment Report 2026",
+   "kind": "Report",
+   "fact": "By UNCTAD",
+   "paper": "GS3",
+   "issue": "28"
+  },
+  {
+   "name": "Ken–Betwa Link",
+   "kind": "Project",
+   "fact": "First river-interlinking project (MP–UP)",
+   "paper": "GS3",
+   "issue": "2"
+  },
+  {
+   "name": "Great Nicobar Project",
+   "kind": "Project",
+   "fact": "Port, airport and township; ecological concerns",
+   "paper": "GS3",
+   "issue": "22"
+  },
+  {
+   "name": "Thiruparankundram",
+   "kind": "Place",
+   "fact": "Hill shrine dispute near Madurai, Tamil Nadu",
+   "paper": "GS1",
+   "issue": "17"
+  },
+  {
+   "name": "Upper Indravati",
+   "kind": "Place",
+   "fact": "Hydro project in Odisha; displacement",
+   "paper": "GS3",
+   "issue": "11"
+  },
+  {
+   "name": "Uju and Rangkang",
+   "kind": "Practice",
+   "fact": "Forest care practices of the Anal Naga, Manipur",
+   "paper": "GS1",
+   "issue": "5"
+  },
+  {
+   "name": "Phoolwalon ki Sair",
+   "kind": "Festival",
+   "fact": "Delhi festival revived in 1961",
+   "paper": "GS1",
+   "issue": "13"
+  },
+  {
+   "name": "Article 329",
+   "kind": "Constitution",
+   "fact": "Courts cannot question delimitation orders",
+   "paper": "GS2",
+   "issue": "29"
+  },
+  {
+   "name": "Section 45ZA, RBI Act",
+   "kind": "Law",
+   "fact": "Sets the inflation target, 4% ± 2%",
+   "paper": "GS3",
+   "issue": "31"
+  },
+  {
+   "name": "74th Amendment",
+   "kind": "Constitution",
+   "fact": "12th Schedule, 18 municipal functions",
+   "paper": "GS1",
+   "issue": "6"
+  },
+  {
+   "name": "GI Act 1999",
+   "kind": "Law",
+   "fact": "First GI: Darjeeling tea; plan to reach 10,000 GIs",
+   "paper": "GS3",
+   "issue": "40"
+  }
+ ],
+ "quiz": [
+  {
+   "q": "Which Article says delimitation orders cannot be questioned in court?",
+   "options": [
+    "Article 82",
+    "Article 170",
+    "Article 329",
+    "Article 280"
+   ],
+   "answer": 2,
+   "why": "Article 329 bars courts from questioning delimitation. Article 82 covers readjustment after each census."
+  },
+  {
+   "q": "The freeze on Lok Sabha seats per state is based on which census?",
+   "options": [
+    "1951",
+    "1971",
+    "2001",
+    "2011"
+   ],
+   "answer": 1,
+   "why": "The 42nd Amendment (1976) froze seats on the 1971 Census; the 84th (2001) extended it."
+  },
+  {
+   "q": "Who compiles the Wholesale Price Index?",
+   "options": [
+    "NSO, MoSPI",
+    "RBI",
+    "Office of the Economic Adviser, DPIIT",
+    "NITI Aayog"
+   ],
+   "answer": 2,
+   "why": "WPI is compiled by the Office of the Economic Adviser in DPIIT. NSO compiles GDP, CPI and IIP."
+  },
+  {
+   "q": "The inflation target under Section 45ZA of the RBI Act is:",
+   "options": [
+    "2% ± 1%",
+    "4% ± 2%",
+    "5% ± 1%",
+    "6% ± 2%"
+   ],
+   "answer": 1,
+   "why": "The target is 4% CPI inflation with a band of 2% to 6%."
+  },
+  {
+   "q": "Which state is covered by both the Inner Line Permit and the Sixth Schedule?",
+   "options": [
+    "Nagaland",
+    "Meghalaya",
+    "Mizoram",
+    "Tripura"
+   ],
+   "answer": 2,
+   "why": "Mizoram has ILP and Sixth Schedule areas. Nagaland has ILP only; Meghalaya and Tripura have Sixth Schedule areas only."
+  },
+  {
+   "q": "What did the GDP base-year revision of 2026 do?",
+   "options": [
+    "Moved base to 2017–18",
+    "Moved base to 2022–23",
+    "Kept 2011–12",
+    "Moved base to 2020–21"
+   ],
+   "answer": 1,
+   "why": "The base year moved from 2011–12 to 2022–23."
+  },
+  {
+   "q": "Under MGNREGA (2005), how many days of work were guaranteed per rural household per year?",
+   "options": [
+    "50",
+    "100",
+    "150",
+    "200"
+   ],
+   "answer": 1,
+   "why": "MGNREGA guaranteed 100 days. The 2025 Act replaced the demand-driven design with planned, capped funding."
+  },
+  {
+   "q": "The 12th Schedule of the Constitution lists:",
+   "options": [
+    "Panchayat functions",
+    "Municipal functions",
+    "Official languages",
+    "Anti-defection rules"
+   ],
+   "answer": 1,
+   "why": "The 74th Amendment (1992) added the 12th Schedule with 18 municipal functions. Panchayats are in the 11th."
+  },
+  {
+   "q": "Which body runs the Longitudinal Ageing Study in India (LASI)?",
+   "options": [
+    "NSO",
+    "ICMR",
+    "IIPS Mumbai",
+    "Registrar General"
+   ],
+   "answer": 2,
+   "why": "IIPS Mumbai runs LASI, and also NFHS."
+  },
+  {
+   "q": "Which statement about cesses and surcharges is correct?",
+   "options": [
+    "They are shared with states",
+    "They form part of the divisible pool",
+    "They are kept by the Centre",
+    "They need state approval"
+   ],
+   "answer": 2,
+   "why": "Cesses and surcharges stay with the Centre, so a rise shrinks the divisible pool shared with states."
+  },
+  {
+   "q": "India's first Geographical Indication was:",
+   "options": [
+    "Mysore silk",
+    "Darjeeling tea",
+    "Basmati rice",
+    "Kanchipuram silk"
+   ],
+   "answer": 1,
+   "why": "Darjeeling tea got India's first GI in 2004 under the GI Act 1999."
+  },
+  {
+   "q": "Article 300A protects:",
+   "options": [
+    "Right to education",
+    "Right to property as a constitutional right",
+    "Right to protest",
+    "Right to privacy"
+   ],
+   "answer": 1,
+   "why": "Since the 44th Amendment, property is a constitutional (not fundamental) right under Article 300A."
+  }
+ ]
+}

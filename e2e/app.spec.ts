@@ -2,7 +2,7 @@ import { expect, test } from "@playwright/test";
 import AxeBuilder from "@axe-core/playwright";
 import { prepare, settle } from "./helpers";
 
-const PAGES = ["/", "/syllabus", "/practice", "/mock", "/affairs", "/saved", "/about", "/login", "/privacy"];
+const PAGES = ["/", "/syllabus", "/practice", "/mock", "/affairs", "/saved", "/about", "/login", "/privacy", "/notes", "/notes/gs", "/notes/gs/polity", "/notes/gs/geography", "/notes/epw", "/notes/science"];
 
 test.describe("every page", () => {
   for (const path of PAGES) {
@@ -15,8 +15,9 @@ test.describe("every page", () => {
       await settle(page);
       const axe = await new AxeBuilder({ page }).withTags(["wcag2a", "wcag2aa", "wcag21aa"]).exclude("#orb").analyze();
       expect(axe.violations.map((v) => `${v.id}: ${v.nodes.map((n) => n.target.join(" ")).slice(0, 3).join(" | ")}`)).toEqual([]);
-      const overflow = await page.evaluate(() => document.documentElement.scrollWidth - window.innerWidth);
-      expect(overflow).toBeLessThanOrEqual(0);
+      /* Compare with the device width: a phone browser widens its layout viewport to fit content that overflows */
+      const width = await page.evaluate(() => document.documentElement.scrollWidth);
+      expect(width).toBeLessThanOrEqual(page.viewportSize()!.width);
       expect(errors).toEqual([]);
     });
   }

@@ -1,0 +1,368 @@
+{
+ "subjects": [
+  {
+   "slug": "polity",
+   "name": "Polity",
+   "title": "Indian Polity",
+   "count": 16
+  },
+  {
+   "slug": "ancient",
+   "name": "Ancient & Medieval History",
+   "title": "Ancient & Medieval History",
+   "count": 10
+  },
+  {
+   "slug": "modern",
+   "name": "Modern History",
+   "title": "Modern History",
+   "count": 9
+  },
+  {
+   "slug": "culture",
+   "name": "Art & Culture",
+   "title": "Art & Culture",
+   "count": 7
+  },
+  {
+   "slug": "geography",
+   "name": "Geography",
+   "title": "Geography",
+   "count": 8
+  },
+  {
+   "slug": "economy",
+   "name": "Economy",
+   "title": "Indian Economy",
+   "count": 9
+  },
+  {
+   "slug": "environment",
+   "name": "Environment",
+   "title": "Environment & Ecology",
+   "count": 8
+  },
+  {
+   "slug": "scitech",
+   "name": "Science & Tech",
+   "title": "Science & Technology",
+   "count": 6
+  },
+  {
+   "slug": "ir",
+   "name": "International Relations",
+   "title": "International Relations",
+   "count": 2
+  }
+ ],
+ "topics": {
+  "Making of the Constitution": {
+   "s": "polity",
+   "id": "p1"
+  },
+  "Salient features and Preamble": {
+   "s": "polity",
+   "id": "p2"
+  },
+  "Citizenship": {
+   "s": "polity",
+   "id": "p3"
+  },
+  "Fundamental Rights and Duties": {
+   "s": "polity",
+   "id": "p4"
+  },
+  "DPSP": {
+   "s": "polity",
+   "id": "p5"
+  },
+  "Amendment and basic structure": {
+   "s": "polity",
+   "id": "p6"
+  },
+  "Emergency provisions": {
+   "s": "polity",
+   "id": "p7"
+  },
+  "President and Vice-President": {
+   "s": "polity",
+   "id": "p8"
+  },
+  "Prime Minister and Council of Ministers": {
+   "s": "polity",
+   "id": "p9"
+  },
+  "Parliament": {
+   "s": "polity",
+   "id": "p10"
+  },
+  "Judiciary": {
+   "s": "polity",
+   "id": "p11"
+  },
+  "State government": {
+   "s": "polity",
+   "id": "p12"
+  },
+  "Local government": {
+   "s": "polity",
+   "id": "p13"
+  },
+  "Anti-defection law": {
+   "s": "polity",
+   "id": "p14"
+  },
+  "Constitutional and statutory bodies": {
+   "s": "polity",
+   "id": "p15"
+  },
+  "Schedules, funds and governance": {
+   "s": "polity",
+   "id": "p16"
+  },
+  "Sources of ancient history": {
+   "s": "ancient",
+   "id": "a1"
+  },
+  "Harappan civilisation": {
+   "s": "ancient",
+   "id": "a2"
+  },
+  "Vedic period": {
+   "s": "ancient",
+   "id": "a3"
+  },
+  "Mauryan age": {
+   "s": "ancient",
+   "id": "a4"
+  },
+  "Gupta age": {
+   "s": "ancient",
+   "id": "a5"
+  },
+  "Post-Gupta and southern dynasties": {
+   "s": "ancient",
+   "id": "a6"
+  },
+  "Delhi Sultanate": {
+   "s": "ancient",
+   "id": "a7"
+  },
+  "Vijayanagara and regional kingdoms": {
+   "s": "ancient",
+   "id": "a8"
+  },
+  "Bhakti and Sufi movements": {
+   "s": "ancient",
+   "id": "a9"
+  },
+  "Mughal period": {
+   "s": "ancient",
+   "id": "a10"
+  },
+  "Advent of Europeans and British expansion": {
+   "s": "modern",
+   "id": "m1"
+  },
+  "Peasant, tribal and socio-religious movements": {
+   "s": "modern",
+   "id": "m2"
+  },
+  "National movement 1885 to 1918": {
+   "s": "modern",
+   "id": "m3"
+  },
+  "National movement 1918 to 1929": {
+   "s": "modern",
+   "id": "m4"
+  },
+  "National movement 1930 to 1947": {
+   "s": "modern",
+   "id": "m5"
+  },
+  "Governors-General and Viceroys": {
+   "s": "modern",
+   "id": "m6"
+  },
+  "Constitutional and administrative development": {
+   "s": "modern",
+   "id": "m7"
+  },
+  "Economic impact of British rule": {
+   "s": "modern",
+   "id": "m8"
+  },
+  "Education, press and personalities": {
+   "s": "modern",
+   "id": "m9"
+  },
+  "Architecture and sculpture": {
+   "s": "culture",
+   "id": "c1"
+  },
+  "Temple architecture": {
+   "s": "culture",
+   "id": "c2"
+  },
+  "Painting": {
+   "s": "culture",
+   "id": "c3"
+  },
+  "Music, dance and martial arts": {
+   "s": "culture",
+   "id": "c4"
+  },
+  "Literature and culture": {
+   "s": "culture",
+   "id": "c5"
+  },
+  "Buddhism and Jainism": {
+   "s": "culture",
+   "id": "c6"
+  },
+  "Science in ancient India": {
+   "s": "culture",
+   "id": "c7"
+  },
+  "Solar system and Earth": {
+   "s": "geography",
+   "id": "g1"
+  },
+  "Geomorphology": {
+   "s": "geography",
+   "id": "g2"
+  },
+  "Climatology": {
+   "s": "geography",
+   "id": "g3"
+  },
+  "Oceanography": {
+   "s": "geography",
+   "id": "g4"
+  },
+  "Human and economic geography": {
+   "s": "geography",
+   "id": "g5"
+  },
+  "Indian geography": {
+   "s": "geography",
+   "id": "g6"
+  },
+  "Maps: India": {
+   "s": "geography",
+   "id": "g7"
+  },
+  "Maps: World": {
+   "s": "geography",
+   "id": "g8"
+  },
+  "Growth, planning and reforms": {
+   "s": "economy",
+   "id": "e1"
+  },
+  "Agriculture": {
+   "s": "economy",
+   "id": "e2"
+  },
+  "Industry": {
+   "s": "economy",
+   "id": "e3"
+  },
+  "Inflation": {
+   "s": "economy",
+   "id": "e4"
+  },
+  "Money and banking": {
+   "s": "economy",
+   "id": "e5"
+  },
+  "Taxation and public finance": {
+   "s": "economy",
+   "id": "e6"
+  },
+  "External sector": {
+   "s": "economy",
+   "id": "e7"
+  },
+  "Securities market": {
+   "s": "economy",
+   "id": "e8"
+  },
+  "Human development, indices and concepts": {
+   "s": "economy",
+   "id": "e9"
+  },
+  "Ecology and ecosystems": {
+   "s": "environment",
+   "id": "v1"
+  },
+  "Biodiversity": {
+   "s": "environment",
+   "id": "v2"
+  },
+  "Agriculture and environment": {
+   "s": "environment",
+   "id": "v3"
+  },
+  "Pollution": {
+   "s": "environment",
+   "id": "v4"
+  },
+  "Climate change": {
+   "s": "environment",
+   "id": "v5"
+  },
+  "Conventions, laws and organisations": {
+   "s": "environment",
+   "id": "v6"
+  },
+  "Protected areas": {
+   "s": "environment",
+   "id": "v7"
+  },
+  "Species": {
+   "s": "environment",
+   "id": "v8"
+  },
+  "Biotechnology": {
+   "s": "scitech",
+   "id": "t1"
+  },
+  "Health and diseases": {
+   "s": "scitech",
+   "id": "t2"
+  },
+  "ICT and emerging tech": {
+   "s": "scitech",
+   "id": "t3"
+  },
+  "Space technology": {
+   "s": "scitech",
+   "id": "t4"
+  },
+  "Defence and nuclear technology": {
+   "s": "scitech",
+   "id": "t5"
+  },
+  "Everyday science": {
+   "s": "scitech",
+   "id": "t6"
+  },
+  "Groupings and institutions": {
+   "s": "ir",
+   "id": "i1"
+  },
+  "Current affairs and bilateral ties": {
+   "s": "ir",
+   "id": "i2"
+  }
+ },
+ "ssc": {
+  "Ancient and medieval history": "/notes/gs/ancient",
+  "Modern India and freedom struggle": "/notes/gs/modern",
+  "Indian Polity": "/notes/gs/polity",
+  "Geography": "/notes/gs/geography",
+  "General Science": "/notes/gs/scitech",
+  "Static GK": "/notes/gs/culture"
+ }
+}
