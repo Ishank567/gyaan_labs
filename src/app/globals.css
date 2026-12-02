@@ -193,7 +193,7 @@ a.btn{color:var(--ink)} a.btn.primary{color:var(--on-accent)} a.btn.tonal{color:
 .tasks .li{min-height:64px}
 .tasks a{min-height:64px}
 .task-dot{width:26px;height:26px;border-radius:50%;border:2px solid var(--line);display:grid;place-items:center;flex:none;color:transparent}
-.task-dot.done{background:var(--good);border-color:var(--good);color:#fff}
+.task-dot.done{background:var(--ink);border-color:var(--ink);color:var(--surface)}
 details.fold summary{list-style:none;display:flex;align-items:center;gap:8px;cursor:pointer;min-height:var(--tap);border-radius:10px}
 details.fold summary::-webkit-details-marker{display:none}
 details.fold summary .li-chev{margin-left:auto;transition:transform .25s var(--ease)}
@@ -300,7 +300,7 @@ details.subj summary h3{font-size:16px;margin-right:auto}
 .timer.low{color:var(--bad)}
 .omr{display:grid;grid-template-columns:repeat(auto-fill,minmax(48px,1fr));gap:8px;margin-top:12px}
 .omr button{aspect-ratio:1;min-height:var(--tap);border-radius:50%;border:1.5px solid var(--line);background:var(--surface);font-family:var(--f-mono);font-size:12px;font-weight:600;max-width:100%;color:var(--ink)}
-.omr button.ans{background:var(--good);border-color:var(--good);color:#fff}
+.omr button.ans{background:var(--ink);border-color:var(--ink);color:var(--surface)}
 .omr button.mark{border-color:var(--warn);box-shadow:inset 0 0 0 2px var(--warn)}
 .omr button.cur{outline:2px solid var(--ink);outline-offset:2px}
 .legend{display:flex;flex-wrap:wrap;gap:10px;font-size:12px;color:var(--muted);margin-top:12px}
@@ -535,3 +535,22 @@ body[data-cont] .site-foot{padding-bottom:calc(var(--s5) + var(--dock-h) + 76px 
 .hb-bar i.acc{background:var(--gold)}
 .bars span{background:var(--ink)}
 .chip.bad{background:var(--surface-2);border-color:var(--line);color:var(--ink)}
+
+/* ---------- v2.1 review fixes ---------- */
+/* Units and % next to dot-matrix numbers: UI font, small, tight. */
+.dot-num small,.score-big small,.cu-suf{font-family:var(--f-body);font-size:.4em;font-weight:600;color:var(--muted);margin-left:2px;letter-spacing:0}
+.widget .w-num small{margin-left:2px}
+/* Big score lines: no stray paragraph margins, unit on the baseline in the UI font. */
+p.score-big{margin:8px 0 0;display:flex;align-items:baseline;gap:8px}
+.score-big .st-unit{font-family:var(--f-body);font-weight:500;letter-spacing:0}
+/* Verse card: plain surface, no warm wash. */
+.verse{background:var(--surface)}
+/* Past attempts list: score on the right in dot-matrix. */
+.attempts .at-pct{font-size:22px;margin-left:auto;padding-left:8px;color:var(--ink)}
+.attempts .li-t{min-width:0}
+/* Stat tiles use the same dot-matrix numerals as the rest of the app. */
+.card.stat b{font-family:var(--f-dot);font-weight:800;letter-spacing:.02em}
+/* Analysis attempt picker: wraps instead of pushing the card off-screen. */
+#an-pick{max-width:100%;min-width:0;flex:1 1 220px;text-overflow:ellipsis}
+.card.row:has(#an-pick){flex-wrap:wrap;overflow:hidden}
+.card.row:has(#an-pick) .res-pills{margin-left:0!important;flex-wrap:wrap}

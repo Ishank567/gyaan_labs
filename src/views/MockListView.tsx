@@ -1,5 +1,6 @@
 "use client";
 import Link from "next/link";
+import { Icon } from "@/components/Icons";
 import { useProgress } from "@/lib/progress/provider";
 import type { Exam, Mock } from "@/lib/content/types";
 
@@ -21,7 +22,7 @@ export function MockListView({ exam, mocks }: { exam: Exam; mocks: Mock[] }) {
             <div className="card mock lift" key={m.id}>
               <div className="row">
                 <h2 className="h3 info">{m.name}</h2>
-                {best ? <span className="pill good">Best {best.pct}%</span> : <span className="pill hot">New</span>}
+                {best ? <span className="pill">Best {best.pct}%</span> : <span className="pill hot">New</span>}
               </div>
               <div className="mock-stats">
                 <div><b className="dot-num">{m.questionIds.length}</b><span>Questions</span></div>
@@ -39,22 +40,17 @@ export function MockListView({ exam, mocks }: { exam: Exam; mocks: Mock[] }) {
       {hist.length > 0 && (
         <div className="card">
           <p className="eyebrow">Past attempts</p>
-          <div className="tablewrap">
-            <table className="pattern">
-              <thead><tr><th scope="col">Test</th><th scope="col">Date</th><th scope="col">Score</th><th scope="col">Accuracy</th><th scope="col"><span className="sr">Analysis</span></th></tr></thead>
-              <tbody>
-                {hist.slice().reverse().map((h) => (
-                  <tr key={h.id}>
-                    <td>{h.name}</td>
-                    <td>{new Date(h.at).toLocaleDateString("en-IN", { day: "numeric", month: "short" })}</td>
-                    <td>{h.score.toFixed(2)} / {h.max}</td>
-                    <td>{h.accuracy}%</td>
-                    <td><Link className="linkbtn" href={`/analysis?a=${encodeURIComponent(h.id)}`} aria-label={`Analyse ${h.name}`}>Analyse</Link></td>
-                  </tr>
-                ))}
-              </tbody>
-            </table>
-          </div>
+          <ul className="list attempts">
+            {hist.slice().reverse().map((h) => (
+              <li key={h.id}>
+                <Link href={`/analysis?a=${encodeURIComponent(h.id)}`} aria-label={`Analyse ${h.name}: ${h.score.toFixed(2)} out of ${h.max}`}>
+                  <span className="li-t">{h.name}<small>{new Date(h.at).toLocaleDateString("en-IN", { day: "numeric", month: "short" })} · {h.score.toFixed(2)} / {h.max} · {h.accuracy}% accuracy</small></span>
+                  <span className="dot-num at-pct" aria-hidden="true">{h.pct}<small>%</small></span>
+                  <Icon name="chevron" size={18} className="li-chev" />
+                </Link>
+              </li>
+            ))}
+          </ul>
         </div>
       )}
     </>

@@ -26,14 +26,14 @@
 
 /* Daily quiz */
 .st-week{display:flex;gap:var(--s2);list-style:none;margin:var(--s3) 0 0;padding:0}
-.st-week li{width:32px;height:32px;border-radius:50%;display:grid;place-items:center;font-size:var(--t-xs);font-weight:600;border:1px solid var(--line);color:var(--muted)}
-.st-week li.on{background:var(--good);border-color:var(--good);color:var(--surface)}
+.st-week li{width:36px;height:36px;border-radius:50%;display:grid;place-items:center;font-size:var(--t-xs);font-weight:600;border:1px solid var(--line);color:var(--muted)}
+.st-week li.on{background:var(--ink);border-color:var(--ink);color:var(--surface)}
 .st-remind-row{display:flex;gap:var(--s3);align-items:center;justify-content:space-between}
 .st-remind-row p{margin:var(--s1) 0 0;font-size:var(--t-sm)}
 .st-switch{flex:none;width:56px;height:var(--tap);border:0;background:none;padding:0;display:grid;place-items:center}
 .st-switch span{position:relative;width:52px;height:30px;border-radius:99px;background:var(--line);transition:background .2s}
 .st-switch span::after{content:"";position:absolute;top:3px;left:3px;width:24px;height:24px;border-radius:50%;background:var(--surface);box-shadow:0 1px 3px rgb(0 0 0/.3);transition:transform .2s}
-.st-switch[aria-checked="true"] span{background:var(--good)}
+.st-switch[aria-checked="true"] span{background:var(--ink)}
 .st-switch[aria-checked="true"] span::after{transform:translateX(22px)}
 @media (prefers-reduced-motion:reduce){.st-switch span,.st-switch span::after{transition:none}}
 .st-time{display:flex;align-items:center;gap:var(--s3);margin-top:var(--s3);font-size:var(--t-sm)}
