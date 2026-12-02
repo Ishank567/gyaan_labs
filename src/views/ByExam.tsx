@@ -9,8 +9,11 @@ import { MockListView } from "./MockListView";
 import { TestView } from "./TestView";
 import { AffairsView } from "./AffairsView";
 import { SavedView } from "./SavedView";
+import { DailyView } from "./DailyView";
+import { ReviseView } from "./ReviseView";
+import { AnalysisView } from "./AnalysisView";
 
-export type ViewName = "home" | "syllabus" | "practice" | "mock" | "test" | "affairs" | "saved";
+export type ViewName = "home" | "syllabus" | "practice" | "mock" | "test" | "affairs" | "saved" | "daily" | "revise" | "analysis";
 
 /**
  * Used by the static Android build: every exam's content ships with the page and the
@@ -29,7 +32,7 @@ export function ByExam({ view, data, mockId }: { view: ViewName; data: Record<Ex
     case "mock":
       return <MockListView key={exam} exam={c.exam} mocks={c.mocks} />;
     case "test": {
-      if (mockId === "drill") return <TestView key={`drill-${exam}`} exam={c.exam} mock={null} drill questions={c.questions} />;
+      if (mockId === "drill") return <DrillFromUrl c={c} />;
       const owner = (Object.values(data) as ExamContent[]).find((x) => x.mocks.some((m) => m.id === mockId)) ?? c;
       const mock = owner.mocks.find((m) => m.id === mockId) ?? null;
       return <TestView key={mockId} exam={owner.exam} mock={mock} questions={owner.questions} />;
@@ -38,6 +41,12 @@ export function ByExam({ view, data, mockId }: { view: ViewName; data: Record<Ex
       return <AffairsView key={exam} affairs={c.affairs} />;
     case "saved":
       return <SavedView key={exam} exam={c.exam} questions={c.questions} />;
+    case "daily":
+      return <DailyView key={exam} exam={c.exam} questions={c.questions} />;
+    case "revise":
+      return <ReviseView key={exam} exam={c.exam} questions={c.questions} />;
+    case "analysis":
+      return <AnalysisFromUrl c={c} />;
   }
 }
 
@@ -48,4 +57,14 @@ function PracticeFromUrl({ c }: { c: ExamContent }) {
   const subject = s && c.exam.subjects.includes(s) ? s : null;
   const topic = t && c.questions.some((q) => q.topic === t) ? t : null;
   return <PracticeView key={`${c.exam.id}-${subject}-${topic}`} exam={c.exam} questions={c.questions} initial={{ subject, topic }} />;
+}
+
+function DrillFromUrl({ c }: { c: ExamContent }) {
+  const from = useSearchParams().get("from");
+  return <TestView key={`drill-${c.exam.id}-${from}`} exam={c.exam} mock={null} drill drillFrom={from} questions={c.questions} />;
+}
+
+function AnalysisFromUrl({ c }: { c: ExamContent }) {
+  const a = useSearchParams().get("a");
+  return <AnalysisView key={`${c.exam.id}-${a}`} exam={c.exam} questions={c.questions} initial={a} />;
 }

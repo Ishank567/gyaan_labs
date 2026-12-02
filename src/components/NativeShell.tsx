@@ -23,7 +23,13 @@ export function NativeShell() {
         if (canGoBack && location.pathname !== "/") router.back();
         else App.exitApp();
       });
-      off = () => h.remove();
+      // Tapping a daily-quiz reminder opens the quiz.
+      const { LocalNotifications } = await import("@capacitor/local-notifications");
+      const n = await LocalNotifications.addListener("localNotificationActionPerformed", (a) => {
+        const href = a.notification.extra?.href;
+        if (typeof href === "string" && href.startsWith("/")) router.push(href);
+      });
+      off = () => { h.remove(); n.remove(); };
     })();
     return () => off?.();
   }, [router]);

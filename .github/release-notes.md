@@ -1,6 +1,6 @@
 ## Gyaan Labs for Android
 
-Padho · Samjho · Selection pao. SSC CGL and UPSC Prelims preparation that works fully offline: syllabus tracker, study notes (UPSC GS for all nine subjects, EPW current affairs 2026, science and tech 2026, with animated diagrams and 3D models), practice questions with solutions, timed mock tests with negative marking, current affairs, and saved questions. Progress is stored on the phone.
+Padho · Samjho · Selection pao. SSC CGL and UPSC Prelims preparation that works fully offline: daily 10-question quiz with a streak and an optional reminder, spaced revision of every question you get wrong, mock tests with negative marking and a full analysis (time per question, accuracy by subject, silly mistakes versus concept gaps, retry wrong only), search across questions, notes, syllabus and current affairs, study notes for UPSC GS, EPW 2026 and science and tech with animated diagrams and 3D models, and saved questions. Progress is stored on the phone.
 
 ### Install
 
@@ -10,4 +10,8 @@ Padho · Samjho · Selection pao. SSC CGL and UPSC Prelims preparation that work
 
 Requires Android 7.0 or newer.
 
-This is a test build signed with a development key, not a Play Store release. When a newer test build comes out, uninstall this one first. Uninstalling clears progress saved on the phone.
+### Updating
+
+From version 1.4.0 the app is signed with a permanent Gyaan Labs key, so each new version installs over the previous one and keeps your progress.
+
+Coming from version 1.3.0 or older? Those test builds used a temporary key, so uninstall the old app once before installing this one. Uninstalling clears progress saved on the phone (progress in a signed-in account is kept).

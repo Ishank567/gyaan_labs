@@ -43,6 +43,9 @@ export function Header() {
             </span>
           </Link>
           <div className="top-actions">
+            <Link className="avatar-btn search-btn" href="/search" aria-label="Search" aria-current={active("/search") ? "page" : undefined}>
+              <svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round"><circle cx="11" cy="11" r="7" /><path d="m20 20-3.5-3.5" /></svg>
+            </Link>
             <div className="exam-switch" role="group" aria-label="Choose exam" aria-busy={pending}>
               <button type="button" aria-pressed={exam === "ssc"} onClick={() => choose("ssc")}>
                 SSC CGL

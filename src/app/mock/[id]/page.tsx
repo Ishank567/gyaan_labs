@@ -6,9 +6,9 @@ import { TestView } from "@/views/TestView";
 
 export const metadata: Metadata = { title: "Test", robots: { index: false } };
 
-export default async function Page({ params }: { params: Promise<{ id: string }> }) {
-  const [{ id }, c] = await Promise.all([params, currentExam().then(getExamContent)]);
-  if (id === "drill") return <TestView exam={c.exam} mock={null} drill questions={c.questions} />;
+export default async function Page({ params, searchParams }: { params: Promise<{ id: string }>; searchParams: Promise<{ from?: string }> }) {
+  const [{ id }, sp, c] = await Promise.all([params, searchParams, currentExam().then(getExamContent)]);
+  if (id === "drill") return <TestView key={sp.from ?? "drill"} exam={c.exam} mock={null} drill drillFrom={sp.from ?? null} questions={c.questions} />;
   const mock = c.mocks.find((m) => m.id === id);
   if (!mock) notFound();
   const ids = new Set(mock.questionIds);

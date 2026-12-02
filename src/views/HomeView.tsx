@@ -7,6 +7,7 @@ import { Hero3D } from "@/components/hero3d/Hero3D";
 import { CountUp } from "@/components/CountUp";
 import { Spark } from "@/components/Charts";
 import { EmptyState } from "@/components/Art";
+import { TodayCards } from "@/components/study/TodayCards";
 
 export function HomeView({ exam, syllabus, questions }: { exam: Exam; syllabus: SyllabusTopic[]; questions: QRef[] }) {
   const { progress, ready, user } = useProgress();
@@ -30,6 +31,7 @@ export function HomeView({ exam, syllabus, questions }: { exam: Exam; syllabus: 
           <p>Study one topic, practise it, then take a short mock. {user ? "Your progress syncs to your account." : "Your progress is saved on this device."}</p>
         </div>
       </section>
+      <TodayCards exam={exam.id} questionIds={questions.map((q) => q.id)} />
       <div className="grid3" key={ready ? "r" : "l"}>
         <div className="card stat">
           <b>

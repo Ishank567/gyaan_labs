@@ -2,7 +2,7 @@ import { expect, test } from "@playwright/test";
 import AxeBuilder from "@axe-core/playwright";
 import { prepare, settle } from "./helpers";
 
-const PAGES = ["/", "/syllabus", "/practice", "/mock", "/affairs", "/saved", "/about", "/login", "/privacy", "/notes", "/notes/gs", "/notes/gs/polity", "/notes/gs/geography", "/notes/epw", "/notes/science"];
+const PAGES = ["/", "/syllabus", "/practice", "/mock", "/affairs", "/saved", "/about", "/login", "/privacy", "/notes", "/notes/gs", "/notes/gs/polity", "/notes/gs/geography", "/notes/epw", "/notes/science", "/daily", "/revise", "/analysis", "/search", "/search?q=rights"];
 
 test.describe("every page", () => {
   for (const path of PAGES) {
@@ -96,4 +96,57 @@ test("SEO basics", async ({ request }) => {
   expect(sitemap).toContain("/syllabus");
   const manifest = await (await request.get("/manifest.webmanifest")).json();
   expect(manifest.icons.some((i: { purpose?: string }) => i.purpose === "maskable")).toBe(true);
+});
+
+test("daily quiz: ten questions, then the streak and missed questions go to revision", async ({ page }) => {
+  await prepare(page);
+  await page.goto("/daily");
+  await page.getByRole("button", { name: "Start today's quiz" }).click();
+  for (let i = 0; i < 10; i++) {
+    await expect(page.getByRole("heading", { name: `Question ${i + 1} of 10` })).toBeVisible();
+    // Always pick option A: some will be wrong, which is what revision needs.
+    await page.getByRole("button", { name: /^Option A:/ }).first().click();
+    await page.getByRole("button", { name: i < 9 ? "Next question" : "See result" }).click();
+  }
+  await expect(page.getByText("Done for today")).toBeVisible();
+  const missed = await page.locator(".st-results .no").count();
+  await page.getByRole("link", { name: "Back to today" }).click();
+  await expect(page.getByText(/Done today: \d+\/10/)).toBeVisible();
+  await expect(page.getByText("1-day streak")).toBeVisible();
+  // Missed questions are due tomorrow, not today.
+  await page.goto("/revise");
+  await expect(page.getByText("Nothing due today")).toBeVisible();
+  if (missed) await expect(page.locator(".stat b").nth(1)).toHaveText(String(missed));
+});
+
+test("mock: result shows the analysis, tags a mistake and retries wrong answers only", async ({ page }) => {
+  await prepare(page);
+  await page.goto("/mock/ssc-m2");
+  await page.getByRole("button", { name: "Start test" }).click();
+  for (let i = 0; i < 8; i++) {
+    await page.locator("#hall-q + .opts .opt").first().click();
+    if (i < 7) await page.getByRole("button", { name: "Save & next" }).click();
+  }
+  await page.getByRole("button", { name: "Submit test" }).click();
+  await page.getByRole("button", { name: "Yes, submit" }).click();
+  await expect(page.getByRole("heading", { name: "Analysis" })).toBeVisible();
+  await expect(page.getByRole("list", { name: "Seconds spent on each question" })).toBeVisible();
+  const retry = page.getByRole("button", { name: /Retry wrong only/ });
+  if (await retry.count()) {
+    await page.getByRole("button", { name: "Silly mistake" }).first().click();
+    await expect(page.getByText(/1 silly/)).toBeVisible();
+    await retry.click();
+    await expect(page.getByRole("heading", { name: /wrong only/ })).toBeVisible();
+  }
+  await page.goto("/analysis");
+  await expect(page.getByRole("combobox", { name: "Attempt" })).toBeVisible();
+});
+
+test("search finds notes and questions", async ({ page }) => {
+  await prepare(page);
+  await page.goto("/search");
+  await page.getByRole("searchbox", { name: "Search" }).fill("fundamental rights");
+  await expect(page.locator(".st-hits li").first()).toBeVisible();
+  await page.getByRole("button", { name: /^Notes \(\d+\)/ }).click();
+  await expect(page.locator(".st-hits .pill").first()).toHaveText("Notes");
 });
