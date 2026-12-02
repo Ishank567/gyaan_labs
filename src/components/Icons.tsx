@@ -76,6 +76,18 @@ const P: Record<string, ReactNode> = {
       <path d="M20 4v4.5h-4.5" />
     </>
   ),
+  search: (
+    <>
+      <circle cx="11" cy="11" r="6.5" />
+      <path d="m20 20-4.2-4.2" />
+    </>
+  ),
+  quiz: (
+    <>
+      <rect x="4" y="3.5" width="16" height="17" rx="3.5" />
+      <path d="M9.5 9.5a2.5 2.5 0 1 1 3.4 2.3c-.6.3-.9.8-.9 1.4v.3M12 16.6v.2" />
+    </>
+  ),
   bolt: <path d="M13 2.8 5 13.5h6l-1 7.7 8-10.7h-6z" />,
 };
 

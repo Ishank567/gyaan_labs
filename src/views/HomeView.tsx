@@ -9,6 +9,7 @@ import { CountUp } from "@/components/CountUp";
 import { Spark } from "@/components/Charts";
 import { EmptyState } from "@/components/Art";
 import { Icon, type IconName } from "@/components/Icons";
+import { TodayCards } from "@/components/study/TodayCards";
 
 const greeting = () => {
   const h = new Date().getHours();
@@ -61,6 +62,7 @@ export function HomeView({ exam, syllabus, questions }: { exam: Exam; syllabus: 
         </div>
       </section>
 
+      <TodayCards exam={exam.id} questionIds={questions.map((q) => q.id)} />
       <div className="bento" key={ready ? "r" : "l"}>
         <div className="card widget stat-w">
           <p className="eyebrow">Streak</p>

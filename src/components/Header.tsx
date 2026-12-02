@@ -23,7 +23,12 @@ const TABS: Tab[] = [
 ];
 /* Phones get a thumb-reach dock with the four daily destinations; the rest live in the "More" sheet. */
 const DOCK = ["/", "/notes", "/practice", "/mock"];
-const MORE = TABS.filter((t) => !DOCK.includes(t.href));
+const MORE: Tab[] = [
+  { href: "/daily", label: "Daily quiz", icon: "quiz" },
+  { href: "/revise", label: "Revise mistakes", icon: "review" },
+  ...TABS.filter((t) => !DOCK.includes(t.href)),
+  { href: "/search", label: "Search", icon: "search" },
+];
 
 export function Header() {
   const path = usePathname();
@@ -78,6 +83,9 @@ export function Header() {
             ))}
           </nav>
           <div className="top-actions">
+            <Link className="icon-btn search-btn" href="/search" aria-label="Search" aria-current={active("/search") ? "page" : undefined}>
+              <Icon name="search" size={20} />
+            </Link>
             <div className="exam-switch" role="group" aria-label="Choose exam" aria-busy={pending}>
               <button type="button" aria-pressed={exam === "ssc"} onClick={() => choose("ssc")}>
                 <span className="lg">SSC CGL</span><span className="sm" aria-hidden="true">SSC</span>

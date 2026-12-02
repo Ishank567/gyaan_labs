@@ -7,8 +7,8 @@ android {
         applicationId "com.gyaanlabs.app"
         minSdkVersion rootProject.ext.minSdkVersion
         targetSdkVersion rootProject.ext.targetSdkVersion
-        versionCode 6
-        versionName "1.5.0"
+        versionCode 7
+        versionName "1.6.0"
         testInstrumentationRunner "androidx.test.runner.AndroidJUnitRunner"
         aaptOptions {
              // Files and dirs to omit from the packaged assets dir, modified to accommodate modern web apps.
@@ -16,8 +16,32 @@ android {
             ignoreAssetsPattern = '!.svn:!.git:!.ds_store:!*.scc:.*:!CVS:!thumbs.db:!picasa.ini:!*~'
         }
     }
-    buildTypes {
+    // Release signing. CI passes the keystore through environment variables taken from GitHub secrets
+    // (see docs/android-signing.md). Every release must be signed with the same key, or phones refuse
+    // to install the update over the old app.
+    def keystorePath = System.getenv("GYAAN_KEYSTORE")
+    signingConfigs {
         release {
+            if (keystorePath) {
+                storeFile file(keystorePath)
+                storePassword System.getenv("GYAAN_KEYSTORE_PASSWORD")
+                keyAlias System.getenv("GYAAN_KEY_ALIAS")
+                keyPassword System.getenv("GYAAN_KEYSTORE_PASSWORD")
+            }
+        }
+    }
+    lint {
+        // Lint runs in CI on its own terms; it should not block shipping an APK.
+        checkReleaseBuilds false
+    }
+    buildTypes {
+        // GYAAN_SIGN_DEBUG=1 signs a local debug build with the release key, so it installs over (and
+        // can later be updated by) release APKs while still allowing `adb run-as` for data backup.
+        debug {
+            if (keystorePath && System.getenv("GYAAN_SIGN_DEBUG") == "1") signingConfig signingConfigs.release
+        }
+        release {
+            if (keystorePath) signingConfig signingConfigs.release
             minifyEnabled false
             proguardFiles getDefaultProguardFile('proguard-android.txt'), 'proguard-rules.pro'
         }

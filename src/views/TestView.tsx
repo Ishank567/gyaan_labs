@@ -4,30 +4,39 @@ import { useCallback, useEffect, useMemo, useRef, useState } from "react";
 import { useRouter } from "next/navigation";
 import { useProgress } from "@/lib/progress/provider";
 import { fmtClock, scoreTest, type Attempt } from "@/lib/scoring";
-import { wrongInMocks } from "@/lib/stats";
+import { recordAnswers, wrongInMocks } from "@/lib/stats";
 import type { Exam, Mock, Question } from "@/lib/content/types";
 import { QuestionCard } from "@/components/QuestionCard";
 import { Ring, confetti } from "@/components/Charts";
 import { CountUp } from "@/components/CountUp";
+import { MockAnalysis } from "@/components/study/MockAnalysis";
 
 const L = "ABCD";
 const LIVE = "gyaan-live-test";
 
-interface Props { exam: Exam; mock: Mock | null; drill?: boolean; questions: Question[] }
+/** drillFrom: retry only the questions answered wrongly in this past attempt. */
+interface Props { exam: Exam; mock: Mock | null; drill?: boolean; drillFrom?: string | null; questions: Question[] }
 
-export function TestView({ exam, mock: given, drill, questions }: Props) {
+export function TestView({ exam, mock: given, drill, drillFrom, questions }: Props) {
   const { progress, ready, recordAttempt, touchDay, update, toast, announce } = useProgress();
   const router = useRouter();
 
   // A drill is built on the device from questions answered wrongly in earlier mocks.
-  const mock = useMemo<Mock | null>(() => {
+  const base = useMemo<Mock | null>(() => {
     if (!drill) return given;
     if (!ready) return null;
-    const ids = wrongInMocks(exam.id, questions, progress.history);
+    const src = drillFrom ? progress.history.find((h) => h.id === drillFrom) : null;
+    const byId = new Map(questions.map((q) => [q.id, q]));
+    const ids = src
+      ? src.responses.filter((r) => r.choice !== null && byId.has(r.id) && r.choice !== byId.get(r.id)!.answer).map((r) => r.id)
+      : wrongInMocks(exam.id, questions, progress.history);
     if (!ids.length) return null;
-    return { id: "drill", exam: exam.id, name: "Revision drill", minutes: Math.max(3, ids.length), positive: 2, negative: exam.id === "ssc" ? 0.5 : 0.66, questionIds: ids };
+    return { id: "drill", exam: exam.id, name: src ? `${src.name}: wrong only` : "Revision drill", minutes: Math.max(3, ids.length), positive: 2, negative: exam.id === "ssc" ? 0.5 : 0.66, questionIds: ids };
     // eslint-disable-next-line react-hooks/exhaustive-deps
-  }, [drill, ready, given, exam.id, questions]);
+  }, [drill, drillFrom, ready, given, exam.id, questions]);
+  // "Retry wrong only" from the result screen swaps in a smaller test built from the attempt just taken.
+  const [override, setOverride] = useState<Mock | null>(null);
+  const mock = override ?? base;
 
   const qs = useMemo(() => {
     if (!mock) return [];
@@ -45,29 +54,47 @@ export function TestView({ exam, mock: given, drill, questions }: Props) {
   const [result, setResult] = useState<Attempt | null>(null);
   const [rev, setRev] = useState(0);
   const warned = useRef(0);
+  // Time per question: the clock runs for whichever question is on screen.
+  const times = useRef<Record<string, number>>({});
+  const shownAt = useRef(0);
   const ansRef = useRef(ans);
   useEffect(() => { ansRef.current = ans; }, [ans]);
+  useEffect(() => { qsRef.current = qs; iRef.current = i; }, [qs, i]);
 
-  const start = () => {
-    if (!mock) return;
+  const start = (m: Mock | null = mock) => {
+    if (!m) return;
     setAns({}); setMark({}); setI(0); setConfirm(false); setResult(null); setRev(0); warned.current = 0;
-    const e = Date.now() + mock.minutes * 60000;
+    times.current = {}; shownAt.current = Date.now();
+    const e = Date.now() + m.minutes * 60000;
     setEnd(e); setNow(Date.now()); setStarted(true);
     touchDay();
-    try { sessionStorage.setItem(LIVE, mock.id); } catch { /* ignore */ }
+    try { sessionStorage.setItem(LIVE, m.id); } catch { /* ignore */ }
   };
+
+  const qsRef = useRef<Question[]>([]);
+  const iRef = useRef(0);
+  const clockOut = () => {
+    const q = qsRef.current[iRef.current];
+    const t = Date.now();
+    if (q) times.current[q.id] = (times.current[q.id] ?? 0) + (t - shownAt.current);
+    shownAt.current = t;
+  };
+  const go = (k: number) => { clockOut(); setI(k); };
 
   const submit = useCallback(() => {
     if (!mock) return;
-    const r = scoreTest({ exam: exam.id, mock, questions: qs, answers: ansRef.current, timeUsedMs: mock.minutes * 60000 - (end - Date.now()) });
+    clockOut();
+    const r = scoreTest({ exam: exam.id, mock, questions: qs, answers: ansRef.current, times: times.current, timeUsedMs: mock.minutes * 60000 - (end - Date.now()) });
     recordAttempt(r);
+    const answered = qs.filter((q) => ansRef.current[q.id] !== undefined).map((q) => ({ id: q.id, ok: ansRef.current[q.id] === q.answer }));
+    update((p) => ({ ...p, review: recordAnswers(p.review, answered) }));
     setResult(r);
     setRev(0);
     try { sessionStorage.removeItem(LIVE); } catch { /* ignore */ }
     window.scrollTo(0, 0);
     announce(`Test submitted. Score ${r.score.toFixed(2)} out of ${r.max}.`);
     if (r.pct >= 60) setTimeout(confetti, 500);
-  }, [mock, exam.id, qs, end, recordAttempt, announce]);
+  }, [mock, exam.id, qs, end, recordAttempt, announce, update]);
 
   // Timer: ticks twice a second, warns at 5 and 1 minutes, auto-submits at zero.
   useEffect(() => {
@@ -109,6 +136,14 @@ export function TestView({ exam, mock: given, drill, questions }: Props) {
     toast(on ? "Saved for revision" : "Removed");
   };
 
+  const retryWrong = (ids: string[]) => {
+    if (!mock || !ids.length) return;
+    const m: Mock = { ...mock, id: `${mock.id.replace(/-retry$/, "")}-retry`, name: `${mock.name.replace(/: wrong only$/, "")}: wrong only`, questionIds: ids, minutes: Math.max(2, Math.ceil((ids.length * mock.minutes) / Math.max(1, mock.questionIds.length))) };
+    setOverride(m);
+    start(m);
+    window.scrollTo(0, 0);
+  };
+
   if (drill && ready && !mock)
     return (
       <div className="card">
@@ -138,7 +173,7 @@ export function TestView({ exam, mock: given, drill, questions }: Props) {
             <li>Use the answer sheet to jump between questions and mark ones to review.</li>
           </ul>
           <div className="row actions" style={{ marginTop: "var(--s3)" }}>
-            <button type="button" className="btn primary" onClick={start}>Start test</button>
+            <button type="button" className="btn primary" onClick={() => start()}>Start test</button>
             <Link className="btn ghost" href="/mock">Back</Link>
           </div>
         </div>
@@ -186,6 +221,7 @@ export function TestView({ exam, mock: given, drill, questions }: Props) {
             ))}
           </div>
         </div>
+        <MockAnalysis attempt={result} questions={qs} onRetry={retryWrong} />
         <div className="card">
           <div className="row">
             <h2 className="eyebrow" style={{ marginRight: "auto" }}>Solutions</h2>
@@ -208,7 +244,7 @@ export function TestView({ exam, mock: given, drill, questions }: Props) {
         <QuestionCard key={q.id} q={q} pick={a === undefined ? -1 : a} reveal saved={!!progress.saved[q.id]} onToggleSave={() => toggleSave(q.id)} skippedNote={a === undefined} />
         <div className="row actions">
           <button type="button" className="btn primary" onClick={() => router.push("/mock")}>Back to mock tests</button>
-          <button type="button" className="btn" onClick={start}>Retake</button>
+          <button type="button" className="btn" onClick={() => { setOverride(null); start(base); }}>Retake</button>
         </div>
       </>
     );
@@ -243,10 +279,10 @@ export function TestView({ exam, mock: given, drill, questions }: Props) {
             </div>
           </div>
           <div className="actionbar">
-            <button type="button" className="btn" disabled={i === 0} onClick={() => setI(i - 1)}>Previous</button>
+            <button type="button" className="btn" disabled={i === 0} onClick={() => go(i - 1)}>Previous</button>
             <button type="button" className="btn" onClick={() => setAns((s) => { const n = { ...s }; delete n[q.id]; return n; })}>Clear</button>
             <button type="button" className="btn" aria-pressed={!!mark[q.id]} onClick={() => setMark((m) => ({ ...m, [q.id]: !m[q.id] }))}>{mark[q.id] ? "Unmark" : "Mark for review"}</button>
-            <button type="button" className="btn primary" onClick={() => (i === qs.length - 1 ? setConfirm(true) : setI(i + 1))}>
+            <button type="button" className="btn primary" onClick={() => (i === qs.length - 1 ? setConfirm(true) : go(i + 1))}>
               {i === qs.length - 1 ? "Review" : "Save & next"}
             </button>
           </div>
@@ -255,7 +291,7 @@ export function TestView({ exam, mock: given, drill, questions }: Props) {
           <p className="eyebrow">Answer sheet</p>
           <div className="omr">
             {qs.map((x, k) => (
-              <button type="button" key={x.id} onClick={() => setI(k)}
+              <button type="button" key={x.id} onClick={() => go(k)}
                 className={`${ans[x.id] !== undefined ? "ans" : ""} ${mark[x.id] ? "mark" : ""} ${k === i ? "cur" : ""}`}
                 aria-label={`Question ${k + 1}${ans[x.id] !== undefined ? ", answered" : ""}${mark[x.id] ? ", marked for review" : ""}`} aria-current={k === i ? "true" : undefined}>
                 {k + 1}
