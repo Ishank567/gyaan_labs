@@ -54,7 +54,7 @@ describe("database rules", () => {
 
   it("anyone can read published questions but not ones awaiting review", async () => {
     const pub = await as<{ n: number }>(null, "select count(*)::int n from public.questions");
-    expect(pub[0].n).toBe(116);
+    expect(pub[0].n).toBe(316);
     const hidden = await as(null, "select id from public.questions where id = 'u90'");
     expect(hidden).toEqual([]);
     const editor = await as(ED, "select id from public.questions where id = 'u90'");

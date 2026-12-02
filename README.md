@@ -93,5 +93,5 @@ Release APKs are signed with one permanent key held in GitHub secrets, so update
 ## Before launch
 
 - Have the privacy policy and terms reviewed (they are drafts).
-- Expand the question bank: the seed has 117 original questions (27 SSC, 90 UPSC) and 6 mocks.
+- Expand the question bank: the seed has 317 original questions (27 SSC, 290 UPSC) and 8 mocks, including three full-length UPSC GS mocks.
 - Payments (Razorpay) are not built yet.

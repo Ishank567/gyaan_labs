@@ -1753,5 +1753,3005 @@
   ],
   "answer": 1,
   "explanation": "Its seven members are Bangladesh, Bhutan, India, Myanmar, Nepal, Sri Lanka and Thailand."
+ },
+ {
+  "id": "u91",
+  "exam": "upsc",
+  "subject": "Polity",
+  "topic": "Salient features and Preamble",
+  "question": "Consider the following words in the Preamble of the Constitution of India:\n1. Socialist\n2. Secular\n3. Integrity\nWhich of the above were added by the 42nd Amendment Act, 1976?",
+  "options": [
+   "1 and 2 only",
+   "2 and 3 only",
+   "1 and 3 only",
+   "1, 2 and 3"
+  ],
+  "answer": 3,
+  "explanation": "The 42nd Amendment added 'Socialist', 'Secular' and 'Integrity' (making the phrase 'unity and integrity of the Nation'). Source: Constitution (Forty-second Amendment) Act, 1976, Section 2."
+ },
+ {
+  "id": "u92",
+  "exam": "upsc",
+  "subject": "Polity",
+  "topic": "Salient features and Preamble",
+  "question": "In which case did the Supreme Court hold that the Preamble is a part of the Constitution?",
+  "options": [
+   "Golaknath case (1967)",
+   "Kesavananda Bharati case (1973)",
+   "Minerva Mills case (1980)",
+   "Berubari Union case (1960)"
+  ],
+  "answer": 1,
+  "explanation": "In Berubari (1960) the Court said the Preamble was not part of the Constitution. Kesavananda Bharati (1973) reversed this and held it is a part. Source: Kesavananda Bharati v. State of Kerala, (1973) 4 SCC 225."
+ },
+ {
+  "id": "u93",
+  "exam": "upsc",
+  "subject": "Polity",
+  "topic": "Fundamental Rights and Duties",
+  "question": "Which one of the following Fundamental Rights is available to citizens only and not to foreigners?",
+  "options": [
+   "Freedom of religion (Article 25)",
+   "Freedom of speech and expression (Article 19)",
+   "Equality before law (Article 14)",
+   "Protection of life and personal liberty (Article 21)"
+  ],
+  "answer": 1,
+  "explanation": "Articles 15, 16, 19, 29 and 30 are available only to citizens. Articles 14, 21 and 25 apply to all persons. Source: Constitution of India, Part III."
+ },
+ {
+  "id": "u94",
+  "exam": "upsc",
+  "subject": "Polity",
+  "topic": "Fundamental Rights and Duties",
+  "question": "Consider the following statements about Article 32:\n1. It allows a person to move the Supreme Court directly for enforcement of Fundamental Rights.\n2. Dr B. R. Ambedkar called it the 'heart and soul' of the Constitution.\n3. It can never be suspended, even during a National Emergency.\nWhich of the statements given above are correct?",
+  "options": [
+   "1 and 2 only",
+   "2 and 3 only",
+   "1 and 3 only",
+   "1, 2 and 3"
+  ],
+  "answer": 0,
+  "explanation": "The right under Article 32 can be suspended by a Presidential order under Article 359 during a National Emergency, so statement 3 is wrong. Source: Constitution of India, Articles 32 and 359; Constituent Assembly Debates, 9 December 1948."
+ },
+ {
+  "id": "u95",
+  "exam": "upsc",
+  "subject": "Polity",
+  "topic": "Fundamental Rights and Duties",
+  "question": "The right to property was removed from the list of Fundamental Rights by which amendment?",
+  "options": [
+   "42nd Amendment, 1976",
+   "44th Amendment, 1978",
+   "52nd Amendment, 1985",
+   "73rd Amendment, 1992"
+  ],
+  "answer": 1,
+  "explanation": "The 44th Amendment deleted Article 31 and made property a constitutional right under Article 300A. Source: Constitution (Forty-fourth Amendment) Act, 1978."
+ },
+ {
+  "id": "u96",
+  "exam": "upsc",
+  "subject": "Polity",
+  "topic": "Fundamental Rights and Duties",
+  "question": "Which writ is issued by a court to an authority to stop it from acting beyond its jurisdiction while proceedings are pending before a lower court or tribunal?",
+  "options": [
+   "Quo warranto",
+   "Habeas corpus",
+   "Prohibition",
+   "Mandamus"
+  ],
+  "answer": 2,
+  "explanation": "Prohibition is issued by a higher court to a lower court or tribunal to stop it from exceeding its jurisdiction. Certiorari quashes an order already passed. Source: Constitution of India, Articles 32 and 226; M. Laxmikanth, Indian Polity, chapter on Fundamental Rights."
+ },
+ {
+  "id": "u97",
+  "exam": "upsc",
+  "subject": "Polity",
+  "topic": "DPSP",
+  "question": "Which of the following Directive Principles were added by the 42nd Amendment Act, 1976?\n1. Equal justice and free legal aid (Article 39A)\n2. Participation of workers in management of industries (Article 43A)\n3. Protection of environment, forests and wildlife (Article 48A)\nSelect the correct answer:",
+  "options": [
+   "1 only",
+   "1 and 2 only",
+   "2 and 3 only",
+   "1, 2 and 3"
+  ],
+  "answer": 3,
+  "explanation": "The 42nd Amendment added Articles 39A, 43A and 48A, and also amended Article 39(f). Source: Constitution (Forty-second Amendment) Act, 1976."
+ },
+ {
+  "id": "u98",
+  "exam": "upsc",
+  "subject": "Polity",
+  "topic": "DPSP",
+  "question": "Consider the following statements about Directive Principles of State Policy:\n1. They are enforceable by courts.\n2. Article 37 says they are fundamental in the governance of the country.\nWhich of the statements given above is/are correct?",
+  "options": [
+   "1 only",
+   "2 only",
+   "Both 1 and 2",
+   "Neither 1 nor 2"
+  ],
+  "answer": 1,
+  "explanation": "Article 37 says DPSPs are not enforceable by any court but are fundamental in governance, and the State must apply them in making laws. Source: Constitution of India, Article 37."
+ },
+ {
+  "id": "u99",
+  "exam": "upsc",
+  "subject": "Polity",
+  "topic": "Parliament",
+  "question": "Who presides over a joint sitting of the two Houses of Parliament?",
+  "options": [
+   "The Vice-President",
+   "The Speaker of the Lok Sabha",
+   "The President",
+   "The senior-most member of the Rajya Sabha"
+  ],
+  "answer": 1,
+  "explanation": "Under Article 108, the Speaker presides over a joint sitting; in the Speaker's absence the Deputy Speaker, and then the Deputy Chairman of the Rajya Sabha. Source: Constitution of India, Article 118(4)."
+ },
+ {
+  "id": "u100",
+  "exam": "upsc",
+  "subject": "Polity",
+  "topic": "Parliament",
+  "question": "Consider the following statements:\n1. A joint sitting can be called to resolve a deadlock on a Money Bill.\n2. A joint sitting cannot be called on a Constitution Amendment Bill.\nWhich of the statements given above is/are correct?",
+  "options": [
+   "1 only",
+   "2 only",
+   "Both 1 and 2",
+   "Neither 1 nor 2"
+  ],
+  "answer": 1,
+  "explanation": "Article 108 joint sittings apply to ordinary bills only. A Money Bill needs no joint sitting because the Rajya Sabha cannot block it, and an amendment bill must pass each House separately under Article 368. Source: Constitution of India, Articles 108, 109 and 368."
+ },
+ {
+  "id": "u101",
+  "exam": "upsc",
+  "subject": "Polity",
+  "topic": "Parliament",
+  "question": "What is the maximum gap allowed between two sessions of Parliament?",
+  "options": [
+   "Four months",
+   "Six months",
+   "Nine months",
+   "Three months"
+  ],
+  "answer": 1,
+  "explanation": "Article 85 says six months must not pass between the last sitting of one session and the first sitting of the next. Source: Constitution of India, Article 85."
+ },
+ {
+  "id": "u102",
+  "exam": "upsc",
+  "subject": "Polity",
+  "topic": "Parliament",
+  "question": "Which one of the following is a power that the Rajya Sabha enjoys and the Lok Sabha does not?",
+  "options": [
+   "Authorising Parliament to make laws on a State List subject (Article 249)",
+   "Approving the Budget",
+   "Introducing a Money Bill",
+   "Passing a no-confidence motion"
+  ],
+  "answer": 0,
+  "explanation": "Only the Rajya Sabha can pass a resolution under Article 249 (and Article 312 for new All India Services). Source: Constitution of India, Articles 249 and 312."
+ },
+ {
+  "id": "u103",
+  "exam": "upsc",
+  "subject": "Polity",
+  "topic": "President and Vice-President",
+  "question": "Who among the following is NOT part of the electoral college for the election of the President of India?",
+  "options": [
+   "Nominated members of the Lok Sabha",
+   "Elected members of the Legislative Assembly of Delhi",
+   "Elected members of the Rajya Sabha",
+   "Elected members of state Legislative Assemblies"
+  ],
+  "answer": 0,
+  "explanation": "Only elected members of both Houses and of state and UT (Delhi, Puducherry) Assemblies vote. Nominated members and Legislative Council members do not. Source: Constitution of India, Article 54 and the 70th Amendment, 1992."
+ },
+ {
+  "id": "u104",
+  "exam": "upsc",
+  "subject": "Polity",
+  "topic": "President and Vice-President",
+  "question": "An ordinance issued by the President must be approved by Parliament within what period after Parliament reassembles?",
+  "options": [
+   "Four weeks",
+   "Six months",
+   "Two weeks",
+   "Six weeks"
+  ],
+  "answer": 3,
+  "explanation": "Under Article 123, an ordinance lapses six weeks after Parliament reassembles unless approved earlier. Source: Constitution of India, Article 123(2)."
+ },
+ {
+  "id": "u105",
+  "exam": "upsc",
+  "subject": "Polity",
+  "topic": "State government",
+  "question": "Consider the following statements about the Governor:\n1. The Governor is appointed by the President.\n2. The same person can be the Governor of two or more states.\n3. The Governor's term is fixed at five years and cannot be cut short.\nWhich of the statements given above are correct?",
+  "options": [
+   "1 and 2 only",
+   "2 and 3 only",
+   "1 and 3 only",
+   "1, 2 and 3"
+  ],
+  "answer": 0,
+  "explanation": "The Governor holds office during the pleasure of the President, so the term can end earlier. The 7th Amendment (1956) allowed one Governor for two or more states. Source: Constitution of India, Articles 153, 155 and 156."
+ },
+ {
+  "id": "u106",
+  "exam": "upsc",
+  "subject": "Polity",
+  "topic": "Judiciary",
+  "question": "Under which Article can the Supreme Court give advisory opinions to the President?",
+  "options": [
+   "Article 131",
+   "Article 143",
+   "Article 136",
+   "Article 148"
+  ],
+  "answer": 1,
+  "explanation": "Article 143 lets the President refer questions of law or fact to the Supreme Court. Article 131 is original jurisdiction and 136 is special leave to appeal. Source: Constitution of India, Article 143."
+ },
+ {
+  "id": "u107",
+  "exam": "upsc",
+  "subject": "Polity",
+  "topic": "Judiciary",
+  "question": "The power of judicial review in India rests on which of the following?",
+  "options": [
+   "Only Article 368",
+   "Only the Preamble",
+   "Only Article 13",
+   "Articles 13, 32 and 226, among others"
+  ],
+  "answer": 3,
+  "explanation": "Judicial review flows from several provisions, chiefly Article 13 (laws inconsistent with Fundamental Rights are void) and Articles 32 and 226. It is part of the basic structure. Source: Constitution of India; Minerva Mills v. Union of India (1980)."
+ },
+ {
+  "id": "u108",
+  "exam": "upsc",
+  "subject": "Polity",
+  "topic": "Judiciary",
+  "question": "Which of the following statements about the collegium system is correct?",
+  "options": [
+   "It was created by the National Judicial Appointments Commission Act, 2014.",
+   "It came from the Supreme Court's judgments in the Judges cases.",
+   "It was introduced by the 99th Amendment.",
+   "It is laid down in Article 124 of the Constitution."
+  ],
+  "answer": 1,
+  "explanation": "The collegium grew out of the Second (1993) and Third (1998) Judges cases. The 99th Amendment and the NJAC Act tried to replace it but were struck down in 2015. Source: Supreme Court Advocates-on-Record Association v. Union of India (2015)."
+ },
+ {
+  "id": "u109",
+  "exam": "upsc",
+  "subject": "Polity",
+  "topic": "Amendment and basic structure",
+  "question": "Which of the following amendments to the Constitution needs ratification by at least half of the state legislatures?",
+  "options": [
+   "Change in the qualifications for citizenship",
+   "Abolition of a Legislative Council in a state",
+   "Change in the method of election of the President",
+   "Creation of a new state"
+  ],
+  "answer": 2,
+  "explanation": "Article 368(2) lists provisions needing state ratification, including the election of the President (Articles 54 and 55). New states and Legislative Councils are changed by simple majority. Source: Constitution of India, Article 368(2)."
+ },
+ {
+  "id": "u110",
+  "exam": "upsc",
+  "subject": "Polity",
+  "topic": "Amendment and basic structure",
+  "question": "Which case first laid down the 'basic structure' doctrine?",
+  "options": [
+   "Indira Gandhi v. Raj Narain (1975)",
+   "Golaknath (1967)",
+   "Shankari Prasad (1951)",
+   "Kesavananda Bharati (1973)"
+  ],
+  "answer": 3,
+  "explanation": "A 13-judge bench in Kesavananda Bharati held that Parliament can amend any part of the Constitution but cannot destroy its basic structure. Source: Kesavananda Bharati v. State of Kerala (1973)."
+ },
+ {
+  "id": "u111",
+  "exam": "upsc",
+  "subject": "Polity",
+  "topic": "Emergency provisions",
+  "question": "After the 44th Amendment, a proclamation of National Emergency can be made on which grounds?",
+  "options": [
+   "War, armed rebellion or financial crisis",
+   "External aggression or breakdown of constitutional machinery",
+   "War, external aggression or armed rebellion",
+   "War, external aggression or internal disturbance"
+  ],
+  "answer": 2,
+  "explanation": "The 44th Amendment (1978) replaced 'internal disturbance' with 'armed rebellion' in Article 352. Source: Constitution (Forty-fourth Amendment) Act, 1978."
+ },
+ {
+  "id": "u112",
+  "exam": "upsc",
+  "subject": "Polity",
+  "topic": "Emergency provisions",
+  "question": "How many times has a Financial Emergency under Article 360 been declared in India?",
+  "options": [
+   "Never",
+   "Once",
+   "Three times",
+   "Twice"
+  ],
+  "answer": 0,
+  "explanation": "Article 360 has never been used. National Emergency was declared in 1962, 1971 and 1975. Source: Constitution of India, Article 360; Laxmikanth, Indian Polity, chapter on Emergency Provisions."
+ },
+ {
+  "id": "u113",
+  "exam": "upsc",
+  "subject": "Polity",
+  "topic": "Local government",
+  "question": "The 73rd Amendment Act, 1992 added which Schedule to the Constitution?",
+  "options": [
+   "Twelfth Schedule",
+   "Ninth Schedule",
+   "Eleventh Schedule",
+   "Tenth Schedule"
+  ],
+  "answer": 2,
+  "explanation": "The 73rd Amendment added Part IX and the Eleventh Schedule (29 subjects for Panchayats). The 74th added the Twelfth Schedule (18 subjects for municipalities). Source: Constitution of India, Part IX and Eleventh Schedule."
+ },
+ {
+  "id": "u114",
+  "exam": "upsc",
+  "subject": "Polity",
+  "topic": "Local government",
+  "question": "Under the 73rd Amendment, what is the minimum share of seats reserved for women in Panchayats?",
+  "options": [
+   "One-third",
+   "Two-thirds",
+   "One-half",
+   "One-fourth"
+  ],
+  "answer": 0,
+  "explanation": "Article 243D reserves at least one-third of seats for women. Many states have raised this to 50% by their own laws. Source: Constitution of India, Article 243D(3)."
+ },
+ {
+  "id": "u115",
+  "exam": "upsc",
+  "subject": "Polity",
+  "topic": "Constitutional and statutory bodies",
+  "question": "Which of the following is a constitutional body?",
+  "options": [
+   "Central Vigilance Commission",
+   "Central Information Commission",
+   "National Human Rights Commission",
+   "Finance Commission"
+  ],
+  "answer": 3,
+  "explanation": "The Finance Commission is set up under Article 280. The NHRC, CVC and CIC are statutory bodies created by Acts of Parliament. Source: Constitution of India, Article 280."
+ },
+ {
+  "id": "u116",
+  "exam": "upsc",
+  "subject": "Polity",
+  "topic": "Constitutional and statutory bodies",
+  "question": "The Comptroller and Auditor General of India submits audit reports on the accounts of the Union to whom?",
+  "options": [
+   "The Finance Minister",
+   "The Speaker of the Lok Sabha",
+   "The President",
+   "The Prime Minister"
+  ],
+  "answer": 2,
+  "explanation": "Under Article 151, the CAG submits Union audit reports to the President, who lays them before Parliament. Source: Constitution of India, Article 151."
+ },
+ {
+  "id": "u117",
+  "exam": "upsc",
+  "subject": "Polity",
+  "topic": "Anti-defection law",
+  "question": "Under the Tenth Schedule, who decides whether a member of the Lok Sabha is disqualified on grounds of defection?",
+  "options": [
+   "The President",
+   "The Election Commission",
+   "The Speaker",
+   "The Supreme Court"
+  ],
+  "answer": 2,
+  "explanation": "The Speaker (or Chairman for the Rajya Sabha) decides. Kihoto Hollohan (1992) held that the decision is open to judicial review. Source: Constitution of India, Tenth Schedule, Paragraph 6."
+ },
+ {
+  "id": "u118",
+  "exam": "upsc",
+  "subject": "Polity",
+  "topic": "Schedules, funds and governance",
+  "question": "In which Schedule of the Constitution are the Union, State and Concurrent Lists found?",
+  "options": [
+   "Fifth Schedule",
+   "Seventh Schedule",
+   "Eighth Schedule",
+   "Sixth Schedule"
+  ],
+  "answer": 1,
+  "explanation": "The Seventh Schedule, read with Article 246, holds the three lists. Source: Constitution of India, Article 246 and Seventh Schedule."
+ },
+ {
+  "id": "u119",
+  "exam": "upsc",
+  "subject": "Polity",
+  "topic": "Schedules, funds and governance",
+  "question": "Residuary powers of legislation in India are vested in:",
+  "options": [
+   "State legislatures",
+   "Parliament",
+   "Both Parliament and state legislatures",
+   "The President"
+  ],
+  "answer": 1,
+  "explanation": "Article 248 gives Parliament power over matters not in the State or Concurrent List, following the Canadian model. Source: Constitution of India, Article 248."
+ },
+ {
+  "id": "u120",
+  "exam": "upsc",
+  "subject": "Polity",
+  "topic": "Schedules, funds and governance",
+  "question": "The Sixth Schedule provides for the administration of tribal areas in which group of states?",
+  "options": [
+   "Assam, Meghalaya, Tripura and Mizoram",
+   "Jharkhand, Chhattisgarh, Odisha and Assam",
+   "Meghalaya, Mizoram, Arunachal Pradesh and Sikkim",
+   "Assam, Nagaland, Manipur and Tripura"
+  ],
+  "answer": 0,
+  "explanation": "Under Article 244(2), the Sixth Schedule covers tribal areas in Assam, Meghalaya, Tripura and Mizoram through Autonomous District Councils. Source: Constitution of India, Article 244 and Sixth Schedule."
+ },
+ {
+  "id": "u121",
+  "exam": "upsc",
+  "subject": "International Relations",
+  "topic": "Groupings and institutions",
+  "question": "Which of the following countries is NOT a member of the Quad (Quadrilateral Security Dialogue)?",
+  "options": [
+   "Japan",
+   "India",
+   "South Korea",
+   "Australia"
+  ],
+  "answer": 2,
+  "explanation": "The Quad members are India, the United States, Japan and Australia. Source: Ministry of External Affairs, India, Quad briefs."
+ },
+ {
+  "id": "u122",
+  "exam": "upsc",
+  "subject": "International Relations",
+  "topic": "Groupings and institutions",
+  "question": "BIMSTEC links countries around which body of water?",
+  "options": [
+   "South China Sea",
+   "Persian Gulf",
+   "Arabian Sea",
+   "Bay of Bengal"
+  ],
+  "answer": 3,
+  "explanation": "BIMSTEC is the Bay of Bengal Initiative for Multi-Sectoral Technical and Economic Cooperation, with seven members including India, Bangladesh, Myanmar, Sri Lanka, Thailand, Nepal and Bhutan. Its secretariat is in Dhaka. Source: BIMSTEC Secretariat."
+ },
+ {
+  "id": "u123",
+  "exam": "upsc",
+  "subject": "International Relations",
+  "topic": "Groupings and institutions",
+  "question": "Where is the headquarters of the International Court of Justice?",
+  "options": [
+   "The Hague",
+   "Geneva",
+   "New York",
+   "Vienna"
+  ],
+  "answer": 0,
+  "explanation": "The ICJ, the UN's main judicial organ, sits at the Peace Palace in The Hague, Netherlands. Source: Statute of the International Court of Justice, Article 22."
+ },
+ {
+  "id": "u124",
+  "exam": "upsc",
+  "subject": "International Relations",
+  "topic": "Groupings and institutions",
+  "question": "Consider the following statements about the Shanghai Cooperation Organisation (SCO):\n1. India and Pakistan became full members in 2017.\n2. Its Regional Anti-Terrorist Structure (RATS) is based in Tashkent.\nWhich of the statements given above is/are correct?",
+  "options": [
+   "1 only",
+   "2 only",
+   "Both 1 and 2",
+   "Neither 1 nor 2"
+  ],
+  "answer": 2,
+  "explanation": "India and Pakistan joined at the Astana summit in 2017. RATS is headquartered in Tashkent; the SCO Secretariat is in Beijing. Source: SCO Secretariat; Ministry of External Affairs, India."
+ },
+ {
+  "id": "u125",
+  "exam": "upsc",
+  "subject": "International Relations",
+  "topic": "Groupings and institutions",
+  "question": "The Indian Ocean Rim Association (IORA) has its secretariat in which country?",
+  "options": [
+   "Australia",
+   "South Africa",
+   "India",
+   "Mauritius"
+  ],
+  "answer": 3,
+  "explanation": "IORA's secretariat is in Ebene, Mauritius. Source: IORA official website."
+ },
+ {
+  "id": "u126",
+  "exam": "upsc",
+  "subject": "International Relations",
+  "topic": "Groupings and institutions",
+  "question": "Which body sets the 'grey list' of countries with weak controls against money laundering and terror financing?",
+  "options": [
+   "Bank for International Settlements",
+   "World Bank",
+   "Financial Action Task Force",
+   "International Monetary Fund"
+  ],
+  "answer": 2,
+  "explanation": "The FATF, set up by the G7 in 1989 and based in Paris, keeps the grey list (increased monitoring) and black list. Source: FATF official website."
+ },
+ {
+  "id": "u127",
+  "exam": "upsc",
+  "subject": "International Relations",
+  "topic": "Current affairs and bilateral ties",
+  "question": "The Indus Waters Treaty of 1960 between India and Pakistan was brokered by which institution?",
+  "options": [
+   "World Bank",
+   "International Court of Justice",
+   "United Nations",
+   "Commonwealth"
+  ],
+  "answer": 0,
+  "explanation": "The World Bank brokered the treaty and is a signatory for certain provisions. It gives the eastern rivers (Ravi, Beas, Sutlej) to India and the western rivers (Indus, Jhelum, Chenab) mainly to Pakistan. Source: Indus Waters Treaty, 1960; World Bank."
+ },
+ {
+  "id": "u128",
+  "exam": "upsc",
+  "subject": "International Relations",
+  "topic": "Current affairs and bilateral ties",
+  "question": "The Chabahar port, developed with Indian help, is located in which country?",
+  "options": [
+   "Afghanistan",
+   "Oman",
+   "Pakistan",
+   "Iran"
+  ],
+  "answer": 3,
+  "explanation": "Chabahar is on Iran's Gulf of Oman coast. It gives India a route to Afghanistan and Central Asia that bypasses Pakistan. Source: Ministry of External Affairs, India."
+ },
+ {
+  "id": "u129",
+  "exam": "upsc",
+  "subject": "International Relations",
+  "topic": "Groupings and institutions",
+  "question": "Which of the following is a founding member of BRICS's New Development Bank and hosts its headquarters?",
+  "options": [
+   "India, Mumbai",
+   "China, Shanghai",
+   "Brazil, Brasília",
+   "Russia, Moscow"
+  ],
+  "answer": 1,
+  "explanation": "The New Development Bank was set up by the BRICS countries in 2014 and is headquartered in Shanghai. Its first president was India's K. V. Kamath. Source: New Development Bank official website."
+ },
+ {
+  "id": "u130",
+  "exam": "upsc",
+  "subject": "Environment",
+  "topic": "Ecology and ecosystems",
+  "question": "In an ecosystem, the 10 per cent law of energy transfer was proposed by:",
+  "options": [
+   "Eugene Odum",
+   "Charles Elton",
+   "Arthur Tansley",
+   "Raymond Lindeman"
+  ],
+  "answer": 3,
+  "explanation": "Raymond Lindeman (1942) found that only about 10% of energy passes from one trophic level to the next. Tansley coined the word 'ecosystem' in 1935. Source: NCERT Biology Class 12, chapter Ecosystem."
+ },
+ {
+  "id": "u131",
+  "exam": "upsc",
+  "subject": "Environment",
+  "topic": "Ecology and ecosystems",
+  "question": "Which pyramid in an ecosystem is always upright?",
+  "options": [
+   "Pyramid of numbers",
+   "Pyramid of biomass",
+   "Pyramid of energy",
+   "All of the above"
+  ],
+  "answer": 2,
+  "explanation": "Energy is lost at each level, so the pyramid of energy can never be inverted. Pyramids of numbers (a tree with many insects) and biomass (in oceans) can be. Source: NCERT Biology Class 12, chapter Ecosystem."
+ },
+ {
+  "id": "u132",
+  "exam": "upsc",
+  "subject": "Environment",
+  "topic": "Ecology and ecosystems",
+  "question": "The transition zone between two ecosystems, such as a forest and a grassland, is called:",
+  "options": [
+   "Niche",
+   "Habitat",
+   "Biome",
+   "Ecotone"
+  ],
+  "answer": 3,
+  "explanation": "An ecotone is a zone where two communities meet. It often has more species than either side, called the edge effect. Source: NCERT Biology Class 12; Shankar IAS Environment, chapter on ecology."
+ },
+ {
+  "id": "u133",
+  "exam": "upsc",
+  "subject": "Environment",
+  "topic": "Ecology and ecosystems",
+  "question": "Which of the following is a primary consumer?",
+  "options": [
+   "Grasshopper",
+   "Frog",
+   "Snake",
+   "Hawk"
+  ],
+  "answer": 0,
+  "explanation": "Primary consumers eat producers. The grasshopper eats plants; the frog, snake and hawk are higher-level consumers. Source: NCERT Science Class 10, chapter Our Environment."
+ },
+ {
+  "id": "u134",
+  "exam": "upsc",
+  "subject": "Environment",
+  "topic": "Species",
+  "question": "Which of the following species is endemic to the Western Ghats?",
+  "options": [
+   "Red panda",
+   "Snow leopard",
+   "Lion-tailed macaque",
+   "Hoolock gibbon"
+  ],
+  "answer": 2,
+  "explanation": "The lion-tailed macaque is found only in the Western Ghats. The red panda and hoolock gibbon live in the north-east, and the snow leopard in the Himalaya. Source: IUCN Red List; Ministry of Environment, Forest and Climate Change."
+ },
+ {
+  "id": "u135",
+  "exam": "upsc",
+  "subject": "Environment",
+  "topic": "Species",
+  "question": "The Great Indian Bustard is mainly found in which state?",
+  "options": [
+   "Rajasthan",
+   "Kerala",
+   "Assam",
+   "West Bengal"
+  ],
+  "answer": 0,
+  "explanation": "Most surviving Great Indian Bustards live in the Thar desert of Rajasthan, including Desert National Park. It is Critically Endangered. Source: IUCN Red List; Wildlife Institute of India."
+ },
+ {
+  "id": "u136",
+  "exam": "upsc",
+  "subject": "Environment",
+  "topic": "Species",
+  "question": "The Gangetic river dolphin is the national aquatic animal of India. Which statement about it is correct?",
+  "options": [
+   "It is practically blind and uses echolocation.",
+   "It lives only in the sea.",
+   "It is listed as Least Concern by IUCN.",
+   "It has excellent eyesight."
+  ],
+  "answer": 0,
+  "explanation": "The Ganges river dolphin has very small eyes, is almost blind and finds food by echolocation. It is Endangered on the IUCN Red List. Source: IUCN Red List; MoEFCC notification, 2009."
+ },
+ {
+  "id": "u137",
+  "exam": "upsc",
+  "subject": "Environment",
+  "topic": "Species",
+  "question": "Under the Wildlife (Protection) Act, 1972, as amended in 2022, how many Schedules does the Act now have?",
+  "options": [
+   "Four",
+   "Two",
+   "Six",
+   "Eight"
+  ],
+  "answer": 0,
+  "explanation": "The 2022 amendment cut the Schedules from six to four: two for animals by protection level, one for plants and one for CITES species. Source: Wild Life (Protection) Amendment Act, 2022."
+ },
+ {
+  "id": "u138",
+  "exam": "upsc",
+  "subject": "Environment",
+  "topic": "Protected areas",
+  "question": "Which national park is famous for the one-horned rhinoceros?",
+  "options": [
+   "Gir",
+   "Ranthambore",
+   "Kaziranga",
+   "Bandipur"
+  ],
+  "answer": 2,
+  "explanation": "Kaziranga in Assam holds the largest population of the Greater one-horned rhino and is a UNESCO World Heritage Site. Gir is known for the Asiatic lion. Source: UNESCO World Heritage List; Assam Forest Department."
+ },
+ {
+  "id": "u139",
+  "exam": "upsc",
+  "subject": "Environment",
+  "topic": "Protected areas",
+  "question": "Consider the following statements:\n1. No human activity is allowed in the core zone of a Biosphere Reserve.\n2. Biosphere Reserves in India are recognised under the Wildlife (Protection) Act, 1972.\nWhich of the statements given above is/are correct?",
+  "options": [
+   "1 only",
+   "2 only",
+   "Both 1 and 2",
+   "Neither 1 nor 2"
+  ],
+  "answer": 0,
+  "explanation": "The core zone is kept free of human disturbance. Biosphere Reserves are not set up under the Wildlife Act; they follow UNESCO's Man and the Biosphere programme and central government guidelines. Source: MoEFCC; UNESCO Man and the Biosphere Programme."
+ },
+ {
+  "id": "u140",
+  "exam": "upsc",
+  "subject": "Environment",
+  "topic": "Protected areas",
+  "question": "Which was the first national park established in India?",
+  "options": [
+   "Hailey National Park (now Jim Corbett)",
+   "Kanha National Park",
+   "Sundarbans National Park",
+   "Periyar National Park"
+  ],
+  "answer": 0,
+  "explanation": "Hailey National Park in present-day Uttarakhand was set up in 1936 and renamed Jim Corbett National Park in 1956. Project Tiger began here in 1973. Source: Uttarakhand Forest Department."
+ },
+ {
+  "id": "u141",
+  "exam": "upsc",
+  "subject": "Environment",
+  "topic": "Protected areas",
+  "question": "Which of the following wetland conventions is India a party to, under which wetlands get international recognition?",
+  "options": [
+   "Rotterdam Convention",
+   "Ramsar Convention",
+   "Basel Convention",
+   "Bonn Convention"
+  ],
+  "answer": 1,
+  "explanation": "The Ramsar Convention (1971) covers wetlands of international importance. India joined in 1982; Chilika Lake and Keoladeo were its first Ramsar sites. Source: Ramsar Convention Secretariat."
+ },
+ {
+  "id": "u142",
+  "exam": "upsc",
+  "subject": "Environment",
+  "topic": "Conventions, laws and organisations",
+  "question": "The Montreal Protocol is related to:",
+  "options": [
+   "Hazardous waste",
+   "Ozone-depleting substances",
+   "Biodiversity",
+   "Trade in endangered species"
+  ],
+  "answer": 1,
+  "explanation": "The Montreal Protocol (1987) phases out ozone-depleting substances such as CFCs. Its Kigali Amendment (2016) adds HFCs. Source: UN Environment Programme, Ozone Secretariat."
+ },
+ {
+  "id": "u143",
+  "exam": "upsc",
+  "subject": "Environment",
+  "topic": "Conventions, laws and organisations",
+  "question": "CITES regulates which of the following?",
+  "options": [
+   "Movement of hazardous waste",
+   "International trade in wild animals and plants",
+   "Emission of greenhouse gases",
+   "Protection of migratory species"
+  ],
+  "answer": 1,
+  "explanation": "CITES (1973) controls international trade in endangered wild fauna and flora through three Appendices. Migratory species fall under the Bonn Convention (CMS). Source: CITES Secretariat."
+ },
+ {
+  "id": "u144",
+  "exam": "upsc",
+  "subject": "Environment",
+  "topic": "Conventions, laws and organisations",
+  "question": "The National Green Tribunal was set up in 2010 under:",
+  "options": [
+   "An executive order of the MoEFCC",
+   "The National Green Tribunal Act, 2010",
+   "The Environment (Protection) Act, 1986",
+   "Article 323B of the Constitution"
+  ],
+  "answer": 1,
+  "explanation": "The NGT was created by the National Green Tribunal Act, 2010, drawing on Article 21. Its principal bench is in New Delhi. Source: National Green Tribunal Act, 2010."
+ },
+ {
+  "id": "u145",
+  "exam": "upsc",
+  "subject": "Environment",
+  "topic": "Conventions, laws and organisations",
+  "question": "Which of the following is the Nagoya Protocol associated with?",
+  "options": [
+   "Climate finance",
+   "Access to genetic resources and benefit sharing",
+   "Reducing emissions from deforestation",
+   "Phasing out of mercury"
+  ],
+  "answer": 1,
+  "explanation": "The Nagoya Protocol (2010) under the Convention on Biological Diversity deals with access and benefit sharing (ABS). The Minamata Convention covers mercury. Source: Convention on Biological Diversity Secretariat."
+ },
+ {
+  "id": "u146",
+  "exam": "upsc",
+  "subject": "Environment",
+  "topic": "Climate change",
+  "question": "The Kigali Amendment (2016) to the Montreal Protocol aims to phase down which gases?",
+  "options": [
+   "Hydrofluorocarbons",
+   "Chlorofluorocarbons",
+   "Carbon monoxide",
+   "Sulphur dioxide"
+  ],
+  "answer": 0,
+  "explanation": "HFCs do not harm ozone but are strong greenhouse gases. India's phase-down starts in 2028. Source: UN Environment Programme, Ozone Secretariat; MoEFCC."
+ },
+ {
+  "id": "u147",
+  "exam": "upsc",
+  "subject": "Environment",
+  "topic": "Climate change",
+  "question": "Under the Paris Agreement, the countries' climate pledges are known as:",
+  "options": [
+   "Certified Emission Reductions",
+   "Clean Development Mechanisms",
+   "Green Climate Bonds",
+   "Nationally Determined Contributions"
+  ],
+  "answer": 3,
+  "explanation": "Each party submits Nationally Determined Contributions (NDCs) and updates them every five years. Source: Paris Agreement, Article 4."
+ },
+ {
+  "id": "u148",
+  "exam": "upsc",
+  "subject": "Environment",
+  "topic": "Climate change",
+  "question": "India has announced a target of net-zero emissions by which year?",
+  "options": [
+   "2047",
+   "2050",
+   "2060",
+   "2070"
+  ],
+  "answer": 3,
+  "explanation": "India announced net zero by 2070 at COP26 in Glasgow (2021), as part of its 'Panchamrit' pledges. Source: Ministry of Environment, Forest and Climate Change, press release, November 2021."
+ },
+ {
+  "id": "u149",
+  "exam": "upsc",
+  "subject": "Environment",
+  "topic": "Pollution",
+  "question": "Which pollutant is mainly responsible for the 'Minamata disease'?",
+  "options": [
+   "Arsenic",
+   "Cadmium",
+   "Mercury",
+   "Lead"
+  ],
+  "answer": 2,
+  "explanation": "Minamata disease in Japan was caused by methylmercury in fish. Cadmium caused 'itai-itai' disease. Source: World Health Organization, mercury fact sheet."
+ },
+ {
+  "id": "u150",
+  "exam": "upsc",
+  "subject": "Environment",
+  "topic": "Pollution",
+  "question": "Biochemical Oxygen Demand (BOD) in a water body is a measure of:",
+  "options": [
+   "Organic pollution that microbes break down",
+   "Heavy metals present",
+   "The amount of dissolved salts",
+   "Water hardness"
+  ],
+  "answer": 0,
+  "explanation": "BOD is the oxygen microbes need to break down organic matter. High BOD means heavy organic pollution. Source: NCERT Biology Class 12, chapter Microbes in Human Welfare; Central Pollution Control Board."
+ },
+ {
+  "id": "u151",
+  "exam": "upsc",
+  "subject": "Environment",
+  "topic": "Pollution",
+  "question": "Which of the following is NOT one of the pollutants measured in India's National Air Quality Index?",
+  "options": [
+   "Ammonia",
+   "PM2.5",
+   "Ozone",
+   "Carbon dioxide"
+  ],
+  "answer": 3,
+  "explanation": "The AQI covers eight pollutants: PM10, PM2.5, NO2, SO2, CO, O3, NH3 and lead. CO2 is not one of them. Source: Central Pollution Control Board, National Air Quality Index (2014)."
+ },
+ {
+  "id": "u152",
+  "exam": "upsc",
+  "subject": "Environment",
+  "topic": "Agriculture and environment",
+  "question": "Which of the following is a benefit of growing leguminous crops in rotation?",
+  "options": [
+   "They fix atmospheric nitrogen through root nodules",
+   "They need no water",
+   "They kill all soil microbes",
+   "They increase soil salinity"
+  ],
+  "answer": 0,
+  "explanation": "Rhizobium bacteria in legume root nodules fix nitrogen, which improves soil fertility for the next crop. Source: NCERT Science Class 8, chapter Crop Production and Management."
+ },
+ {
+  "id": "u153",
+  "exam": "upsc",
+  "subject": "Environment",
+  "topic": "Pollution",
+  "question": "'Fly ash', a major pollutant, mainly comes from:",
+  "options": [
+   "Cement roads",
+   "Vehicle exhausts",
+   "Paddy fields",
+   "Thermal power plants burning coal"
+  ],
+  "answer": 3,
+  "explanation": "Fly ash is the fine residue from burning coal in thermal power plants. Rules require its use in bricks, cement and road building. Source: MoEFCC Fly Ash Notification; Central Electricity Authority."
+ },
+ {
+  "id": "u154",
+  "exam": "upsc",
+  "subject": "Environment",
+  "topic": "Ecology and ecosystems",
+  "question": "Mangrove forests in India are largest in area in which region?",
+  "options": [
+   "Sundarbans",
+   "Godavari-Krishna delta",
+   "Andaman and Nicobar Islands",
+   "Gulf of Kutch"
+  ],
+  "answer": 0,
+  "explanation": "West Bengal's Sundarbans hold the largest mangrove area in India, followed by Gujarat and the Andaman and Nicobar Islands. Source: Forest Survey of India, India State of Forest Report."
+ },
+ {
+  "id": "u155",
+  "exam": "upsc",
+  "subject": "Environment",
+  "topic": "Conventions, laws and organisations",
+  "question": "The IUCN Red List category just above 'Endangered' in terms of extinction risk is:",
+  "options": [
+   "Vulnerable",
+   "Extinct in the Wild",
+   "Near Threatened",
+   "Critically Endangered"
+  ],
+  "answer": 3,
+  "explanation": "From lower to higher risk: Least Concern, Near Threatened, Vulnerable, Endangered, Critically Endangered, Extinct in the Wild, Extinct. Source: IUCN Red List Categories and Criteria."
+ },
+ {
+  "id": "u156",
+  "exam": "upsc",
+  "subject": "Environment",
+  "topic": "Climate change",
+  "question": "What does 'carbon sequestration' mean?",
+  "options": [
+   "Releasing carbon into the atmosphere",
+   "Burning fossil fuels efficiently",
+   "Measuring carbon in soil only",
+   "Capturing and storing carbon dioxide"
+  ],
+  "answer": 3,
+  "explanation": "Carbon sequestration is capturing CO2 and storing it in forests, soils, oceans or underground rock. Source: IPCC glossary."
+ },
+ {
+  "id": "u157",
+  "exam": "upsc",
+  "subject": "Environment",
+  "topic": "Species",
+  "question": "Which of the following animals was reintroduced into India in 2022 from Namibia?",
+  "options": [
+   "Giraffe",
+   "African lion",
+   "Zebra",
+   "Cheetah"
+  ],
+  "answer": 3,
+  "explanation": "Under Project Cheetah, eight cheetahs from Namibia were released in Kuno National Park, Madhya Pradesh, in September 2022. The cheetah had been declared extinct in India in 1952. Source: National Tiger Conservation Authority, Project Cheetah."
+ },
+ {
+  "id": "u158",
+  "exam": "upsc",
+  "subject": "Economy",
+  "topic": "Money and banking",
+  "question": "Which of the following is NOT a quantitative tool of monetary policy?",
+  "options": [
+   "Repo rate",
+   "Moral suasion",
+   "Cash Reserve Ratio",
+   "Open Market Operations"
+  ],
+  "answer": 1,
+  "explanation": "Moral suasion is a qualitative tool: the RBI persuades banks without a binding rule. Repo rate, CRR and OMOs change the amount of money. Source: Reserve Bank of India, monetary policy framework."
+ },
+ {
+  "id": "u159",
+  "exam": "upsc",
+  "subject": "Economy",
+  "topic": "Money and banking",
+  "question": "If the RBI raises the Cash Reserve Ratio, what is the likely immediate effect?",
+  "options": [
+   "Banks can lend more",
+   "Banks can lend less",
+   "The repo rate falls",
+   "Inflation rises"
+  ],
+  "answer": 1,
+  "explanation": "A higher CRR means banks must keep more deposits with the RBI, so less is available to lend. Source: Reserve Bank of India; NCERT Macroeconomics Class 12, chapter Money and Banking."
+ },
+ {
+  "id": "u160",
+  "exam": "upsc",
+  "subject": "Economy",
+  "topic": "Money and banking",
+  "question": "Which of the following is counted in 'narrow money' (M1)?",
+  "options": [
+   "Currency with the public and demand deposits",
+   "Post office savings deposits",
+   "Total government bonds",
+   "Time deposits with banks"
+  ],
+  "answer": 0,
+  "explanation": "M1 = currency with the public + demand deposits with banks + other deposits with the RBI. M3 adds time deposits. Source: Reserve Bank of India, monetary aggregates."
+ },
+ {
+  "id": "u161",
+  "exam": "upsc",
+  "subject": "Economy",
+  "topic": "Money and banking",
+  "question": "Which of the following is NOT a function of the Reserve Bank of India?",
+  "options": [
+   "Accepting savings deposits from the general public",
+   "Managing foreign exchange reserves",
+   "Acting as banker to the government",
+   "Issuing currency notes other than one-rupee notes"
+  ],
+  "answer": 0,
+  "explanation": "The RBI is a bankers' bank and the government's banker; it does not take deposits from the public. One-rupee notes are issued by the Ministry of Finance. Source: Reserve Bank of India Act, 1934; RBI 'Functions' page."
+ },
+ {
+  "id": "u162",
+  "exam": "upsc",
+  "subject": "Economy",
+  "topic": "Inflation",
+  "question": "The RBI's inflation target under the Monetary Policy Committee framework is based on which index?",
+  "options": [
+   "Consumer Price Index for Industrial Workers",
+   "Wholesale Price Index",
+   "GDP deflator",
+   "Consumer Price Index (Combined)"
+  ],
+  "answer": 3,
+  "explanation": "The target is 4% CPI (Combined) inflation, within a band of 2% to 6%, set under the amended RBI Act, 1934. Source: RBI Act, 1934, Section 45ZA."
+ },
+ {
+  "id": "u163",
+  "exam": "upsc",
+  "subject": "Economy",
+  "topic": "Inflation",
+  "question": "A situation of high inflation along with high unemployment and slow growth is called:",
+  "options": [
+   "Disinflation",
+   "Stagflation",
+   "Reflation",
+   "Deflation"
+  ],
+  "answer": 1,
+  "explanation": "Stagflation combines stagnant growth, high unemployment and high inflation, as in the 1970s oil shocks. Disinflation is a falling rate of inflation. Source: NCERT Macroeconomics Class 12."
+ },
+ {
+  "id": "u164",
+  "exam": "upsc",
+  "subject": "Economy",
+  "topic": "Inflation",
+  "question": "Which ministry or body publishes the Wholesale Price Index in India?",
+  "options": [
+   "Labour Bureau",
+   "Reserve Bank of India",
+   "National Statistical Office",
+   "Office of the Economic Adviser, Ministry of Commerce and Industry"
+  ],
+  "answer": 3,
+  "explanation": "WPI is released by the Office of the Economic Adviser, DPIIT, Ministry of Commerce and Industry. CPI (Combined) is released by the NSO. Source: Office of the Economic Adviser, Government of India."
+ },
+ {
+  "id": "u165",
+  "exam": "upsc",
+  "subject": "Economy",
+  "topic": "Taxation and public finance",
+  "question": "Revenue deficit refers to:",
+  "options": [
+   "Capital expenditure exceeding capital receipts",
+   "Interest payments exceeding tax revenue",
+   "Revenue expenditure exceeding revenue receipts",
+   "Total expenditure exceeding total receipts"
+  ],
+  "answer": 2,
+  "explanation": "Revenue deficit = revenue expenditure − revenue receipts. It means the government borrows to meet day-to-day spending. Source: NCERT Macroeconomics Class 12, chapter Government Budget."
+ },
+ {
+  "id": "u166",
+  "exam": "upsc",
+  "subject": "Economy",
+  "topic": "Taxation and public finance",
+  "question": "Primary deficit is equal to:",
+  "options": [
+   "Fiscal deficit minus interest payments",
+   "Revenue deficit minus grants",
+   "Budget deficit minus borrowings",
+   "Fiscal deficit plus interest payments"
+  ],
+  "answer": 0,
+  "explanation": "Primary deficit = fiscal deficit − interest payments. It shows borrowing needed for current spending, excluding past debt. Source: NCERT Macroeconomics Class 12, chapter Government Budget."
+ },
+ {
+  "id": "u167",
+  "exam": "upsc",
+  "subject": "Economy",
+  "topic": "Taxation and public finance",
+  "question": "The GST Council was created by which constitutional article?",
+  "options": [
+   "Article 280",
+   "Article 246A",
+   "Article 279A",
+   "Article 269A"
+  ],
+  "answer": 2,
+  "explanation": "Article 279A, added by the 101st Amendment (2016), set up the GST Council chaired by the Union Finance Minister. Article 246A gives the power to levy GST. Source: Constitution (One Hundred and First Amendment) Act, 2016."
+ },
+ {
+  "id": "u168",
+  "exam": "upsc",
+  "subject": "Economy",
+  "topic": "Taxation and public finance",
+  "question": "Which of the following is a direct tax?",
+  "options": [
+   "Corporation tax",
+   "Customs duty",
+   "Goods and Services Tax",
+   "Excise duty"
+  ],
+  "answer": 0,
+  "explanation": "A direct tax is paid by the person on whom it falls, like income and corporation tax. GST, customs and excise are indirect taxes. Source: Ministry of Finance, Union Budget documents."
+ },
+ {
+  "id": "u169",
+  "exam": "upsc",
+  "subject": "Economy",
+  "topic": "External sector",
+  "question": "Which of the following is part of the capital account of the balance of payments?",
+  "options": [
+   "Remittances from abroad",
+   "Foreign direct investment",
+   "Export of software services",
+   "Interest paid on foreign loans"
+  ],
+  "answer": 1,
+  "explanation": "FDI, portfolio investment and external borrowings are in the capital account. Services trade, remittances and interest payments are in the current account. Source: RBI, Balance of Payments manual; NCERT Macroeconomics Class 12."
+ },
+ {
+  "id": "u170",
+  "exam": "upsc",
+  "subject": "Economy",
+  "topic": "External sector",
+  "question": "Depreciation of the rupee is likely to:",
+  "options": [
+   "Lower petrol prices in India",
+   "Make imports cheaper",
+   "Reduce the cost of foreign education",
+   "Make Indian exports cheaper abroad"
+  ],
+  "answer": 3,
+  "explanation": "A weaker rupee makes Indian goods cheaper for foreign buyers and makes imports, such as oil, costlier. Source: NCERT Macroeconomics Class 12, chapter Open Economy Macroeconomics."
+ },
+ {
+  "id": "u171",
+  "exam": "upsc",
+  "subject": "Economy",
+  "topic": "External sector",
+  "question": "Special Drawing Rights (SDRs) are issued by:",
+  "options": [
+   "World Bank",
+   "World Trade Organization",
+   "International Monetary Fund",
+   "Asian Development Bank"
+  ],
+  "answer": 2,
+  "explanation": "SDRs are an IMF reserve asset whose value is based on a basket of five currencies: US dollar, euro, Chinese renminbi, Japanese yen and pound sterling. Source: IMF factsheet on SDRs."
+ },
+ {
+  "id": "u172",
+  "exam": "upsc",
+  "subject": "Economy",
+  "topic": "Agriculture",
+  "question": "Minimum Support Prices are recommended by:",
+  "options": [
+   "Commission for Agricultural Costs and Prices",
+   "NITI Aayog",
+   "Food Corporation of India",
+   "NABARD"
+  ],
+  "answer": 0,
+  "explanation": "The CACP recommends MSPs, and the Cabinet Committee on Economic Affairs announces them. Source: Commission for Agricultural Costs and Prices, Ministry of Agriculture."
+ },
+ {
+  "id": "u173",
+  "exam": "upsc",
+  "subject": "Economy",
+  "topic": "Agriculture",
+  "question": "Which of the following crops is a Rabi crop?",
+  "options": [
+   "Wheat",
+   "Cotton",
+   "Soybean",
+   "Rice"
+  ],
+  "answer": 0,
+  "explanation": "Rabi crops are sown in winter (October to December) and harvested in spring, like wheat, mustard and gram. Rice, cotton and soybean are Kharif crops. Source: NCERT Geography Class 10, chapter Agriculture."
+ },
+ {
+  "id": "u174",
+  "exam": "upsc",
+  "subject": "Economy",
+  "topic": "Agriculture",
+  "question": "The PM-KISAN scheme provides eligible farmer families with how much income support per year?",
+  "options": [
+   "₹6,000",
+   "₹12,000",
+   "₹4,000",
+   "₹10,000"
+  ],
+  "answer": 0,
+  "explanation": "PM-KISAN gives ₹6,000 a year in three instalments of ₹2,000, paid directly to bank accounts. It started in 2019. Source: PM-KISAN official portal, Ministry of Agriculture."
+ },
+ {
+  "id": "u175",
+  "exam": "upsc",
+  "subject": "Economy",
+  "topic": "Growth, planning and reforms",
+  "question": "NITI Aayog replaced which body in 2015?",
+  "options": [
+   "National Development Council",
+   "Inter-State Council",
+   "Finance Commission",
+   "Planning Commission"
+  ],
+  "answer": 3,
+  "explanation": "NITI Aayog was set up on 1 January 2015 by a Cabinet resolution, replacing the Planning Commission (1950). The Prime Minister is its chairperson. Source: NITI Aayog official website."
+ },
+ {
+  "id": "u176",
+  "exam": "upsc",
+  "subject": "Economy",
+  "topic": "Growth, planning and reforms",
+  "question": "The 1991 economic reforms in India are usually summed up by which three words?",
+  "options": [
+   "Industrialisation, urbanisation, modernisation",
+   "Nationalisation, planning, protection",
+   "Socialism, secularism, democracy",
+   "Liberalisation, privatisation, globalisation"
+  ],
+  "answer": 3,
+  "explanation": "The 1991 reforms (LPG) cut licensing, opened sectors to private and foreign firms and lowered trade barriers, after a balance of payments crisis. Source: NCERT Indian Economic Development Class 11."
+ },
+ {
+  "id": "u177",
+  "exam": "upsc",
+  "subject": "Economy",
+  "topic": "Growth, planning and reforms",
+  "question": "Gross Domestic Product measures the value of final goods and services produced:",
+  "options": [
+   "Only in the industrial sector",
+   "By a country's citizens anywhere in the world",
+   "Within a country's borders",
+   "Only by the government"
+  ],
+  "answer": 2,
+  "explanation": "GDP counts production within the country's borders. GNP (or GNI) adds net income earned by residents from abroad. Source: NCERT Macroeconomics Class 12, chapter National Income Accounting."
+ },
+ {
+  "id": "u178",
+  "exam": "upsc",
+  "subject": "Economy",
+  "topic": "Securities market",
+  "question": "SEBI was given statutory powers in which year?",
+  "options": [
+   "1988",
+   "1992",
+   "1995",
+   "2000"
+  ],
+  "answer": 1,
+  "explanation": "SEBI was set up in 1988 and became a statutory body under the SEBI Act, 1992. Source: Securities and Exchange Board of India Act, 1992."
+ },
+ {
+  "id": "u179",
+  "exam": "upsc",
+  "subject": "Economy",
+  "topic": "Human development, indices and concepts",
+  "question": "The Multidimensional Poverty Index (MPI) measures poverty using indicators from which three dimensions?",
+  "options": [
+   "Employment, housing and crime",
+   "Land, livestock and savings",
+   "Health, education and standard of living",
+   "Income, wealth and consumption"
+  ],
+  "answer": 2,
+  "explanation": "The global MPI by UNDP and OPHI uses health, education and living standards. NITI Aayog publishes a national MPI on the same lines. Source: UNDP and OPHI, Global MPI; NITI Aayog."
+ },
+ {
+  "id": "u180",
+  "exam": "upsc",
+  "subject": "Economy",
+  "topic": "Human development, indices and concepts",
+  "question": "In economics, 'disguised unemployment' most commonly refers to:",
+  "options": [
+   "More people working on a job than are needed, so some add nothing to output",
+   "People who lose jobs due to technology",
+   "People working abroad",
+   "People who refuse to work"
+  ],
+  "answer": 0,
+  "explanation": "Disguised unemployment is common in Indian farming, where extra family members on a small farm add little or no output. Source: NCERT Economics Class 9, chapter People as Resource."
+ },
+ {
+  "id": "u181",
+  "exam": "upsc",
+  "subject": "Economy",
+  "topic": "Money and banking",
+  "question": "Which of the following statements about the repo rate is correct?",
+  "options": [
+   "It is the rate at which the RBI lends short-term money to banks against government securities.",
+   "It is the rate banks charge their best customers.",
+   "It is fixed by the Finance Ministry.",
+   "It is the rate at which banks lend to the RBI."
+  ],
+  "answer": 0,
+  "explanation": "Repo is the rate at which the RBI lends to banks against securities. Under the Standing Deposit Facility, banks park surplus funds with the RBI. The MPC sets the repo rate. Source: Reserve Bank of India."
+ },
+ {
+  "id": "u182",
+  "exam": "upsc",
+  "subject": "Economy",
+  "topic": "Taxation and public finance",
+  "question": "Who appoints the Finance Commission and how often?",
+  "options": [
+   "The Prime Minister, every 3 years",
+   "Parliament, every 10 years",
+   "The President, every 5 years or earlier",
+   "The RBI Governor, every 5 years"
+  ],
+  "answer": 2,
+  "explanation": "Article 280 says the President shall constitute a Finance Commission every five years or earlier. It recommends how taxes are shared between the Centre and states. Source: Constitution of India, Article 280."
+ },
+ {
+  "id": "u183",
+  "exam": "upsc",
+  "subject": "Economy",
+  "topic": "Agriculture",
+  "question": "The Green Revolution in India in the 1960s was most successful for which crop?",
+  "options": [
+   "Oilseeds",
+   "Pulses",
+   "Jute",
+   "Wheat"
+  ],
+  "answer": 3,
+  "explanation": "High-yielding wheat varieties in Punjab, Haryana and western Uttar Pradesh brought the biggest gains. Pulses and oilseeds lagged. M. S. Swaminathan is called its father in India. Source: NCERT Indian Economic Development Class 11."
+ },
+ {
+  "id": "u184",
+  "exam": "upsc",
+  "subject": "Geography",
+  "topic": "Indian geography",
+  "question": "Which river is called the 'Sorrow of Bihar' because of its floods?",
+  "options": [
+   "Son",
+   "Gandak",
+   "Ghaghara",
+   "Kosi"
+  ],
+  "answer": 3,
+  "explanation": "The Kosi changes course often and floods north Bihar. The Damodar was called the 'Sorrow of Bengal'. Source: NCERT Geography Class 9, chapter Drainage."
+ },
+ {
+  "id": "u185",
+  "exam": "upsc",
+  "subject": "Geography",
+  "topic": "Indian geography",
+  "question": "Which is the longest river of peninsular India?",
+  "options": [
+   "Krishna",
+   "Kaveri",
+   "Godavari",
+   "Narmada"
+  ],
+  "answer": 2,
+  "explanation": "The Godavari, about 1,465 km long, is the longest peninsular river and is often called the Dakshin Ganga. Source: NCERT Geography Class 9, chapter Drainage."
+ },
+ {
+  "id": "u186",
+  "exam": "upsc",
+  "subject": "Geography",
+  "topic": "Indian geography",
+  "question": "The Palk Strait separates India from:",
+  "options": [
+   "Maldives",
+   "Indonesia",
+   "Sri Lanka",
+   "Myanmar"
+  ],
+  "answer": 2,
+  "explanation": "The Palk Strait lies between Tamil Nadu and northern Sri Lanka. Source: NCERT Geography Class 9, chapter India: Size and Location."
+ },
+ {
+  "id": "u187",
+  "exam": "upsc",
+  "subject": "Geography",
+  "topic": "Indian geography",
+  "question": "Which of the following hill ranges is the meeting point of the Eastern and Western Ghats?",
+  "options": [
+   "Satpura Range",
+   "Garo Hills",
+   "Nilgiri Hills",
+   "Aravalli Range"
+  ],
+  "answer": 2,
+  "explanation": "The Eastern and Western Ghats meet in the Nilgiri Hills. Doddabetta is the highest peak of the Nilgiris. Source: NCERT Geography Class 11, chapter Structure and Physiography."
+ },
+ {
+  "id": "u188",
+  "exam": "upsc",
+  "subject": "Geography",
+  "topic": "Indian geography",
+  "question": "Black soil, ideal for cotton, is mainly found in which region?",
+  "options": [
+   "North-eastern hills",
+   "Thar desert",
+   "Indo-Gangetic plain",
+   "Deccan plateau"
+  ],
+  "answer": 3,
+  "explanation": "Black (regur) soil formed from Deccan basalt lava is found in Maharashtra, Gujarat and Madhya Pradesh. It holds moisture well and suits cotton. Source: NCERT Geography Class 10, chapter Resources and Development."
+ },
+ {
+  "id": "u189",
+  "exam": "upsc",
+  "subject": "Geography",
+  "topic": "Indian geography",
+  "question": "Which state has the longest coastline in India?",
+  "options": [
+   "Tamil Nadu",
+   "Maharashtra",
+   "Andhra Pradesh",
+   "Gujarat"
+  ],
+  "answer": 3,
+  "explanation": "Gujarat has the longest mainland coastline of any Indian state. Source: Ministry of Home Affairs, Department of Border Management; NCERT Geography Class 9."
+ },
+ {
+  "id": "u190",
+  "exam": "upsc",
+  "subject": "Geography",
+  "topic": "Indian geography",
+  "question": "The Tropic of Cancer passes through how many Indian states?",
+  "options": [
+   "Seven",
+   "Six",
+   "Eight",
+   "Nine"
+  ],
+  "answer": 2,
+  "explanation": "It passes through Gujarat, Rajasthan, Madhya Pradesh, Chhattisgarh, Jharkhand, West Bengal, Tripura and Mizoram. Source: NCERT Geography Class 9, chapter India: Size and Location; Survey of India."
+ },
+ {
+  "id": "u191",
+  "exam": "upsc",
+  "subject": "Geography",
+  "topic": "Indian geography",
+  "question": "Which pass connects Kashmir valley with Ladakh?",
+  "options": [
+   "Zoji La",
+   "Bomdi La",
+   "Nathu La",
+   "Shipki La"
+  ],
+  "answer": 0,
+  "explanation": "Zoji La links Srinagar to Kargil and Leh. Shipki La is in Himachal Pradesh, Nathu La in Sikkim and Bomdi La in Arunachal Pradesh. Source: NCERT Geography Class 11, chapter Structure and Physiography."
+ },
+ {
+  "id": "u192",
+  "exam": "upsc",
+  "subject": "Geography",
+  "topic": "Indian geography",
+  "question": "The south-west monsoon first strikes which state of India?",
+  "options": [
+   "West Bengal",
+   "Kerala",
+   "Tamil Nadu",
+   "Goa"
+  ],
+  "answer": 1,
+  "explanation": "The monsoon normally arrives over Kerala around 1 June, according to the India Meteorological Department. Source: IMD; NCERT Geography Class 9, chapter Climate."
+ },
+ {
+  "id": "u193",
+  "exam": "upsc",
+  "subject": "Geography",
+  "topic": "Indian geography",
+  "question": "Which of the following receives most of its rainfall from the north-east monsoon (October to December)?",
+  "options": [
+   "Konkan coast",
+   "Coastal Tamil Nadu",
+   "Assam",
+   "Punjab"
+  ],
+  "answer": 1,
+  "explanation": "Tamil Nadu's Coromandel coast lies in the rain shadow of the south-west monsoon and gets most of its rain from the retreating north-east monsoon. Source: NCERT Geography Class 11, chapter Climate."
+ },
+ {
+  "id": "u194",
+  "exam": "upsc",
+  "subject": "Geography",
+  "topic": "Indian geography",
+  "question": "Which of these is the highest peak in peninsular India?",
+  "options": [
+   "Guru Shikhar",
+   "Doddabetta",
+   "Mahendragiri",
+   "Anamudi"
+  ],
+  "answer": 3,
+  "explanation": "Anamudi (2,695 m) in the Anaimalai Hills of Kerala is the highest peak south of the Himalaya. Source: NCERT Geography Class 9, chapter Physical Features of India."
+ },
+ {
+  "id": "u195",
+  "exam": "upsc",
+  "subject": "Geography",
+  "topic": "Indian geography",
+  "question": "Majuli, one of the world's largest river islands, lies in which river?",
+  "options": [
+   "Indus",
+   "Godavari",
+   "Brahmaputra",
+   "Ganga"
+  ],
+  "answer": 2,
+  "explanation": "Majuli is in the Brahmaputra in Assam and is a centre of Vaishnavite satras. Source: Government of Assam, Majuli district."
+ },
+ {
+  "id": "u196",
+  "exam": "upsc",
+  "subject": "Geography",
+  "topic": "Maps: World",
+  "question": "The Strait of Hormuz connects the Persian Gulf with:",
+  "options": [
+   "Caspian Sea",
+   "Gulf of Oman",
+   "Red Sea",
+   "Mediterranean Sea"
+  ],
+  "answer": 1,
+  "explanation": "The Strait of Hormuz, between Iran and Oman, links the Persian Gulf to the Gulf of Oman and the Arabian Sea. A large share of world oil passes through it. Source: US Energy Information Administration, World Oil Transit Chokepoints."
+ },
+ {
+  "id": "u197",
+  "exam": "upsc",
+  "subject": "Geography",
+  "topic": "Maps: World",
+  "question": "Which of the following countries does NOT border the Caspian Sea?",
+  "options": [
+   "Kazakhstan",
+   "Turkey",
+   "Azerbaijan",
+   "Iran"
+  ],
+  "answer": 1,
+  "explanation": "The five Caspian states are Russia, Kazakhstan, Turkmenistan, Iran and Azerbaijan. Turkey borders the Black Sea. Source: Convention on the Legal Status of the Caspian Sea, 2018."
+ },
+ {
+  "id": "u198",
+  "exam": "upsc",
+  "subject": "Geography",
+  "topic": "Maps: World",
+  "question": "The Bab-el-Mandeb strait connects the Red Sea with:",
+  "options": [
+   "Gulf of Aden",
+   "Arabian Sea directly at Karachi",
+   "Mediterranean Sea",
+   "Persian Gulf"
+  ],
+  "answer": 0,
+  "explanation": "Bab-el-Mandeb lies between Yemen and Djibouti/Eritrea and links the Red Sea to the Gulf of Aden. Source: US Energy Information Administration, World Oil Transit Chokepoints."
+ },
+ {
+  "id": "u199",
+  "exam": "upsc",
+  "subject": "Geography",
+  "topic": "Maps: World",
+  "question": "Which river is the longest in Africa and flows north into the Mediterranean?",
+  "options": [
+   "Nile",
+   "Congo",
+   "Niger",
+   "Zambezi"
+  ],
+  "answer": 0,
+  "explanation": "The Nile flows north through Uganda, Sudan and Egypt to the Mediterranean. The Congo and Niger flow into the Atlantic, and the Zambezi into the Indian Ocean. Source: Encyclopaedia Britannica, Nile River."
+ },
+ {
+  "id": "u200",
+  "exam": "upsc",
+  "subject": "Geography",
+  "topic": "Climatology",
+  "question": "Which layer of the atmosphere holds most of the ozone?",
+  "options": [
+   "Mesosphere",
+   "Thermosphere",
+   "Stratosphere",
+   "Troposphere"
+  ],
+  "answer": 2,
+  "explanation": "About 90% of ozone is in the stratosphere, roughly 15 to 35 km up. Source: NCERT Geography Class 11, Fundamentals of Physical Geography, chapter Composition and Structure of Atmosphere."
+ },
+ {
+  "id": "u201",
+  "exam": "upsc",
+  "subject": "Geography",
+  "topic": "Climatology",
+  "question": "Cyclones in the northern hemisphere rotate:",
+  "options": [
+   "Anticlockwise",
+   "They do not rotate",
+   "Either way at random",
+   "Clockwise"
+  ],
+  "answer": 0,
+  "explanation": "The Coriolis force makes northern hemisphere cyclones spin anticlockwise and southern hemisphere ones clockwise. Source: NCERT Geography Class 11, chapter Atmospheric Circulation and Weather Systems."
+ },
+ {
+  "id": "u202",
+  "exam": "upsc",
+  "subject": "Geography",
+  "topic": "Climatology",
+  "question": "El Niño refers to:",
+  "options": [
+   "A cyclone in the Bay of Bengal",
+   "Warming of the central and eastern Pacific",
+   "Cooling of the central and eastern Pacific",
+   "A cold wind in the Himalaya"
+  ],
+  "answer": 1,
+  "explanation": "El Niño is unusual warming of the central and eastern tropical Pacific. It is often linked with weaker Indian monsoons. La Niña is the cooling phase. Source: IMD; NOAA Climate Prediction Center."
+ },
+ {
+  "id": "u203",
+  "exam": "upsc",
+  "subject": "Geography",
+  "topic": "Geomorphology",
+  "question": "Which type of plate boundary is associated with the formation of the Himalaya?",
+  "options": [
+   "Convergent boundary between two continental plates",
+   "Transform boundary",
+   "Convergent boundary between an oceanic and a continental plate",
+   "Divergent boundary"
+  ],
+  "answer": 0,
+  "explanation": "The Himalaya formed when the Indian plate collided with the Eurasian plate, both continental. Source: NCERT Geography Class 11, chapter Distribution of Oceans and Continents."
+ },
+ {
+  "id": "u204",
+  "exam": "upsc",
+  "subject": "Geography",
+  "topic": "Geomorphology",
+  "question": "A 'mushroom rock' is formed mainly by:",
+  "options": [
+   "Sea waves",
+   "Glaciers",
+   "Running water",
+   "Wind erosion"
+  ],
+  "answer": 3,
+  "explanation": "In deserts, wind-blown sand wears away the lower part of a rock faster, leaving a mushroom shape. Source: NCERT Geography Class 7, chapter Our Changing Earth."
+ },
+ {
+  "id": "u205",
+  "exam": "upsc",
+  "subject": "Geography",
+  "topic": "Oceanography",
+  "question": "The Sargasso Sea, a sea without coastlines, is found in which ocean?",
+  "options": [
+   "Indian Ocean",
+   "Pacific Ocean",
+   "Arctic Ocean",
+   "North Atlantic Ocean"
+  ],
+  "answer": 3,
+  "explanation": "The Sargasso Sea lies in the North Atlantic, bounded by currents including the Gulf Stream. Source: NCERT Geography Class 11, chapter Movements of Ocean Water."
+ },
+ {
+  "id": "u206",
+  "exam": "upsc",
+  "subject": "Geography",
+  "topic": "Oceanography",
+  "question": "Spring tides occur when:",
+  "options": [
+   "The Sun, Moon and Earth are in a straight line",
+   "The Sun and Moon are at right angles to the Earth",
+   "The Earth is farthest from the Sun",
+   "The Moon is farthest from the Earth"
+  ],
+  "answer": 0,
+  "explanation": "At new moon and full moon, the Sun, Earth and Moon line up and their pulls add, giving higher tides. Neap tides occur when they are at right angles. Source: NCERT Geography Class 11, chapter Movements of Ocean Water."
+ },
+ {
+  "id": "u207",
+  "exam": "upsc",
+  "subject": "Geography",
+  "topic": "Solar system and Earth",
+  "question": "Which planet is known as the 'Red Planet'?",
+  "options": [
+   "Jupiter",
+   "Venus",
+   "Mercury",
+   "Mars"
+  ],
+  "answer": 3,
+  "explanation": "Iron oxide on its surface gives Mars its red colour. Source: NASA Solar System Exploration."
+ },
+ {
+  "id": "u208",
+  "exam": "upsc",
+  "subject": "Geography",
+  "topic": "Solar system and Earth",
+  "question": "The International Date Line roughly follows which meridian?",
+  "options": [
+   "0°",
+   "90° E",
+   "180°",
+   "90° W"
+  ],
+  "answer": 2,
+  "explanation": "The Date Line roughly follows 180° longitude, bending around island groups. Crossing it westward adds a day. Source: NCERT Geography Class 6, chapter Globe: Latitudes and Longitudes."
+ },
+ {
+  "id": "u209",
+  "exam": "upsc",
+  "subject": "Geography",
+  "topic": "Indian geography",
+  "question": "Which of the following minerals is Jharkhand's Jharia field best known for?",
+  "options": [
+   "Coking coal",
+   "Mica",
+   "Bauxite",
+   "Iron ore"
+  ],
+  "answer": 0,
+  "explanation": "Jharia in the Damodar valley holds India's main reserves of coking coal used in steel making. Source: NCERT Geography Class 12, India: People and Economy, chapter Mineral and Energy Resources."
+ },
+ {
+  "id": "u210",
+  "exam": "upsc",
+  "subject": "Modern History",
+  "topic": "Advent of Europeans and British expansion",
+  "question": "The Battle of Plassey (1757) was fought between the English East India Company and:",
+  "options": [
+   "Tipu Sultan",
+   "Mir Qasim",
+   "Siraj-ud-Daulah",
+   "Shuja-ud-Daulah"
+  ],
+  "answer": 2,
+  "explanation": "Robert Clive defeated Siraj-ud-Daulah, Nawab of Bengal, at Plassey with Mir Jafar's betrayal. Mir Qasim fought at Buxar (1764). Source: NCERT History Class 8, Our Pasts III, chapter From Trade to Territory."
+ },
+ {
+  "id": "u211",
+  "exam": "upsc",
+  "subject": "Modern History",
+  "topic": "Advent of Europeans and British expansion",
+  "question": "The Doctrine of Lapse was introduced by which Governor-General?",
+  "options": [
+   "Lord William Bentinck",
+   "Lord Dalhousie",
+   "Lord Wellesley",
+   "Lord Cornwallis"
+  ],
+  "answer": 1,
+  "explanation": "Dalhousie used the Doctrine of Lapse to annex Satara, Jhansi and Nagpur, among others. Wellesley used the Subsidiary Alliance. Source: NCERT History Class 8, chapter From Trade to Territory."
+ },
+ {
+  "id": "u212",
+  "exam": "upsc",
+  "subject": "Modern History",
+  "topic": "Advent of Europeans and British expansion",
+  "question": "Which European power established the first trading post in India?",
+  "options": [
+   "Portuguese",
+   "English",
+   "Dutch",
+   "French"
+  ],
+  "answer": 0,
+  "explanation": "The Portuguese came first, after Vasco da Gama reached Calicut in 1498. Goa was taken in 1510. Source: Bipan Chandra, History of Modern India; NCERT History Class 8."
+ },
+ {
+  "id": "u213",
+  "exam": "upsc",
+  "subject": "Modern History",
+  "topic": "Constitutional and administrative development",
+  "question": "Which Act introduced 'dyarchy' in the provinces?",
+  "options": [
+   "Indian Independence Act, 1947",
+   "Government of India Act, 1919",
+   "Government of India Act, 1935",
+   "Indian Councils Act, 1909"
+  ],
+  "answer": 1,
+  "explanation": "The Montagu-Chelmsford reforms in the 1919 Act split provincial subjects into 'transferred' and 'reserved'. The 1935 Act ended provincial dyarchy and proposed it at the Centre. Source: Government of India Act, 1919; Spectrum, A Brief History of Modern India."
+ },
+ {
+  "id": "u214",
+  "exam": "upsc",
+  "subject": "Modern History",
+  "topic": "Constitutional and administrative development",
+  "question": "Separate electorates for Muslims were first introduced by:",
+  "options": [
+   "Indian Councils Act, 1909",
+   "Communal Award, 1932",
+   "Indian Councils Act, 1892",
+   "Government of India Act, 1919"
+  ],
+  "answer": 0,
+  "explanation": "The Morley-Minto reforms (Indian Councils Act, 1909) brought in separate electorates for Muslims. Source: Indian Councils Act, 1909; NCERT Themes in Indian History Part III."
+ },
+ {
+  "id": "u215",
+  "exam": "upsc",
+  "subject": "Modern History",
+  "topic": "Constitutional and administrative development",
+  "question": "The Regulating Act of 1773 made which official the Governor-General of Bengal?",
+  "options": [
+   "Lord Wellesley",
+   "Warren Hastings",
+   "Robert Clive",
+   "Lord Cornwallis"
+  ],
+  "answer": 1,
+  "explanation": "The Regulating Act made Warren Hastings the first Governor-General of Bengal and set up a Supreme Court at Calcutta (1774). Source: Spectrum, A Brief History of Modern India."
+ },
+ {
+  "id": "u216",
+  "exam": "upsc",
+  "subject": "Modern History",
+  "topic": "National movement 1885 to 1918",
+  "question": "Who presided over the first session of the Indian National Congress in 1885?",
+  "options": [
+   "Dadabhai Naoroji",
+   "A. O. Hume",
+   "Surendranath Banerjee",
+   "W. C. Bonnerjee"
+  ],
+  "answer": 3,
+  "explanation": "W. C. Bonnerjee presided over the Bombay session of December 1885, attended by 72 delegates. Source: Bipan Chandra et al., India's Struggle for Independence."
+ },
+ {
+  "id": "u217",
+  "exam": "upsc",
+  "subject": "Modern History",
+  "topic": "National movement 1885 to 1918",
+  "question": "The Surat split of the Indian National Congress took place in which year?",
+  "options": [
+   "1905",
+   "1907",
+   "1911",
+   "1916"
+  ],
+  "answer": 1,
+  "explanation": "Moderates and Extremists split at Surat in 1907. They reunited at Lucknow in 1916. Source: Bipan Chandra et al., India's Struggle for Independence."
+ },
+ {
+  "id": "u218",
+  "exam": "upsc",
+  "subject": "Modern History",
+  "topic": "National movement 1885 to 1918",
+  "question": "The Home Rule Leagues of 1916 were started by:",
+  "options": [
+   "Tilak and Annie Besant",
+   "Gandhi and Nehru",
+   "Gokhale and Ranade",
+   "Lajpat Rai and Bipin Chandra Pal"
+  ],
+  "answer": 0,
+  "explanation": "Bal Gangadhar Tilak (April 1916) and Annie Besant (September 1916) set up separate Home Rule Leagues. Source: Bipan Chandra et al., India's Struggle for Independence."
+ },
+ {
+  "id": "u219",
+  "exam": "upsc",
+  "subject": "Modern History",
+  "topic": "National movement 1918 to 1929",
+  "question": "Gandhi's first satyagraha in India was at:",
+  "options": [
+   "Ahmedabad",
+   "Champaran",
+   "Bardoli",
+   "Kheda"
+  ],
+  "answer": 1,
+  "explanation": "Champaran (Bihar, 1917) was about indigo farmers under the tinkathia system. Ahmedabad mill strike and Kheda followed in 1918. Source: NCERT History Class 12, Themes Part III, chapter Mahatma Gandhi and the Nationalist Movement."
+ },
+ {
+  "id": "u220",
+  "exam": "upsc",
+  "subject": "Modern History",
+  "topic": "National movement 1918 to 1929",
+  "question": "The Non-Cooperation Movement was called off in 1922 after which incident?",
+  "options": [
+   "Kakori train action",
+   "Moplah rebellion",
+   "Chauri Chaura",
+   "Jallianwala Bagh"
+  ],
+  "answer": 2,
+  "explanation": "After a crowd set fire to a police station at Chauri Chaura (Gorakhpur) in February 1922, Gandhi withdrew the movement. Source: NCERT History Class 12, Themes Part III."
+ },
+ {
+  "id": "u221",
+  "exam": "upsc",
+  "subject": "Modern History",
+  "topic": "National movement 1918 to 1929",
+  "question": "The Simon Commission (1927) was boycotted mainly because:",
+  "options": [
+   "It had no Indian member",
+   "It abolished provincial assemblies",
+   "It proposed partition",
+   "It was headed by the Viceroy"
+  ],
+  "answer": 0,
+  "explanation": "All seven members were British MPs, so Indians saw it as an insult. Lala Lajpat Rai was injured in a lathi charge during the protest in Lahore and died soon after. Source: Spectrum, A Brief History of Modern India."
+ },
+ {
+  "id": "u222",
+  "exam": "upsc",
+  "subject": "Modern History",
+  "topic": "National movement 1930 to 1947",
+  "question": "The Gandhi-Irwin Pact of 1931 led to Congress taking part in:",
+  "options": [
+   "Cripps Mission talks",
+   "First Round Table Conference",
+   "Second Round Table Conference",
+   "Third Round Table Conference"
+  ],
+  "answer": 2,
+  "explanation": "After the pact, Gandhi attended the Second Round Table Conference in London as the sole Congress representative. Source: Bipan Chandra et al., India's Struggle for Independence."
+ },
+ {
+  "id": "u223",
+  "exam": "upsc",
+  "subject": "Modern History",
+  "topic": "National movement 1930 to 1947",
+  "question": "The Poona Pact (1932) was signed between Gandhi and:",
+  "options": [
+   "B. R. Ambedkar",
+   "Ramsay MacDonald",
+   "Jinnah",
+   "Subhas Chandra Bose"
+  ],
+  "answer": 0,
+  "explanation": "The Poona Pact replaced separate electorates for the depressed classes (from the Communal Award) with reserved seats in joint electorates. Source: NCERT History Class 12; B. R. Ambedkar's writings."
+ },
+ {
+  "id": "u224",
+  "exam": "upsc",
+  "subject": "Modern History",
+  "topic": "National movement 1930 to 1947",
+  "question": "The 'Quit India' resolution was passed at the Congress session held in:",
+  "options": [
+   "Haripura",
+   "Lucknow",
+   "Bombay",
+   "Lahore"
+  ],
+  "answer": 2,
+  "explanation": "The All India Congress Committee passed it in Bombay on 8 August 1942, with Gandhi's call 'Do or Die'. Source: NCERT History Class 12, Themes Part III."
+ },
+ {
+  "id": "u225",
+  "exam": "upsc",
+  "subject": "Modern History",
+  "topic": "National movement 1930 to 1947",
+  "question": "Which mission proposed a three-tier structure with groupings of provinces in 1946?",
+  "options": [
+   "Mountbatten Plan",
+   "Wavell Plan",
+   "Cripps Mission",
+   "Cabinet Mission"
+  ],
+  "answer": 3,
+  "explanation": "The Cabinet Mission (Pethick-Lawrence, Cripps, Alexander) proposed a union, groups of provinces and provinces, and a Constituent Assembly. Source: Spectrum, A Brief History of Modern India."
+ },
+ {
+  "id": "u226",
+  "exam": "upsc",
+  "subject": "Modern History",
+  "topic": "Peasant, tribal and socio-religious movements",
+  "question": "The Ramakrishna Mission was founded in 1897 by:",
+  "options": [
+   "Keshab Chandra Sen",
+   "Ramakrishna Paramahamsa",
+   "Debendranath Tagore",
+   "Swami Vivekananda"
+  ],
+  "answer": 3,
+  "explanation": "Vivekananda founded the Mission in his teacher's name to combine spiritual work with social service. Source: NCERT History Class 8, chapter Women, Caste and Reform."
+ },
+ {
+  "id": "u227",
+  "exam": "upsc",
+  "subject": "Modern History",
+  "topic": "Peasant, tribal and socio-religious movements",
+  "question": "The Santhal rebellion of 1855-56 was led by:",
+  "options": [
+   "Birsa Munda",
+   "Tantia Bhil",
+   "Alluri Sitarama Raju",
+   "Sidhu and Kanhu"
+  ],
+  "answer": 3,
+  "explanation": "The brothers Sidhu and Kanhu Murmu led the Santhal Hul against zamindars, moneylenders and the Company. Birsa Munda led the Ulgulan in the 1890s. Source: NCERT History Class 8, chapter Tribals, Dikus and the Vision of a Golden Age."
+ },
+ {
+  "id": "u228",
+  "exam": "upsc",
+  "subject": "Modern History",
+  "topic": "Peasant, tribal and socio-religious movements",
+  "question": "Satyashodhak Samaj (1873) was founded by:",
+  "options": [
+   "Narayana Guru",
+   "Jyotiba Phule",
+   "E. V. Ramasamy",
+   "B. R. Ambedkar"
+  ],
+  "answer": 1,
+  "explanation": "Jyotirao Phule founded it in Pune to fight caste discrimination. His book Gulamgiri appeared the same year. Source: NCERT History Class 8, chapter Women, Caste and Reform."
+ },
+ {
+  "id": "u229",
+  "exam": "upsc",
+  "subject": "Modern History",
+  "topic": "Education, press and personalities",
+  "question": "Wood's Despatch of 1854 is known as the 'Magna Carta' of which field in India?",
+  "options": [
+   "Education",
+   "Railways",
+   "Press",
+   "Land revenue"
+  ],
+  "answer": 0,
+  "explanation": "Charles Wood's Despatch planned education from primary school to university, leading to universities at Calcutta, Bombay and Madras in 1857. Source: NCERT History Class 8, chapter Civilising the 'Native', Educating the Nation."
+ },
+ {
+  "id": "u230",
+  "exam": "upsc",
+  "subject": "Modern History",
+  "topic": "Education, press and personalities",
+  "question": "Who wrote 'Poverty and Un-British Rule in India', setting out the drain of wealth theory?",
+  "options": [
+   "M. G. Ranade",
+   "Dadabhai Naoroji",
+   "R. C. Dutt",
+   "G. K. Gokhale"
+  ],
+  "answer": 1,
+  "explanation": "Dadabhai Naoroji's book (1901) argued that Britain drained India's wealth. R. C. Dutt wrote The Economic History of India. Source: Bipan Chandra, The Rise and Growth of Economic Nationalism in India."
+ },
+ {
+  "id": "u231",
+  "exam": "upsc",
+  "subject": "Modern History",
+  "topic": "Economic impact of British rule",
+  "question": "The first railway line in India (1853) ran between:",
+  "options": [
+   "Madras and Arcot",
+   "Delhi and Agra",
+   "Calcutta and Raniganj",
+   "Bombay and Thane"
+  ],
+  "answer": 3,
+  "explanation": "The first passenger train ran from Bombay (Bori Bunder) to Thane on 16 April 1853 under Lord Dalhousie. Source: Indian Railways, history page."
+ },
+ {
+  "id": "u232",
+  "exam": "upsc",
+  "subject": "Modern History",
+  "topic": "Advent of Europeans and British expansion",
+  "question": "The Revolt of 1857 began at which cantonment?",
+  "options": [
+   "Lucknow",
+   "Barrackpore",
+   "Meerut",
+   "Kanpur"
+  ],
+  "answer": 2,
+  "explanation": "Sepoys at Meerut rose on 10 May 1857 and marched to Delhi. Mangal Pandey's earlier act at Barrackpore (March 1857) was an isolated incident. Source: NCERT History Class 8, chapter When People Rebel."
+ },
+ {
+  "id": "u233",
+  "exam": "upsc",
+  "subject": "Ancient & Medieval History",
+  "topic": "Harappan civilisation",
+  "question": "The Great Bath was found at which Harappan site?",
+  "options": [
+   "Kalibangan",
+   "Lothal",
+   "Harappa",
+   "Mohenjo-daro"
+  ],
+  "answer": 3,
+  "explanation": "The Great Bath, a large brick tank made watertight with bitumen, is in the citadel of Mohenjo-daro. Source: NCERT Themes in Indian History Part I, chapter Bricks, Beads and Bones."
+ },
+ {
+  "id": "u234",
+  "exam": "upsc",
+  "subject": "Ancient & Medieval History",
+  "topic": "Harappan civilisation",
+  "question": "A dockyard has been identified at which Harappan site?",
+  "options": [
+   "Lothal",
+   "Rakhigarhi",
+   "Banawali",
+   "Dholavira"
+  ],
+  "answer": 0,
+  "explanation": "Lothal in Gujarat has a large brick basin that many archaeologists read as a dockyard. Source: Archaeological Survey of India; NCERT Themes in Indian History Part I."
+ },
+ {
+  "id": "u235",
+  "exam": "upsc",
+  "subject": "Ancient & Medieval History",
+  "topic": "Harappan civilisation",
+  "question": "Consider the following statements about the Harappan civilisation:\n1. Its script has been fully deciphered.\n2. Ploughed fields have been found at Kalibangan.\nWhich of the statements given above is/are correct?",
+  "options": [
+   "1 only",
+   "2 only",
+   "Both 1 and 2",
+   "Neither 1 nor 2"
+  ],
+  "answer": 1,
+  "explanation": "The Harappan script is still undeciphered. A ploughed field with criss-cross furrows was found at Kalibangan, Rajasthan. Source: NCERT Themes in Indian History Part I."
+ },
+ {
+  "id": "u236",
+  "exam": "upsc",
+  "subject": "Ancient & Medieval History",
+  "topic": "Vedic period",
+  "question": "The Gayatri Mantra is found in which text?",
+  "options": [
+   "Yajurveda",
+   "Atharvaveda",
+   "Rigveda",
+   "Samaveda"
+  ],
+  "answer": 2,
+  "explanation": "The Gayatri Mantra, addressed to Savitri, is in the third mandala of the Rigveda. Source: NCERT History Class 6, Our Pasts I, chapter What Books and Burials Tell Us."
+ },
+ {
+  "id": "u237",
+  "exam": "upsc",
+  "subject": "Ancient & Medieval History",
+  "topic": "Vedic period",
+  "question": "In the early Vedic period, the 'sabha' and 'samiti' were:",
+  "options": [
+   "Types of taxes",
+   "Popular assemblies",
+   "Religious rituals",
+   "Units of land"
+  ],
+  "answer": 1,
+  "explanation": "Sabha and samiti were assemblies that advised the chief (rajan). Their role declined in the later Vedic period. Source: R. S. Sharma, India's Ancient Past."
+ },
+ {
+  "id": "u238",
+  "exam": "upsc",
+  "subject": "Ancient & Medieval History",
+  "topic": "Mauryan age",
+  "question": "Which Mauryan ruler is known from his inscriptions as 'Devanampiya Piyadasi'?",
+  "options": [
+   "Ashoka",
+   "Bindusara",
+   "Dasharatha",
+   "Chandragupta Maurya"
+  ],
+  "answer": 0,
+  "explanation": "Ashoka's edicts call him Devanampiya Piyadasi. The Maski edict names him as Ashoka. Source: NCERT Themes in Indian History Part I, chapter Kings, Farmers and Towns."
+ },
+ {
+  "id": "u239",
+  "exam": "upsc",
+  "subject": "Ancient & Medieval History",
+  "topic": "Mauryan age",
+  "question": "Megasthenes, author of 'Indica', was an ambassador at the court of:",
+  "options": [
+   "Ashoka",
+   "Kanishka",
+   "Bindusara",
+   "Chandragupta Maurya"
+  ],
+  "answer": 3,
+  "explanation": "Megasthenes was sent by Seleucus Nicator to Chandragupta Maurya at Pataliputra. Source: NCERT History Class 6, chapter Ashoka, the Emperor Who Gave Up War."
+ },
+ {
+  "id": "u240",
+  "exam": "upsc",
+  "subject": "Ancient & Medieval History",
+  "topic": "Mauryan age",
+  "question": "Which Mauryan text on statecraft is attributed to Kautilya?",
+  "options": [
+   "Mudrarakshasa",
+   "Arthashastra",
+   "Rajatarangini",
+   "Indica"
+  ],
+  "answer": 1,
+  "explanation": "The Arthashastra deals with administration, economy and diplomacy. Mudrarakshasa is a later play by Vishakhadatta about Chanakya, and Rajatarangini is Kalhana's history of Kashmir. Source: R. S. Sharma, India's Ancient Past."
+ },
+ {
+  "id": "u241",
+  "exam": "upsc",
+  "subject": "Ancient & Medieval History",
+  "topic": "Gupta age",
+  "question": "Who among the following was the famous astronomer of the Gupta period who wrote 'Aryabhatiya'?",
+  "options": [
+   "Varahamihira",
+   "Aryabhata",
+   "Bhaskara II",
+   "Brahmagupta"
+  ],
+  "answer": 1,
+  "explanation": "Aryabhata wrote Aryabhatiya (499 CE), saying the Earth rotates on its axis. Varahamihira wrote Brihat Samhita. Source: NCERT History Class 6, chapter Buildings, Paintings and Books."
+ },
+ {
+  "id": "u242",
+  "exam": "upsc",
+  "subject": "Ancient & Medieval History",
+  "topic": "Gupta age",
+  "question": "The Allahabad Pillar inscription describing the conquests of Samudragupta was composed by:",
+  "options": [
+   "Harisena",
+   "Kalidasa",
+   "Banabhatta",
+   "Ravikirti"
+  ],
+  "answer": 0,
+  "explanation": "Harisena, Samudragupta's court poet, wrote the prashasti on the Allahabad (Prayagraj) pillar. Ravikirti wrote the Aihole inscription of Pulakeshin II. Source: NCERT History Class 6, chapter New Empires and Kingdoms."
+ },
+ {
+  "id": "u243",
+  "exam": "upsc",
+  "subject": "Ancient & Medieval History",
+  "topic": "Post-Gupta and southern dynasties",
+  "question": "The Chola rulers were known for a strong navy. Which ruler sent a naval expedition to Srivijaya in South-East Asia?",
+  "options": [
+   "Rajendra I",
+   "Rajaraja I",
+   "Kulottunga I",
+   "Parantaka I"
+  ],
+  "answer": 0,
+  "explanation": "Rajendra I's navy raided the Srivijaya kingdom around 1025 CE. He also took the title Gangaikonda after his northern campaign. Source: NCERT History Class 7, Our Pasts II, chapter New Kings and Kingdoms."
+ },
+ {
+  "id": "u244",
+  "exam": "upsc",
+  "subject": "Ancient & Medieval History",
+  "topic": "Post-Gupta and southern dynasties",
+  "question": "Harshavardhana's court poet who wrote 'Harshacharita' was:",
+  "options": [
+   "Dandin",
+   "Banabhatta",
+   "Kalidasa",
+   "Bhavabhuti"
+  ],
+  "answer": 1,
+  "explanation": "Banabhatta wrote Harshacharita, a biography of Harsha in Sanskrit. Source: NCERT History Class 6, chapter New Empires and Kingdoms."
+ },
+ {
+  "id": "u245",
+  "exam": "upsc",
+  "subject": "Ancient & Medieval History",
+  "topic": "Delhi Sultanate",
+  "question": "Which Sultan introduced token currency in copper and brass?",
+  "options": [
+   "Muhammad bin Tughluq",
+   "Iltutmish",
+   "Firoz Shah Tughluq",
+   "Alauddin Khalji"
+  ],
+  "answer": 0,
+  "explanation": "Muhammad bin Tughluq issued token coins around 1329-30; widespread forgery made the experiment fail. Source: Satish Chandra, Medieval India; NCERT History Class 7."
+ },
+ {
+  "id": "u246",
+  "exam": "upsc",
+  "subject": "Ancient & Medieval History",
+  "topic": "Delhi Sultanate",
+  "question": "Market control reforms that fixed prices of goods in Delhi were introduced by:",
+  "options": [
+   "Qutbuddin Aibak",
+   "Balban",
+   "Alauddin Khalji",
+   "Ibrahim Lodi"
+  ],
+  "answer": 2,
+  "explanation": "Alauddin Khalji fixed prices and set up market officers to keep his large army supplied cheaply. Source: NCERT History Class 7, chapter The Delhi Sultans."
+ },
+ {
+  "id": "u247",
+  "exam": "upsc",
+  "subject": "Ancient & Medieval History",
+  "topic": "Mughal period",
+  "question": "The 'Mansabdari' system was introduced in the Mughal empire by:",
+  "options": [
+   "Babur",
+   "Humayun",
+   "Shah Jahan",
+   "Akbar"
+  ],
+  "answer": 3,
+  "explanation": "Akbar ranked nobles by zat (personal rank) and sawar (cavalry). Source: NCERT History Class 7, chapter The Mughal Empire."
+ },
+ {
+  "id": "u248",
+  "exam": "upsc",
+  "subject": "Ancient & Medieval History",
+  "topic": "Mughal period",
+  "question": "Which Mughal emperor's memoirs are called 'Baburnama' or 'Tuzuk-i-Baburi', written in Turkish?",
+  "options": [
+   "Humayun",
+   "Babur",
+   "Jahangir",
+   "Akbar"
+  ],
+  "answer": 1,
+  "explanation": "Babur wrote his memoirs in Chagatai Turkish. Jahangir wrote Tuzuk-i-Jahangiri in Persian. Source: NCERT Themes in Indian History Part II."
+ },
+ {
+  "id": "u249",
+  "exam": "upsc",
+  "subject": "Ancient & Medieval History",
+  "topic": "Vijayanagara and regional kingdoms",
+  "question": "The ruins of Hampi belong to which empire?",
+  "options": [
+   "Chola",
+   "Vijayanagara",
+   "Kakatiya",
+   "Bahmani"
+  ],
+  "answer": 1,
+  "explanation": "Hampi was the capital of the Vijayanagara empire, founded in 1336 by Harihara and Bukka. It is a UNESCO World Heritage Site. Source: NCERT Themes in Indian History Part II, chapter An Imperial Capital: Vijayanagara."
+ },
+ {
+  "id": "u250",
+  "exam": "upsc",
+  "subject": "Ancient & Medieval History",
+  "topic": "Vijayanagara and regional kingdoms",
+  "question": "The 'Amaranayaka' system was a feature of the administration of:",
+  "options": [
+   "Mughals",
+   "Marathas",
+   "Vijayanagara empire",
+   "Cholas"
+  ],
+  "answer": 2,
+  "explanation": "Amara-nayakas were military chiefs in Vijayanagara who got territories to govern and kept troops for the king. Source: NCERT Themes in Indian History Part II."
+ },
+ {
+  "id": "u251",
+  "exam": "upsc",
+  "subject": "Ancient & Medieval History",
+  "topic": "Bhakti and Sufi movements",
+  "question": "The Alvars and Nayanars were Bhakti saints of which region?",
+  "options": [
+   "Maharashtra",
+   "Kashmir",
+   "Bengal",
+   "Tamil region"
+  ],
+  "answer": 3,
+  "explanation": "Alvars (devotees of Vishnu) and Nayanars (devotees of Shiva) composed Tamil hymns between the 6th and 9th centuries. Source: NCERT Themes in Indian History Part II, chapter Bhakti-Sufi Traditions."
+ },
+ {
+  "id": "u252",
+  "exam": "upsc",
+  "subject": "Ancient & Medieval History",
+  "topic": "Bhakti and Sufi movements",
+  "question": "The Chishti Sufi saint whose dargah is at Ajmer is:",
+  "options": [
+   "Moinuddin Chishti",
+   "Nizamuddin Auliya",
+   "Bakhtiyar Kaki",
+   "Baba Farid"
+  ],
+  "answer": 0,
+  "explanation": "Khwaja Moinuddin Chishti's dargah is at Ajmer. Nizamuddin Auliya's is in Delhi. Source: NCERT Themes in Indian History Part II, chapter Bhakti-Sufi Traditions."
+ },
+ {
+  "id": "u253",
+  "exam": "upsc",
+  "subject": "Art & Culture",
+  "topic": "Buddhism and Jainism",
+  "question": "Where did the Buddha deliver his first sermon?",
+  "options": [
+   "Lumbini",
+   "Bodh Gaya",
+   "Sarnath",
+   "Kushinagar"
+  ],
+  "answer": 2,
+  "explanation": "The first sermon, Dhammachakkappavattana, was at Sarnath near Varanasi. Enlightenment was at Bodh Gaya, death at Kushinagar and birth at Lumbini. Source: NCERT History Class 6, chapter New Questions and Ideas."
+ },
+ {
+  "id": "u254",
+  "exam": "upsc",
+  "subject": "Art & Culture",
+  "topic": "Buddhism and Jainism",
+  "question": "The fourth Buddhist Council was held in Kashmir under which king?",
+  "options": [
+   "Ajatashatru",
+   "Ashoka",
+   "Kanishka",
+   "Harsha"
+  ],
+  "answer": 2,
+  "explanation": "The fourth council under Kanishka was in Kashmir; Buddhism split into Hinayana and Mahayana around this time. The third council was under Ashoka at Pataliputra. Source: NCERT Fine Arts Class 11, An Introduction to Indian Art."
+ },
+ {
+  "id": "u255",
+  "exam": "upsc",
+  "subject": "Art & Culture",
+  "topic": "Buddhism and Jainism",
+  "question": "Which of the following are the three jewels (triratna) of Jainism?",
+  "options": [
+   "Right faith, right knowledge, right conduct",
+   "Buddha, Dhamma, Sangha",
+   "Truth, non-violence, celibacy",
+   "Charity, prayer, fasting"
+  ],
+  "answer": 0,
+  "explanation": "The Jain triratna are samyak darshana (faith), samyak jnana (knowledge) and samyak charitra (conduct). Buddha, Dhamma and Sangha are the Buddhist three jewels. Source: NCERT History Class 6, chapter New Questions and Ideas."
+ },
+ {
+  "id": "u256",
+  "exam": "upsc",
+  "subject": "Art & Culture",
+  "topic": "Temple architecture",
+  "question": "The Nagara style of temple architecture is mainly found in:",
+  "options": [
+   "South India",
+   "North-east India only",
+   "North India",
+   "Kerala only"
+  ],
+  "answer": 2,
+  "explanation": "Nagara temples, with a curved shikhara, are common in north India. Dravida temples with vimanas and gopurams are in the south, and Vesara mixes both. Source: NCERT Fine Arts Class 11, chapter Temple Architecture and Sculpture."
+ },
+ {
+  "id": "u257",
+  "exam": "upsc",
+  "subject": "Art & Culture",
+  "topic": "Temple architecture",
+  "question": "The Kailasa temple at Ellora, carved out of a single rock, was built under which dynasty?",
+  "options": [
+   "Chalukyas of Badami",
+   "Cholas",
+   "Pallavas",
+   "Rashtrakutas"
+  ],
+  "answer": 3,
+  "explanation": "Kailasa (Cave 16) was carved under the Rashtrakuta king Krishna I in the 8th century. Source: NCERT Fine Arts Class 11; UNESCO, Ellora Caves."
+ },
+ {
+  "id": "u258",
+  "exam": "upsc",
+  "subject": "Art & Culture",
+  "topic": "Temple architecture",
+  "question": "The Shore Temple at Mamallapuram was built by the:",
+  "options": [
+   "Hoysalas",
+   "Cholas",
+   "Pandyas",
+   "Pallavas"
+  ],
+  "answer": 3,
+  "explanation": "The Pallava king Narasimhavarman II (Rajasimha) built the Shore Temple in the early 8th century. Source: UNESCO, Group of Monuments at Mahabalipuram."
+ },
+ {
+  "id": "u259",
+  "exam": "upsc",
+  "subject": "Art & Culture",
+  "topic": "Architecture and sculpture",
+  "question": "The Gandhara school of art shows strong influence of:",
+  "options": [
+   "Chinese art",
+   "Greco-Roman art",
+   "Egyptian art",
+   "Persian art only"
+  ],
+  "answer": 1,
+  "explanation": "Gandhara Buddha images have Greco-Roman features such as wavy hair and draped robes. The Mathura school used local red sandstone and an Indian style. Source: NCERT Fine Arts Class 11, chapter Post-Mauryan Trends."
+ },
+ {
+  "id": "u260",
+  "exam": "upsc",
+  "subject": "Art & Culture",
+  "topic": "Architecture and sculpture",
+  "question": "The Sun Temple at Konark is in which state?",
+  "options": [
+   "Gujarat",
+   "Odisha",
+   "Madhya Pradesh",
+   "Tamil Nadu"
+  ],
+  "answer": 1,
+  "explanation": "The Konark Sun Temple, built by the Eastern Ganga king Narasimhadeva I in the 13th century, is shaped like a chariot. Source: UNESCO, Sun Temple, Konârak."
+ },
+ {
+  "id": "u261",
+  "exam": "upsc",
+  "subject": "Art & Culture",
+  "topic": "Painting",
+  "question": "Madhubani painting is a folk art of which state?",
+  "options": [
+   "Gujarat",
+   "Rajasthan",
+   "Odisha",
+   "Bihar"
+  ],
+  "answer": 3,
+  "explanation": "Madhubani (Mithila) painting comes from the Mithila region of Bihar and has a GI tag. Source: Ministry of Textiles, Development Commissioner (Handicrafts)."
+ },
+ {
+  "id": "u262",
+  "exam": "upsc",
+  "subject": "Art & Culture",
+  "topic": "Painting",
+  "question": "Which school of miniature painting flourished in the Himalayan foothills under Rajput patrons?",
+  "options": [
+   "Pahari school",
+   "Mughal school",
+   "Bengal school",
+   "Deccani school"
+  ],
+  "answer": 0,
+  "explanation": "The Pahari school, including Basohli and Kangra styles, grew in the hill states of Himachal and Jammu. Source: NCERT Fine Arts Class 12, An Introduction to Indian Art Part II."
+ },
+ {
+  "id": "u263",
+  "exam": "upsc",
+  "subject": "Art & Culture",
+  "topic": "Music, dance and martial arts",
+  "question": "Which classical dance form originated in the temples of Odisha?",
+  "options": [
+   "Odissi",
+   "Kuchipudi",
+   "Mohiniyattam",
+   "Manipuri"
+  ],
+  "answer": 0,
+  "explanation": "Odissi grew from temple dance in Odisha, shown in the sculptures of Konark. Kuchipudi is from Andhra Pradesh. Source: Sangeet Natak Akademi."
+ },
+ {
+  "id": "u264",
+  "exam": "upsc",
+  "subject": "Art & Culture",
+  "topic": "Music, dance and martial arts",
+  "question": "Sattriya, a classical dance recognised by the Sangeet Natak Akademi in 2000, comes from:",
+  "options": [
+   "Manipur",
+   "Odisha",
+   "Assam",
+   "West Bengal"
+  ],
+  "answer": 2,
+  "explanation": "Sattriya was developed in Assam's Vaishnava monasteries (satras), founded by Srimanta Sankardev. Source: Sangeet Natak Akademi."
+ },
+ {
+  "id": "u265",
+  "exam": "upsc",
+  "subject": "Art & Culture",
+  "topic": "Music, dance and martial arts",
+  "question": "Kalaripayattu is a martial art from:",
+  "options": [
+   "Punjab",
+   "Manipur",
+   "Kerala",
+   "Maharashtra"
+  ],
+  "answer": 2,
+  "explanation": "Kalaripayattu is from Kerala. Thang-Ta is from Manipur and Gatka from Punjab. Source: Ministry of Culture, Government of India."
+ },
+ {
+  "id": "u266",
+  "exam": "upsc",
+  "subject": "Art & Culture",
+  "topic": "Literature and culture",
+  "question": "Who wrote the Sanskrit play 'Abhijnana Shakuntalam'?",
+  "options": [
+   "Bhavabhuti",
+   "Shudraka",
+   "Bhasa",
+   "Kalidasa"
+  ],
+  "answer": 3,
+  "explanation": "Kalidasa, of the Gupta age, wrote Abhijnana Shakuntalam, Meghaduta and Raghuvamsha. Shudraka wrote Mrichchhakatika. Source: NCERT History Class 6, chapter Buildings, Paintings and Books."
+ },
+ {
+  "id": "u267",
+  "exam": "upsc",
+  "subject": "Art & Culture",
+  "topic": "Literature and culture",
+  "question": "The Sangam literature was composed in which language?",
+  "options": [
+   "Tamil",
+   "Kannada",
+   "Pali",
+   "Sanskrit"
+  ],
+  "answer": 0,
+  "explanation": "Sangam poems such as Ettuthokai and Pattuppattu are in early Tamil. Source: NCERT Themes in Indian History Part I."
+ },
+ {
+  "id": "u268",
+  "exam": "upsc",
+  "subject": "Art & Culture",
+  "topic": "Literature and culture",
+  "question": "Which of the following is on UNESCO's list of Intangible Cultural Heritage of Humanity from India?",
+  "options": [
+   "Durga Puja in Kolkata",
+   "Onam boat race",
+   "Pushkar Fair",
+   "Hornbill Festival"
+  ],
+  "answer": 0,
+  "explanation": "Durga Puja in Kolkata was inscribed in 2021. Others from India include Kumbh Mela, Yoga, Navroz and Garba of Gujarat. Source: UNESCO Intangible Cultural Heritage lists."
+ },
+ {
+  "id": "u269",
+  "exam": "upsc",
+  "subject": "Art & Culture",
+  "topic": "Architecture and sculpture",
+  "question": "The Ajanta caves are famous mainly for:",
+  "options": [
+   "Buddhist paintings and sculpture",
+   "Hindu temples of the Cholas",
+   "Mughal architecture",
+   "Jain sculptures only"
+  ],
+  "answer": 0,
+  "explanation": "Ajanta in Maharashtra has Buddhist rock-cut caves with murals from about the 2nd century BCE to the 5th century CE. Source: UNESCO, Ajanta Caves; NCERT Fine Arts Class 11."
+ },
+ {
+  "id": "u270",
+  "exam": "upsc",
+  "subject": "Science & Tech",
+  "topic": "Space technology",
+  "question": "India's first Mars mission, Mangalyaan, was launched in which year?",
+  "options": [
+   "2008",
+   "2013",
+   "2016",
+   "2019"
+  ],
+  "answer": 1,
+  "explanation": "The Mars Orbiter Mission was launched on 5 November 2013 by PSLV-C25 and entered Mars orbit in September 2014. Source: ISRO, Mars Orbiter Mission."
+ },
+ {
+  "id": "u271",
+  "exam": "upsc",
+  "subject": "Science & Tech",
+  "topic": "Space technology",
+  "question": "Chandrayaan-3 made India the first country to soft-land near which region of the Moon?",
+  "options": [
+   "South pole",
+   "Far side",
+   "North pole",
+   "Equator"
+  ],
+  "answer": 0,
+  "explanation": "Chandrayaan-3's Vikram lander touched down near the lunar south pole on 23 August 2023, now marked as National Space Day. Source: ISRO, Chandrayaan-3."
+ },
+ {
+  "id": "u272",
+  "exam": "upsc",
+  "subject": "Science & Tech",
+  "topic": "Space technology",
+  "question": "Aditya-L1 is India's mission to study:",
+  "options": [
+   "Mars",
+   "The Sun",
+   "Venus",
+   "Asteroids"
+  ],
+  "answer": 1,
+  "explanation": "Aditya-L1, launched in September 2023, observes the Sun from a halo orbit around the Lagrange point L1, about 1.5 million km from Earth. Source: ISRO, Aditya-L1."
+ },
+ {
+  "id": "u273",
+  "exam": "upsc",
+  "subject": "Science & Tech",
+  "topic": "Space technology",
+  "question": "Which of the following is India's regional navigation satellite system?",
+  "options": [
+   "GAGAN",
+   "NavIC",
+   "GLONASS",
+   "Galileo"
+  ],
+  "answer": 1,
+  "explanation": "NavIC (IRNSS) covers India and about 1,500 km around it. GAGAN is a GPS augmentation system for aviation; GLONASS is Russian and Galileo is European. Source: ISRO."
+ },
+ {
+  "id": "u274",
+  "exam": "upsc",
+  "subject": "Science & Tech",
+  "topic": "Defence and nuclear technology",
+  "question": "BrahMos is a supersonic cruise missile developed jointly by India and:",
+  "options": [
+   "Russia",
+   "France",
+   "Israel",
+   "United States"
+  ],
+  "answer": 0,
+  "explanation": "BrahMos is an India-Russia joint venture; the name comes from the Brahmaputra and Moskva rivers. Source: BrahMos Aerospace; DRDO."
+ },
+ {
+  "id": "u275",
+  "exam": "upsc",
+  "subject": "Science & Tech",
+  "topic": "Defence and nuclear technology",
+  "question": "In a nuclear reactor, the function of a moderator is to:",
+  "options": [
+   "Cool the reactor",
+   "Absorb all neutrons",
+   "Slow down fast neutrons",
+   "Produce uranium"
+  ],
+  "answer": 2,
+  "explanation": "Moderators such as heavy water or graphite slow neutrons so they can sustain fission. Control rods (boron, cadmium) absorb neutrons. Source: NCERT Physics Class 12, chapter Nuclei."
+ },
+ {
+  "id": "u276",
+  "exam": "upsc",
+  "subject": "Science & Tech",
+  "topic": "Biotechnology",
+  "question": "Monoclonal antibodies are produced using:",
+  "options": [
+   "Hybridoma cells",
+   "Red blood cells",
+   "Viruses only",
+   "Plant cells"
+  ],
+  "answer": 0,
+  "explanation": "Hybridoma cells, made by fusing antibody-producing B cells with myeloma cells, produce identical antibodies against one target. Source: NCERT Biology Class 12; Nobel Prize in Physiology or Medicine 1984."
+ },
+ {
+  "id": "u277",
+  "exam": "upsc",
+  "subject": "Science & Tech",
+  "topic": "Biotechnology",
+  "question": "Bt cotton is genetically modified to resist:",
+  "options": [
+   "Drought",
+   "Fungal disease",
+   "Frost",
+   "Bollworm pests"
+  ],
+  "answer": 3,
+  "explanation": "Bt cotton carries a gene from the bacterium Bacillus thuringiensis that makes a protein toxic to bollworms. It is the only GM crop approved for commercial farming in India. Source: NCERT Biology Class 12, chapter Biotechnology and its Applications."
+ },
+ {
+  "id": "u278",
+  "exam": "upsc",
+  "subject": "Science & Tech",
+  "topic": "Health and diseases",
+  "question": "Which vaccine is given at birth in India to protect against tuberculosis?",
+  "options": [
+   "MMR",
+   "BCG",
+   "DPT",
+   "OPV"
+  ],
+  "answer": 1,
+  "explanation": "BCG (Bacillus Calmette-Guérin) is given at birth under the Universal Immunisation Programme. Source: Ministry of Health and Family Welfare, National Immunisation Schedule."
+ },
+ {
+  "id": "u279",
+  "exam": "upsc",
+  "subject": "Science & Tech",
+  "topic": "Health and diseases",
+  "question": "Malaria is caused by:",
+  "options": [
+   "A bacterium",
+   "A protozoan (Plasmodium)",
+   "A fungus",
+   "A virus"
+  ],
+  "answer": 1,
+  "explanation": "Malaria is caused by Plasmodium protozoa, spread by female Anopheles mosquitoes. Source: NCERT Biology Class 12, chapter Human Health and Disease; WHO malaria fact sheet."
+ },
+ {
+  "id": "u280",
+  "exam": "upsc",
+  "subject": "Science & Tech",
+  "topic": "Health and diseases",
+  "question": "Goitre is mainly caused by deficiency of:",
+  "options": [
+   "Iodine",
+   "Iron",
+   "Zinc",
+   "Calcium"
+  ],
+  "answer": 0,
+  "explanation": "Lack of iodine affects the thyroid gland and causes goitre, which is why salt is iodised in India. Source: NCERT Science Class 10, chapter Control and Coordination."
+ },
+ {
+  "id": "u281",
+  "exam": "upsc",
+  "subject": "Science & Tech",
+  "topic": "Everyday science",
+  "question": "Which gas is mainly responsible for the smell in LPG cylinders to detect leaks?",
+  "options": [
+   "Carbon monoxide",
+   "Methane",
+   "Butane itself",
+   "Ethyl mercaptan (ethanethiol) added to the gas"
+  ],
+  "answer": 3,
+  "explanation": "LPG (mainly butane and propane) has no smell, so ethyl mercaptan is added to make leaks easy to notice. Source: Indian Oil Corporation, LPG safety guide."
+ },
+ {
+  "id": "u282",
+  "exam": "upsc",
+  "subject": "Science & Tech",
+  "topic": "Everyday science",
+  "question": "The sky appears blue because of:",
+  "options": [
+   "Scattering of light by air molecules",
+   "Reflection of the ocean",
+   "Refraction in clouds",
+   "Absorption of red light by ozone"
+  ],
+  "answer": 0,
+  "explanation": "Air molecules scatter shorter blue wavelengths more than red (Rayleigh scattering). Source: NCERT Science Class 10, chapter The Human Eye and the Colourful World."
+ },
+ {
+  "id": "u283",
+  "exam": "upsc",
+  "subject": "Science & Tech",
+  "topic": "Everyday science",
+  "question": "What is the pH of pure water at 25°C?",
+  "options": [
+   "0",
+   "5",
+   "7",
+   "14"
+  ],
+  "answer": 2,
+  "explanation": "Pure water is neutral with pH 7 at 25°C. Acids are below 7 and bases above. Source: NCERT Science Class 10, chapter Acids, Bases and Salts."
+ },
+ {
+  "id": "u284",
+  "exam": "upsc",
+  "subject": "Science & Tech",
+  "topic": "ICT and emerging tech",
+  "question": "Which of the following is India's unified payments system run by NPCI?",
+  "options": [
+   "SWIFT",
+   "NEFT",
+   "RTGS",
+   "UPI"
+  ],
+  "answer": 3,
+  "explanation": "UPI was launched in 2016 by the National Payments Corporation of India. RTGS and NEFT are run by the RBI. Source: National Payments Corporation of India."
+ },
+ {
+  "id": "u285",
+  "exam": "upsc",
+  "subject": "Science & Tech",
+  "topic": "ICT and emerging tech",
+  "question": "A 'qubit' is the basic unit of information in:",
+  "options": [
+   "Cloud computing",
+   "Quantum computing",
+   "Blockchain",
+   "5G networks"
+  ],
+  "answer": 1,
+  "explanation": "A qubit can be in a superposition of 0 and 1. India's National Quantum Mission was approved in 2023. Source: Department of Science and Technology, National Quantum Mission."
+ },
+ {
+  "id": "u286",
+  "exam": "upsc",
+  "subject": "Science & Tech",
+  "topic": "ICT and emerging tech",
+  "question": "5G mobile networks mainly offer which advantage over 4G?",
+  "options": [
+   "Lower data speeds",
+   "Use only of satellite links",
+   "Higher speed and lower latency",
+   "No need for spectrum"
+  ],
+  "answer": 2,
+  "explanation": "5G offers much higher data rates, lower latency and more connected devices. India launched 5G services in October 2022. Source: Department of Telecommunications."
+ },
+ {
+  "id": "u287",
+  "exam": "upsc",
+  "subject": "Science & Tech",
+  "topic": "Everyday science",
+  "question": "Which of the following metals is liquid at room temperature?",
+  "options": [
+   "Mercury",
+   "Gallium",
+   "Sodium",
+   "Aluminium"
+  ],
+  "answer": 0,
+  "explanation": "Mercury is liquid at room temperature. Gallium melts at about 30°C, just above typical room temperature. Source: NCERT Science Class 10, chapter Metals and Non-metals."
+ },
+ {
+  "id": "u288",
+  "exam": "upsc",
+  "subject": "Science & Tech",
+  "topic": "Biotechnology",
+  "question": "Golden Rice is genetically modified to contain more:",
+  "options": [
+   "Protein",
+   "Iron",
+   "Vitamin A precursor (beta-carotene)",
+   "Vitamin C"
+  ],
+  "answer": 2,
+  "explanation": "Golden Rice produces beta-carotene, which the body turns into vitamin A, to fight vitamin A deficiency. Source: NCERT Biology Class 12, chapter Biotechnology and its Applications."
+ },
+ {
+  "id": "u289",
+  "exam": "upsc",
+  "subject": "Science & Tech",
+  "topic": "Space technology",
+  "question": "Gaganyaan is ISRO's programme for:",
+  "options": [
+   "A solar observatory",
+   "A Venus orbiter",
+   "India's first human spaceflight",
+   "Reusable rockets only"
+  ],
+  "answer": 2,
+  "explanation": "Gaganyaan aims to send Indian astronauts to low Earth orbit on an LVM3 rocket. Source: ISRO, Human Spaceflight Programme."
+ },
+ {
+  "id": "u290",
+  "exam": "upsc",
+  "subject": "International Relations",
+  "topic": "Groupings and institutions",
+  "question": "Which of the following countries is NOT a member of the G20?",
+  "options": [
+   "India",
+   "Saudi Arabia",
+   "Indonesia",
+   "Nigeria"
+  ],
+  "answer": 3,
+  "explanation": "G20 members are 19 countries plus the European Union and, since 2023, the African Union. Nigeria is not a member, though it is part of the African Union. India held the presidency in 2023. Source: G20 official website; Ministry of External Affairs, India."
  }
 ]
