@@ -38,6 +38,10 @@ export function PracticeView({ exam, questions, initial }: { exam: Exam; questio
     toast(on ? "Saved for revision" : "Removed");
   };
 
+  const pickSubject = (s: string | null) => { setSubject(s); setTopic(null); go(0); syncUrl(s, null); };
+  const answeredHere = set.filter((x) => x.id in progress.practice);
+  const rightHere = answeredHere.filter((x) => progress.practice[x.id]).length;
+
   return (
     <>
       <section className="hero">
@@ -45,21 +49,30 @@ export function PracticeView({ exam, questions, initial }: { exam: Exam; questio
         <h1>Practice</h1>
         <p className="muted">Untimed. Pick an answer to see the solution right away.</p>
       </section>
-      <div className="row">
-        <label htmlFor="psub" className="muted" style={{ fontSize: 13 }}>Subject</label>
-        <select id="psub" className="btn" style={{ fontWeight: 500 }} value={subject ?? ""} onChange={(e) => { const s = e.target.value || null; setSubject(s); setTopic(null); go(0); syncUrl(s, null); }}>
-          <option value="">All subjects</option>
-          {exam.subjects.map((s) => <option key={s} value={s}>{s}</option>)}
-        </select>
+      <div style={{ display: "grid", gap: 12 }}>
+        <div className="chips" role="group" aria-label="Filter by subject">
+          <button type="button" className="chip" aria-pressed={!subject} onClick={() => pickSubject(null)}>All subjects</button>
+          {exam.subjects.map((s) => (
+            <button type="button" key={s} className="chip" aria-pressed={subject === s} onClick={() => pickSubject(s)}>{s}</button>
+          ))}
+        </div>
         {topic && (
-          <span className="pill">
-            {topic}{" "}
-            <button type="button" className="linkbtn" aria-label="Clear topic filter" onClick={() => { setTopic(null); go(0); syncUrl(subject, null); }}>✕</button>
-          </span>
+          <div className="row">
+            <span className="pill">
+              Topic: {topic}
+              <button type="button" className="linkbtn" style={{ minHeight: 32, padding: "0 4px" }} aria-label="Clear topic filter" onClick={() => { setTopic(null); go(0); syncUrl(subject, null); }}>✕</button>
+            </span>
+          </div>
         )}
-        <span className="muted" style={{ marginLeft: "auto", fontSize: 13, fontVariantNumeric: "tabular-nums" }} aria-live="polite">
-          {set.length ? `Question ${idx + 1} of ${set.length}` : ""}
-        </span>
+        {set.length > 0 && (
+          <div className="qprog">
+            <div className="row">
+              <span className="muted" aria-live="polite" style={{ fontVariantNumeric: "tabular-nums" }}>Question {idx + 1} of {set.length}</span>
+              <span className="muted" style={{ fontVariantNumeric: "tabular-nums" }}>{rightHere}/{answeredHere.length} right in this set</span>
+            </div>
+            <div className="bar accent" aria-hidden="true"><i style={{ width: `${((idx + 1) / set.length) * 100}%`, transition: "width .4s var(--ease)" }} /></div>
+          </div>
+        )}
       </div>
       {q ? (
         <QuestionCard key={q.id} q={q} pick={pick} reveal saved={!!progress.saved[q.id]} onPick={answer} onToggleSave={() => toggleSave(q.id)} />
@@ -67,7 +80,7 @@ export function PracticeView({ exam, questions, initial }: { exam: Exam; questio
         <div className="card muted">No questions for this filter yet.</div>
       )}
       {q && (
-        <div className="row actions">
+        <div className="actionbar">
           <button type="button" className="btn" disabled={idx === 0} onClick={() => go(Math.max(0, idx - 1))}>Previous</button>
           <button type="button" className="btn primary" onClick={() => go((idx + 1) % set.length)}>{idx === set.length - 1 ? "Start over" : "Next question"}</button>
         </div>
