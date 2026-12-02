@@ -1,6 +1,6 @@
 ## Gyaan Labs for Android
 
-Padho · Samjho · Selection pao. SSC CGL and UPSC Prelims preparation that works fully offline: daily 10-question quiz with a streak and an optional reminder, spaced revision of every question you get wrong, mock tests with negative marking and a full analysis (time per question, accuracy by subject, silly mistakes versus concept gaps, retry wrong only), search across questions, notes, syllabus and current affairs, study notes for UPSC GS, EPW 2026 and science and tech with animated diagrams and 3D models, and saved questions. Progress is stored on the phone.
+Padho · Samjho · Selection pao. SSC CGL and UPSC Prelims preparation that works fully offline: daily 10-question quiz with a streak and an optional reminder, spaced revision of every question you get wrong, mock tests with negative marking and a full analysis (time per question, accuracy by subject, silly mistakes versus concept gaps, retry wrong only), search across questions, notes, syllabus and current affairs, study notes for UPSC GS (now with in-depth notes for every Polity topic: about 1,500 to 2,800 words each, a quick check after every section, landmark cases, exam traps, recent developments and flashcards), EPW 2026 and science and tech with animated diagrams and 3D models, and saved questions. Progress is stored on the phone.
 
 ### Install
 

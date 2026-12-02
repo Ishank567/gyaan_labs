@@ -1,5 +1,5 @@
 import "server-only";
-import { EPW, GS, SCIENCE } from "@/lib/notes";
+import { EPW, GS, SCIENCE, deepTopic } from "@/lib/notes";
 import type { ExamContent } from "@/lib/content/types";
 import type { SearchItem } from "./types";
 
@@ -38,6 +38,10 @@ export function searchIndex(contents: ExamContent[]): SearchItem[] {
   for (const s of GS.subjects)
     for (const t of s.topics)
       items.push({ k: "note", exams: null, title: t.title, sub: `GS notes · ${s.name}`, text: plain(t.html), href: `/notes/gs/${s.id}#${t.id}` });
+  for (const s of GS.subjects)
+    for (const t of s.topics)
+      for (const x of deepTopic(s.id, t.id)?.sections ?? [])
+        items.push({ k: "note", exams: null, title: x.h, sub: `In-depth notes · ${t.title}`, text: plain(x.html, 600), href: `/notes/gs/${s.id}/${t.id}#${x.id}` });
   for (const p of EPW.papers)
     for (const t of p.topics)
       items.push({ k: "note", exams: null, title: t.title, sub: `EPW notes · ${p.title}`, text: plain(t.html, 800), href: `/notes/epw#${p.id}` });

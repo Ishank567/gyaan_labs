@@ -248,8 +248,8 @@
 /* ==== Design v2: Gyaan Labs "night study" ==== */
 .nb-gs{
   --bg:#F7F3EE; --surface:#FFFFFF; --ink:#1A1233; --muted:#5E5873; --line:#E6DFF2;
-  --accent:#B4530A; --accent-soft:#FFF0E0; --indigo:#5B2EE0; --indigo-soft:#EFE9FF;
-  --good:#17804A; --good-soft:#E3F5EA; --bad:#C0263C; --bad-soft:#FCE6EA; --warn:#9A5B00; --warn-soft:#FFF2DC;
+  --accent:#A84C08; --accent-soft:#FFF0E0; --indigo:#5B2EE0; --indigo-soft:#EFE9FF;
+  --good:#137443; --good-soft:#E3F5EA; --bad:#C0263C; --bad-soft:#FCE6EA; --warn:#9A5B00; --warn-soft:#FFF2DC;
   --f-display:"Outfit",system-ui,sans-serif; --f-body:"Inter",system-ui,sans-serif; --f-hi:"Amita","Tiro Devanagari Hindi",serif;
   --night:#0E0822; --night2:#1C1240; --brand1:#7C4DFF; --brand2:#FF9B3D;
   --radius:20px; --shadow:0 1px 2px rgba(26,18,51,.05),0 12px 32px -16px rgba(60,30,140,.22);
@@ -463,3 +463,86 @@
 .nb-gs .n-gclose{position:absolute;top:12px;right:12px;min-height:44px;min-width:44px;padding:0 12px;border-radius:999px;border:1px solid var(--line);background:var(--surface);color:var(--muted);font:inherit;font-size:13px;font-weight:600;cursor:pointer}
 @media (hover:hover){.nb-gs .n-grate button:hover,.nb-gs .n-glink:hover,.nb-gs .n-gclose:hover{border-color:var(--indigo)}.nb-gs .n-grecall li button:hover{background:var(--indigo-soft)}}
 @media (prefers-reduced-motion:no-preference){.nb-gs .n-grate button,.nb-gs .n-gstart,.nb-gs .n-gnext{transition:transform .15s,border-color .15s}.nb-gs .n-grate button:active,.nb-gs .n-gstart:active,.nb-gs .n-gnext:active{transform:scale(.97)}}
+
+/* Full notes page (/notes/gs/<subject>/<topic>): a reading column with numbered sections, a check after
+   each one, and the recap and practice at the end. */
+.nb-gs .n-dprog{position:fixed;top:0;left:0;right:0;height:3px;z-index:60;pointer-events:none;padding-top:env(safe-area-inset-top,0px)}
+.nb-gs .n-dprog div{height:3px;background:var(--accent);transform:scaleX(0);transform-origin:0 50%}
+.nb-gs .n-deep{--dz:1}
+.nb-gs[data-size="s"] .n-deep{--dz:.92}
+.nb-gs[data-size="l"] .n-deep{--dz:1.14}
+.nb-gs .n-dmain{display:grid;gap:22px;min-width:0}
+.nb-gs .n-dhead{display:grid;gap:10px;padding-bottom:4px}
+.nb-gs .n-dkick{margin:0;font-size:13px;letter-spacing:.06em;text-transform:uppercase;color:var(--muted)}
+.nb-gs .n-dkick .n-num{font-family:var(--f-mono)}
+.nb-gs .n-dhead h1{font-size:clamp(28px,4.6vw,42px);letter-spacing:-.02em}
+.nb-gs .n-dmeta{display:flex;flex-wrap:wrap;gap:8px}
+.nb-gs .n-dhead .n-acts{display:flex;gap:8px;flex-wrap:wrap}
+.nb-gs .n-goals{background:var(--indigo-soft);border-radius:14px;padding:18px 20px;display:grid;gap:10px}
+.nb-gs .n-goals h2{font-size:16px;color:var(--indigo)}
+.nb-gs .n-goals ol{margin:0;padding-left:20px;display:grid;gap:4px;font-size:calc(15.5px * var(--dz))}
+.nb-gs .n-gtip{margin:0;font-size:13.5px;color:var(--muted)}
+.nb-gs .n-dsec{background:var(--surface);border:1px solid var(--line);border-radius:14px;padding:22px clamp(16px,3vw,28px);display:grid;gap:16px;scroll-margin-top:90px}
+.nb-gs .n-dsec+.n-dsec{margin-top:18px}
+.nb-gs .n-dsec>h2{font-size:clamp(20px,2.6vw,24px);display:flex;gap:12px;align-items:baseline}
+.nb-gs .n-dno{flex:none;display:inline-grid;place-items:center;width:30px;height:30px;border-radius:50%;background:var(--indigo);color:var(--surface);font-family:var(--f-mono);font-size:14px;transform:translateY(-2px)}
+.nb-gs .n-dbody{display:grid;gap:14px;font-size:calc(16.5px * var(--dz));line-height:1.72;max-width:76ch}
+.nb-gs .n-dbody p{margin:0}
+.nb-gs .n-dbody h3{font-size:calc(17px * var(--dz));margin-top:6px;color:var(--ink)}
+.nb-gs .n-dbody ul,.nb-gs .n-dbody ol{margin:0;padding-left:22px;display:grid;gap:6px}
+.nb-gs .n-dbody .n-vis{max-width:none}
+.nb-gs .n-dbody .n-tw table,.nb-gs table.n-cases{font-size:calc(14.5px * var(--dz))}
+.nb-gs .n-dbody .n-why{border-left:4px solid var(--accent);background:var(--accent-soft);border-radius:0 10px 10px 0;padding:10px 14px}
+.nb-gs .n-dbody .n-why b:first-child{color:var(--accent)}
+.nb-gs .n-dbody .n-eg{border-left:4px solid var(--good);background:var(--good-soft);border-radius:0 10px 10px 0;padding:10px 14px}
+.nb-gs .n-dbody .n-eg b:first-child{color:var(--good)}
+.nb-gs .n-dbody .n-art{font-family:var(--f-mono);font-size:.88em;background:var(--indigo-soft);color:var(--indigo);padding:1px 6px;border-radius:5px;white-space:nowrap}
+.nb-gs .n-check{margin-top:4px}
+.nb-gs table.n-cases th[scope="row"]{text-align:left;font-weight:600;white-space:normal}
+.nb-gs .n-dtraps{padding:18px 20px}
+.nb-gs .n-dtraps h2{font-size:16px;color:var(--bad);letter-spacing:.04em;text-transform:uppercase}
+.nb-gs .n-dtraps ul{font-size:calc(15px * var(--dz))}
+.nb-gs .n-now{background:var(--warn-soft);border-radius:14px;padding:18px 20px;display:grid;gap:8px}
+.nb-gs .n-now h2{font-size:16px;color:var(--warn);letter-spacing:.04em;text-transform:uppercase}
+.nb-gs .n-now ul{margin:0;padding-left:20px;display:grid;gap:6px;font-size:calc(15px * var(--dz))}
+.nb-gs #cards h2.n-cap{font-size:13px}
+.nb-gs #cards .n-deck{grid-template-columns:repeat(auto-fill,minmax(min(220px,100%),1fr))}
+.nb-gs #cards .n-flip{min-height:96px}
+.nb-gs .n-drecap{display:grid;gap:16px}
+.nb-gs .n-drecap>h2{font-size:clamp(20px,2.6vw,24px)}
+.nb-gs .n-connect{display:grid;gap:10px}
+.nb-gs .n-connect h2{font-size:18px}
+.nb-gs .n-connect ul{list-style:none;margin:0;padding:0;display:grid;gap:8px}
+.nb-gs .n-connect li{display:grid;grid-template-columns:minmax(150px,220px) minmax(0,1fr);gap:4px 14px;align-items:start;background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:10px 14px}
+@media (max-width:560px){.nb-gs .n-connect li{grid-template-columns:minmax(0,1fr)}}
+.nb-gs .n-connect a{display:grid;min-height:44px;align-content:center;text-decoration:none}
+.nb-gs .n-connect a b{font-family:var(--f-display)}
+.nb-gs .n-connect a small{color:var(--muted);font-size:12.5px}
+.nb-gs .n-connect span{font-size:14.5px;color:var(--muted);align-self:center}
+.nb-gs .n-dtoc a[aria-current]{background:var(--indigo);color:var(--surface)}
+.nb-gs .n-dtoc a[aria-current] i{color:var(--surface);opacity:.85}
+.nb-gs .n-dtoc a{min-height:36px;align-items:center}
+.nb-gs .n-dback{display:inline-flex;align-items:center;min-height:44px;margin-top:10px;font-size:13.5px;font-weight:600}
+/* Phones: the side index is replaced by a collapsible "On this page" list under the title */
+.nb-gs .n-dtocm{display:none}
+@media (max-width:860px){
+  .nb-gs aside.n-dtoc{display:none}
+  .nb-gs .n-dtocm{display:block;background:var(--surface);border:1px solid var(--line);border-radius:12px}
+  .nb-gs .n-dtocm summary{display:flex;align-items:center;gap:8px;min-height:48px;padding:0 16px;cursor:pointer;font-family:var(--f-display);font-weight:700;font-size:15px;color:var(--indigo)}
+  .nb-gs .n-dtocm summary span{font-family:var(--f-body);font-weight:500;font-size:13px;color:var(--muted)}
+  .nb-gs .n-dtocm summary::after{content:"▾";margin-left:auto;color:var(--muted)}
+  .nb-gs .n-dtocm[open] summary::after{content:"▴"}
+  .nb-gs .n-dtocm ol{list-style:none;margin:0;padding:0 8px 10px;display:grid;gap:2px}
+  .nb-gs .n-dtocm a{display:flex;gap:10px;align-items:center;min-height:44px;padding:0 8px;border-radius:8px;text-decoration:none;color:var(--ink);font-size:14.5px}
+  .nb-gs .n-dtocm a i{font-style:normal;font-family:var(--f-mono);font-size:11px;color:var(--muted);min-width:18px}
+  .nb-gs .n-dtocm a[aria-current]{background:var(--indigo-soft);color:var(--indigo);font-weight:600}
+  .nb-gs .n-dtocm summary:focus-visible{outline:2px solid var(--indigo);outline-offset:2px;border-radius:12px}
+}
+/* The link from a topic card to its full notes */
+.nb-gs a.n-deeplink{display:flex;align-items:center;gap:14px;min-height:56px;padding:12px 16px;border-radius:12px;background:var(--indigo);color:var(--surface);text-decoration:none}
+.nb-gs a.n-deeplink b{display:block;font-family:var(--f-display);font-size:16px}
+.nb-gs a.n-deeplink small{display:block;font-size:13px;opacity:.9}
+.nb-gs a.n-deeplink .n-dlico{font-size:22px}
+.nb-gs a.n-deeplink .n-dlgo{margin-left:auto;font-size:20px}
+.nb-gs a.n-deeplink:focus-visible{outline:2px solid var(--ink);outline-offset:2px}
+@media (prefers-reduced-motion:no-preference){.nb-gs a.n-deeplink .n-dlgo{transition:transform .2s}.nb-gs a.n-deeplink:hover .n-dlgo{transform:translateX(4px)}}

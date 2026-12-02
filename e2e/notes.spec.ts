@@ -132,3 +132,39 @@ test("GS: the infographic opens in a viewer and a subject quiz scores", async ({
   await expect(q.locator(".n-qo.n-right")).toHaveCount(1);
   await expect(page.locator(".n-qscore").first()).toContainText("1");
 });
+
+test("GS in-depth notes: opens from the topic card, checks score, cards flip, contents jump, and it passes axe", async ({ page }) => {
+  await prepare(page);
+  await page.goto("/notes/gs/polity");
+  await page.locator("article#p4").getByRole("link", { name: /Read the in-depth notes/ }).click();
+  await expect(page).toHaveURL(/\/notes\/gs\/polity\/p4\/?$/);
+  await expect(page.getByRole("heading", { level: 1, name: "Fundamental Rights and Duties" })).toBeVisible();
+  await expect(page.locator(".n-dsec .n-check")).toHaveCount(7);
+
+  const ck = page.locator(".n-check").first();
+  await ck.locator('.n-qo[data-ok="1"]').click();
+  await expect(ck.locator(".n-qo.n-right")).toHaveCount(1);
+  await expect(ck.locator(".n-qe")).toBeVisible();
+  const card = page.locator("#cards .n-flip").first();
+  await card.click();
+  await expect(card).toHaveAttribute("aria-pressed", "true");
+
+  // contents: a side list on wide screens, a collapsible list on phones
+  const narrow = (page.viewportSize()?.width ?? 1280) <= 860;
+  const toc = page.locator(narrow ? "details.n-dtocm" : "aside.n-dtoc");
+  if (narrow) await toc.locator("summary").click();
+  await toc.getByRole("link", { name: /Exam traps/ }).click();
+  await expect(page).toHaveURL(/#traps$/);
+  await expect(page.getByRole("heading", { name: "Exam traps" })).toBeInViewport();
+
+  await page.getByRole("button", { name: "Quick revision" }).click();
+  await expect(page.locator(".n-dbody").first()).toBeHidden();
+  await expect(page.locator(".n-check").first()).toBeVisible();
+  await settle(page);
+  const axe = await new AxeBuilder({ page }).withTags(["wcag2a", "wcag2aa", "wcag21aa"]).analyze();
+  expect(axe.violations.map((v) => v.id)).toEqual([]);
+  await page.getByRole("button", { name: "Full notes" }).click();
+  await expect(page.locator(".n-dbody").first()).toBeVisible();
+  await page.getByRole("link", { name: /Next topic/ }).click();
+  await expect(page).toHaveURL(/\/notes\/gs\/polity\/p5\/?$/);
+});

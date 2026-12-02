@@ -1,7 +1,7 @@
 import Link from "next/link";
 import "@/styles/notes.css";
 import "@/styles/notes-gs.css";
-import { GS, GS_PYQ, GS_STUDY, gsSubject, pyqCount } from "@/lib/notes";
+import { GS, GS_PYQ, GS_STUDY, deepTopic, gsSubject, pyqCount } from "@/lib/notes";
 import { QUESTIONS } from "@/lib/content/bundled";
 import { Cover } from "@/components/Art";
 import { StudyToggle } from "@/components/notes/Toggles";
@@ -119,6 +119,8 @@ export function GsSubjectView({ slug }: { slug: string }) {
             {s.topics.map((t) => {
               const st = GS_STUDY.topics[t.id];
               const pyq = pyqCount(s.id, t.id);
+              const deep = deepTopic(s.id, t.id);
+              const deepHref = deep ? `/notes/gs/${s.id}/${t.id}` : undefined;
               return (
               <article className="n-topic" id={t.id} key={t.id} aria-labelledby={`${t.id}-h`}>
                 <div className="n-thead">
@@ -133,8 +135,15 @@ export function GsSubjectView({ slug }: { slug: string }) {
                     )}
                   </div>
                 </div>
-                {st && <GuidedStudy reviewKey={`gs|${s.id}|${t.id}`} subject={s.name} syllabusTopic={t.syllabusTopic} topicId={t.id} title={t.title} recap={st.recap} quiz={st.quiz} />}
+                {st && <GuidedStudy reviewKey={`gs|${s.id}|${t.id}`} subject={s.name} syllabusTopic={t.syllabusTopic} topicId={t.id} title={t.title} recap={st.recap} quiz={st.quiz} readHref={deepHref} />}
                 {st && <StudyRecap id={t.id} s={st} />}
+                {deep && (
+                  <Link className="n-deeplink" href={deepHref!}>
+                    <span className="n-dlico" aria-hidden="true">📖</span>
+                    <span><b>Read the in-depth notes<span className="n-sr">: {t.title}</span></b><small>{deep.sections.length} sections with quick checks, cases, traps and flashcards · {deep.minutes} min</small></span>
+                    <span className="n-dlgo" aria-hidden="true">→</span>
+                  </Link>
+                )}
                 <div className="n-tbody" id={`${t.id}-body`} dangerouslySetInnerHTML={html(t.html)} />
                 {st && <StudyMains s={st} />}
                 {st && <StudyQuiz id={t.id} title={t.title} s={st} />}

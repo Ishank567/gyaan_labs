@@ -9,7 +9,8 @@ import studyJson from "@content/notes/gs-study.json";
 import pyqJson from "@content/notes/gs-pyq.json";
 import { SYLLABUS } from "@/lib/content/bundled";
 import { notesHref } from "@/lib/notes/links";
-import type { EpwNotes, GsNotes, GsPyq, GsStudy, NotesLinks, SciNotes } from "@/lib/notes/types";
+import deepPolityJson from "@content/notes/deep/polity.json";
+import type { DeepSubject, EpwNotes, GsNotes, GsPyq, GsStudy, NotesLinks, SciNotes } from "@/lib/notes/types";
 
 /* The notes are bundled with the app (web and Android), so these checks guard what ships. */
 const GS = gsJson as GsNotes, EPW = epwJson as EpwNotes, SCI = sciJson as SciNotes, LINKS = linksJson as NotesLinks;
@@ -143,5 +144,79 @@ describe("notes content", () => {
 
   it("records its sources", () => {
     for (const src of [GS.source, EPW.source, SCI.source]) expect(src.length).toBeGreaterThan(80);
+  });
+});
+
+describe("full notes pages (deep notes)", () => {
+  // mirrors GS_DEEP in src/lib/notes (server-only, so not importable here); add new subjects to both
+  const GS_DEEP: Record<string, DeepSubject> = Object.fromEntries([deepPolityJson as DeepSubject].map((d) => [d.subject, d]));
+  // ids the full notes page itself uses; section ids must not collide with them
+  const reserved = new Set(["nb-gs", "dt-h", "dt-goals", "cases", "cases-h", "traps", "traps-h", "now", "now-h", "cards", "cards-h", "recap", "recap-h", "cx-h"]);
+  const words = (h: string) => h.replace(/<[^>]+>/g, " ").split(/\s+/).filter(Boolean).length;
+  const deepTopics = Object.values(GS_DEEP).flatMap((d) => Object.entries(d.topics).map(([id, t]) => ({ subject: d.subject, id, t })));
+
+  it("covers every Polity topic and only real GS topics", () => {
+    const polity = GS.subjects.find((s) => s.id === "polity")!;
+    expect(Object.keys(GS_DEEP.polity.topics)).toEqual(polity.topics.map((t) => t.id));
+    for (const { subject, id } of deepTopics) {
+      expect(GS.subjects.find((s) => s.id === subject)?.topics.map((t) => t.id), `${subject}/${id}`).toContain(id);
+    }
+  });
+
+  it("each topic is a real long read with goals, sections, traps and flashcards", () => {
+    for (const { id, t } of deepTopics) {
+      const w = t.sections.reduce((n, s) => n + words(s.html), 0);
+      expect(w, id).toBeGreaterThanOrEqual(1200);
+      expect(t.minutes, id).toBe(Math.max(5, Math.round(w / 180)));
+      expect(t.goals.length, id).toBeGreaterThanOrEqual(3);
+      expect(t.sections.length, id).toBeGreaterThanOrEqual(5);
+      expect(t.traps.length, id).toBeGreaterThanOrEqual(5);
+      expect(t.current.length, id).toBeGreaterThanOrEqual(2);
+      expect(t.cards.length, id).toBeGreaterThanOrEqual(8);
+      expect(new Set(t.cards.map((c) => c.f)).size, id).toBe(t.cards.length);
+      for (const c of t.cases ?? []) expect(c.year, `${id} ${c.name}`).toMatch(/^\d{4}$/);
+    }
+  });
+
+  it("section ids are unique, safe and do not clash with the page's own ids", () => {
+    for (const { id, t } of deepTopics) {
+      const ids = t.sections.map((s) => s.id);
+      expect(new Set(ids).size, id).toBe(ids.length);
+      for (const s of ids) {
+        expect(s, id).toMatch(/^[a-z][a-z0-9-]*$/);
+        expect(reserved.has(s), `${id}#${s}`).toBe(false);
+      }
+    }
+  });
+
+  it("every section ends with a quick check whose answer is a real option", () => {
+    for (const { id, t } of deepTopics) {
+      for (const s of t.sections) {
+        const c = s.check;
+        expect(c, `${id}#${s.id}`).toBeTruthy();
+        expect(new Set(c!.options).size, c!.q).toBe(c!.options.length);
+        expect(c!.answer, c!.q).toBeGreaterThanOrEqual(0);
+        expect(c!.answer, c!.q).toBeLessThan(c!.options.length);
+        expect(c!.why, c!.q).toBeTruthy();
+      }
+    }
+  });
+
+  it("section HTML is safe and uses only n- classes", () => {
+    for (const { id, t } of deepTopics) {
+      for (const s of t.sections) {
+        expect(s.html, `${id}#${s.id}`).not.toMatch(/<script|<iframe|<style|\son[a-z]+=|\sid=|\sstyle=/i);
+        expect(s.html, `${id}#${s.id}`).not.toMatch(/\s(src|href)="https?:/i);
+        for (const [, cls] of s.html.matchAll(/\sclass="([^"]*)"/g)) {
+          for (const c of cls.split(/\s+/).filter(Boolean)) expect(c, `${id}#${s.id}`).toMatch(/^n-/);
+        }
+      }
+    }
+  });
+
+  it("connect-the-dots links point at real topics and records its sources", () => {
+    const ids = new Set(GS.subjects.flatMap((s) => s.topics.map((t) => t.id)));
+    for (const { id, t } of deepTopics) for (const c of t.connect) expect(ids.has(c.topic), `${id} -> ${c.topic}`).toBe(true);
+    for (const d of Object.values(GS_DEEP)) expect(d.sources.length, d.subject).toBeGreaterThanOrEqual(3);
   });
 });
