@@ -99,3 +99,32 @@ export interface GsStudy { source: string; topics: Record<string, GsStudyTopic> 
 /** Prelims question counts by theme, from content/notes/gs-pyq.json. */
 export interface PyqTheme { theme: string; n: number; topic: string }
 export interface GsPyq { source: string; years: string; subjects: Record<string, PyqTheme[]> }
+
+/** One section of a topic's full notes. `html` is trusted, Gyaan-written HTML using the n- classes. */
+export interface DeepSection {
+  id: string;
+  h: string;
+  html: string;
+  /** A one-question check after the section (retrieval practice). */
+  check?: McQ;
+}
+/** Full study notes for one GS topic, from content/notes/deep/<subject>.json. */
+export interface DeepTopic {
+  /** Estimated reading time in minutes. */
+  minutes: number;
+  /** "By the end of this page you can..." */
+  goals: string[];
+  sections: DeepSection[];
+  /** Landmark cases or key documents: name, year and what was held. */
+  cases?: { name: string; year: string; held: string }[];
+  /** Statements UPSC uses to trap you, each with the correct position. */
+  traps: string[];
+  hook?: string;
+  /** Developments from 2023 onwards worth knowing for the exam. */
+  current: string[];
+  /** Links to other GS topics, by topic id, with the reason. */
+  connect: { topic: string; why: string }[];
+  /** Flashcards: front (question or term) and back (answer). */
+  cards: { f: string; b: string }[];
+}
+export interface DeepSubject { subject: string; sources: string[]; topics: Record<string, DeepTopic> }

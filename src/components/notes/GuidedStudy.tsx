@@ -30,8 +30,10 @@ function when(due: string) {
  * 3. Recall the recap lines from memory before seeing them (retrieval practice).
  * 4. Rate how well you know it; the topic comes back for review after a growing gap (spaced repetition).
  */
-export function GuidedStudy({ reviewKey, subject, syllabusTopic, topicId, title, recap, quiz }: {
+export function GuidedStudy({ reviewKey, subject, syllabusTopic, topicId, title, recap, quiz, readHref }: {
   reviewKey: string; subject: string; syllabusTopic: string; topicId: string; title: string; recap: string[]; quiz: McQ[];
+  /** Where the Read step sends you: the topic's in-depth notes page when it has one, else the card body. */
+  readHref?: string;
 }) {
   const { progress, update, touchDay, toast } = useProgress();
   const [open, setOpen] = useState(false);
@@ -117,7 +119,7 @@ export function GuidedStudy({ reviewKey, subject, syllabusTopic, topicId, title,
                 <h3 id={`${id}-h`} ref={heading} tabIndex={-1}>Read the card</h3>
                 <p className="n-gnote">Read the points, the visual and the exam traps below. Ask yourself why each fact is true, not just what it is.</p>
                 <div className="n-gnav">
-                  <a className="n-glink" href={`#${topicId}-body`}>Go to the notes</a>
+                  <a className="n-glink" href={readHref ?? `#${topicId}-body`}>{readHref ? "Open the in-depth notes" : "Go to the notes"}</a>
                   <button type="button" className="n-gnext" onClick={() => go(2)}>I have read it</button>
                 </div>
               </>

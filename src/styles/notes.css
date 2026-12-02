@@ -65,7 +65,9 @@ main.wrap:has(.nb-wide)>*,.nb-wide{min-width:0}
 
 /* Quick revision: keep what you revise from, hide long explanations and diagrams */
 .nb-gs[data-rev] .n-tbody>:not(.n-lede,.n-traps,.n-hook),
-.nb-gs[data-rev] .n-mains,.nb-gs[data-rev] .n-trend{display:none}
+.nb-gs[data-rev] .n-mains,.nb-gs[data-rev] .n-trend,
+.nb-gs[data-rev] .n-dbody,.nb-gs[data-rev] .n-gtip,.nb-gs[data-rev] .n-connect{display:none}
+.nb-gs[data-rev] .n-dsec{gap:10px;padding-block:16px}
 .nb-gs[data-rev] article.n-topic{gap:12px;padding-block:18px}
 .nb-epw[data-rev] .n-topic .n-vis,.nb-epw[data-rev] .n-t-img{display:none}
 .nb-epw[data-rev] .n-topic{grid-template-columns:minmax(0,1fr)}
