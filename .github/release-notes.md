@@ -12,6 +12,6 @@ Requires Android 7.0 or newer.
 
 ### Updating
 
-From version 1.4.0 the app is signed with a permanent Gyaan Labs key, so each new version installs over the previous one and keeps your progress.
+From version 1.5.0 the app is signed with a permanent Gyaan Labs key, so each new version installs over the previous one and keeps your progress.
 
-Coming from version 1.3.0 or older? Those test builds used a temporary key, so uninstall the old app once before installing this one. Uninstalling clears progress saved on the phone (progress in a signed-in account is kept).
+Coming from version 1.4.0 or older? Those test builds used a temporary key, so uninstall the old app once before installing this one. Uninstalling clears progress saved on the phone (progress in a signed-in account is kept).

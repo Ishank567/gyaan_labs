@@ -58,7 +58,7 @@ export function MockAnalysis({ attempt, questions, onRetry }: { attempt: Attempt
               )}
             </>
           ) : (
-            <p className="muted st-note">Time per question is recorded for tests taken from version 1.4 on.</p>
+            <p className="muted st-note">Time per question is recorded for tests taken from version 1.5 on.</p>
           )}
         </div>
         <div className="card">

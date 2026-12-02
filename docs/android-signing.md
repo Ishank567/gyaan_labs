@@ -1,8 +1,8 @@
 # Android signing key
 
 Android only installs an update over an installed app when both APKs are signed with the same key.
-Until v1.3.0 every CI build signed the APK with a fresh debug key, so each new version had to be
-uninstalled first, which wiped the progress saved on the phone. From v1.4.0 the Android workflow signs
+Until v1.4.0 every CI build signed the APK with a fresh debug key, so each new version had to be
+uninstalled first, which wiped the progress saved on the phone. From v1.5.0 the Android workflow signs
 release APKs with one permanent key kept in GitHub secrets.
 
 ## What to keep safe
@@ -50,8 +50,8 @@ base64 -w0 gyaan-release.jks   # macOS: base64 -i gyaan-release.jks
 
 ## Moving to the new key
 
-Phones with v1.3.0 or older (debug key) must uninstall once before installing v1.4.0. Every version
+Phones with v1.4.0 or older (debug key) must uninstall once before installing v1.5.0. Every version
 after that installs over the previous one and keeps progress. Students who sign in keep their progress
 in their account either way.
 
-To check which key signed an APK: `apksigner verify --print-certs gyaan-labs-1.4.0.apk`.
+To check which key signed an APK: `apksigner verify --print-certs gyaan-labs-1.5.0.apk`.

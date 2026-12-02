@@ -1,6 +1,6 @@
 import type { ExamId, Mock, Question } from "./content/types";
 
-/** ms: time spent on the question during the test (absent on attempts saved before v1.4). */
+/** ms: time spent on the question during the test (absent on attempts saved before v1.5). */
 export interface Response { id: string; choice: number | null; ms?: number }
 export interface SectionScore { n: number; ok: number; score: number }
 export interface Attempt {
