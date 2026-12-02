@@ -12,8 +12,14 @@ export interface Progress {
   history: Attempt[];
   /** Spaced-review schedule for notes topics studied in guided mode, keyed like "gs|polity|p4". */
   review: Record<string, Review>;
+  /** Daily quiz results: correct answers out of DAILY_SIZE, keyed like "upsc|2026-12-02". */
+  quiz: Record<string, number>;
+  /** Mock mistake tags, keyed like "<attemptId>|<questionId>": "s" silly mistake, "c" concept gap. */
+  tags: Record<string, MistakeTag>;
   updatedAt: number;
 }
+
+export type MistakeTag = "s" | "c";
 
 /** Leitner-style box: higher boxes come back less often. due is a local date (YYYY-MM-DD). */
 export interface Review { b: number; due: string; at: number }
@@ -36,7 +42,78 @@ export function dueReviews(review: Record<string, Review>, today = new Date()): 
   return Object.entries(review).filter(([, r]) => r.due <= t).sort((a, b) => a[1].due.localeCompare(b[1].due)).map(([k]) => k);
 }
 
-export const emptyProgress = (): Progress => ({ v: 1, done: {}, saved: {}, practice: {}, days: [], history: [], review: {}, updatedAt: 0 });
+export const emptyProgress = (): Progress => ({ v: 1, done: {}, saved: {}, practice: {}, days: [], history: [], review: {}, quiz: {}, tags: {}, updatedAt: 0 });
+
+/* ---------- Wrong-answer revision ----------
+   A question answered wrongly anywhere (practice, daily quiz, mock) joins the same spaced-review
+   store as notes topics, under the key "q|<id>". It comes back after 1, 3 and 7 days; a wrong answer
+   on revision restarts it at 1 day, and a right answer at the 7-day step marks it learnt. */
+export const qKey = (id: string) => `q|${id}`;
+/** Box value for a learnt question; its due date never arrives. */
+export const LEARNT = 99;
+const NEVER = "9999-12-31";
+
+export function recordAnswers(review: Record<string, Review>, results: { id: string; ok: boolean }[], now = new Date()): Record<string, Review> {
+  const out = { ...review };
+  const today = dayKey(now);
+  for (const { id, ok } of results) {
+    const k = qKey(id);
+    const prev = out[k];
+    if (!ok) out[k] = scheduleReview(prev && prev.b !== LEARNT ? prev : undefined, 0, now);
+    // A right answer only counts once the question is due, so early luck does not skip a step.
+    else if (prev && prev.b !== LEARNT && prev.due <= today) out[k] = prev.b >= 2 ? { b: LEARNT, due: NEVER, at: now.getTime() } : scheduleReview(prev, 2, now);
+  }
+  return out;
+}
+
+/** Question ids due for revision today, most overdue first. */
+export const dueQuestions = (review: Record<string, Review>, today = new Date()) => dueReviews(review, today).filter((k) => k.startsWith("q|")).map((k) => k.slice(2));
+
+/** Questions in revision that are not yet learnt (due now or later). */
+export const inRevision = (review: Record<string, Review>) => Object.entries(review).filter(([k, r]) => k.startsWith("q|") && r.b !== LEARNT).length;
+
+/* ---------- Daily quiz ---------- */
+export const DAILY_SIZE = 10;
+export const quizKey = (exam: ExamId, day = dayKey()) => `${exam}|${day}`;
+
+function hash(s: string): number {
+  let h = 2166136261;
+  for (let i = 0; i < s.length; i++) { h ^= s.charCodeAt(i); h = Math.imul(h, 16777619); }
+  return h >>> 0;
+}
+/** Small seeded PRNG (mulberry32), so everyone gets the same quiz on a given day. */
+function rng(seed: number) {
+  return () => {
+    seed = (seed + 0x6d2b79f5) | 0;
+    let t = Math.imul(seed ^ (seed >>> 15), 1 | seed);
+    t = (t + Math.imul(t ^ (t >>> 7), 61 | t)) ^ t;
+    return ((t ^ (t >>> 14)) >>> 0) / 4294967296;
+  };
+}
+
+/**
+ * Today's quiz: a shuffle seeded by exam and date, preferring questions not yet attempted,
+ * then spreading across subjects so one subject does not take all ten places.
+ */
+export function dailyPick<Q extends { id: string; subject: string }>(questions: Q[], exam: ExamId, day: string, attempted: Record<string, boolean> = {}, n = DAILY_SIZE): Q[] {
+  const r = rng(hash(`${exam}|${day}`));
+  const order = questions.map((q) => ({ q, k: r() })).sort((a, b) => a.k - b.k).map((x) => x.q);
+  // Round-robin across subjects, first over unattempted questions, then over the rest.
+  const spread = (list: Q[]) => {
+    const bySubject = new Map<string, Q[]>();
+    for (const q of list) bySubject.set(q.subject, [...(bySubject.get(q.subject) ?? []), q]);
+    const lists = [...bySubject.values()];
+    const out: Q[] = [];
+    for (let k = 0; out.length < list.length; k++) for (const l of lists) if (k < l.length) out.push(l[k]);
+    return out;
+  };
+  const out = [...spread(order.filter((q) => !(q.id in attempted))), ...spread(order.filter((q) => q.id in attempted))].slice(0, n);
+  return out;
+}
+
+/** Consecutive days with a finished daily quiz for this exam. */
+export const quizStreak = (quiz: Record<string, number>, exam: ExamId, today = new Date()) =>
+  streak(Object.keys(quiz).filter((k) => k.startsWith(`${exam}|`)).map((k) => k.slice(exam.length + 1)), today);
 
 export const topicKey = (exam: ExamId, subject: string, topic: string) => `${exam}|${subject}|${topic}`;
 
@@ -107,6 +184,8 @@ export function mergeProgress(a: Progress, b: Progress): Progress {
     days: [...new Set([...older.days, ...newer.days])].sort(),
     history: [...hist.values()].sort((x, y) => x.at - y.at).slice(-200),
     review: mergeReview(older.review, newer.review),
+    quiz: mergeMax(older.quiz, newer.quiz),
+    tags: { ...older.tags, ...newer.tags },
     updatedAt: Math.max(a.updatedAt, b.updatedAt),
   };
 }
@@ -117,6 +196,19 @@ function mergeReview(a: Record<string, Review>, b: Record<string, Review>): Reco
   for (const [k, r] of Object.entries(b)) if (!out[k] || r.at >= out[k].at) out[k] = r;
   return out;
 }
+
+function mergeMax(a: Record<string, number>, b: Record<string, number>): Record<string, number> {
+  const out = { ...a };
+  for (const [k, v] of Object.entries(b)) out[k] = Math.max(out[k] ?? 0, v);
+  return out;
+}
+
+function sanitizeMap<T>(x: unknown, ok: (v: unknown) => v is T): Record<string, T> {
+  if (!x || typeof x !== "object" || Array.isArray(x)) return {};
+  return Object.fromEntries(Object.entries(x as Record<string, unknown>).filter(([, v]) => ok(v))) as Record<string, T>;
+}
+const isCount = (v: unknown): v is number => typeof v === "number" && v >= 0 && v <= 100;
+const isTag = (v: unknown): v is MistakeTag => v === "s" || v === "c";
 
 function sanitizeReview(x: unknown): Record<string, Review> {
   if (!x || typeof x !== "object" || Array.isArray(x)) return {};
@@ -141,6 +233,8 @@ export function sanitizeProgress(raw: unknown): Progress {
     days: Array.isArray(r.days) ? r.days.filter((d) => typeof d === "string") : [],
     history: Array.isArray(r.history) ? r.history.filter((h) => h && typeof h === "object" && Array.isArray(h.responses)) : [],
     review: sanitizeReview(r.review),
+    quiz: sanitizeMap(r.quiz, isCount),
+    tags: sanitizeMap(r.tags, isTag),
     updatedAt: typeof r.updatedAt === "number" ? r.updatedAt : 0,
   };
 }

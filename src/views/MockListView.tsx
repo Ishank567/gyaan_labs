@@ -35,7 +35,7 @@ export function MockListView({ exam, mocks }: { exam: Exam; mocks: Mock[] }) {
           <p className="eyebrow">Past attempts</p>
           <div className="tablewrap">
             <table className="pattern">
-              <thead><tr><th scope="col">Test</th><th scope="col">Date</th><th scope="col">Score</th><th scope="col">Accuracy</th></tr></thead>
+              <thead><tr><th scope="col">Test</th><th scope="col">Date</th><th scope="col">Score</th><th scope="col">Accuracy</th><th scope="col"><span className="sr">Analysis</span></th></tr></thead>
               <tbody>
                 {hist.slice().reverse().map((h) => (
                   <tr key={h.id}>
@@ -43,6 +43,7 @@ export function MockListView({ exam, mocks }: { exam: Exam; mocks: Mock[] }) {
                     <td>{new Date(h.at).toLocaleDateString("en-IN", { day: "numeric", month: "short" })}</td>
                     <td>{h.score.toFixed(2)} / {h.max}</td>
                     <td>{h.accuracy}%</td>
+                    <td><Link className="linkbtn" href={`/analysis?a=${encodeURIComponent(h.id)}`} aria-label={`Analyse ${h.name}`}>Analyse</Link></td>
                   </tr>
                 ))}
               </tbody>

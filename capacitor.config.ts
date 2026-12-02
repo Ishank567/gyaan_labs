@@ -9,6 +9,7 @@ const config: CapacitorConfig = {
   android: { allowMixedContent: false },
   plugins: {
     SplashScreen: { launchShowDuration: 1500, launchAutoHide: true, backgroundColor: "#120A2E", androidScaleType: "CENTER_CROP", showSpinner: false },
+    LocalNotifications: { smallIcon: "ic_stat_gyaan", iconColor: "#6236E8" },
   },
 };
 

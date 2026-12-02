@@ -1,6 +1,7 @@
 import type { ExamId, Mock, Question } from "./content/types";
 
-export interface Response { id: string; choice: number | null }
+/** ms: time spent on the question during the test (absent on attempts saved before v1.5). */
+export interface Response { id: string; choice: number | null; ms?: number }
 export interface SectionScore { n: number; ok: number; score: number }
 export interface Attempt {
   id: string;
@@ -28,6 +29,8 @@ export function scoreTest(args: {
   questions: Question[];
   answers: Record<string, number | undefined>;
   timeUsedMs: number;
+  /** Milliseconds spent on each question, by id. */
+  times?: Record<string, number>;
   at?: number;
   id?: string;
 }): Attempt {
@@ -39,7 +42,8 @@ export function scoreTest(args: {
     const a = answers[q.id];
     const sec = (sections[q.subject] ??= { n: 0, ok: 0, score: 0 });
     sec.n++;
-    responses.push({ id: q.id, choice: a === undefined ? null : a });
+    const ms = args.times?.[q.id];
+    responses.push({ id: q.id, choice: a === undefined ? null : a, ...(ms !== undefined ? { ms: Math.round(ms) } : {}) });
     if (a === undefined) continue;
     if (a === q.answer) { correct++; sec.ok++; sec.score = round2(sec.score + mock.positive); }
     else { wrong++; sec.score = round2(sec.score - mock.negative); }
