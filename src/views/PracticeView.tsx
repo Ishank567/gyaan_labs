@@ -4,6 +4,7 @@ import { usePathname, useRouter } from "next/navigation";
 import { useProgress } from "@/lib/progress/provider";
 import type { Exam, Question } from "@/lib/content/types";
 import { QuestionCard } from "@/components/QuestionCard";
+import { haptic } from "@/lib/haptics";
 
 export function PracticeView({ exam, questions, initial }: { exam: Exam; questions: Question[]; initial: { subject: string | null; topic: string | null } }) {
   const { progress, update, touchDay, toast } = useProgress();
@@ -29,6 +30,7 @@ export function PracticeView({ exam, questions, initial }: { exam: Exam; questio
   const answer = (choice: number) => {
     if (!q || pick !== null) return;
     setPick(choice);
+    haptic(choice === q.answer ? "success" : "error");
     update((p) => ({ ...p, practice: { ...p.practice, [q.id]: choice === q.answer } }));
     touchDay();
   };

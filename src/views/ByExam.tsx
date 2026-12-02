@@ -12,8 +12,9 @@ import { SavedView } from "./SavedView";
 import { DailyView } from "./DailyView";
 import { ReviseView } from "./ReviseView";
 import { AnalysisView } from "./AnalysisView";
+import { ProgressView } from "./ProgressView";
 
-export type ViewName = "home" | "syllabus" | "practice" | "mock" | "test" | "affairs" | "saved" | "daily" | "revise" | "analysis";
+export type ViewName = "home" | "syllabus" | "practice" | "mock" | "test" | "affairs" | "saved" | "daily" | "revise" | "analysis" | "progress";
 
 /**
  * Used by the static Android build: every exam's content ships with the page and the
@@ -47,6 +48,8 @@ export function ByExam({ view, data, mockId }: { view: ViewName; data: Record<Ex
       return <ReviseView key={exam} exam={c.exam} questions={c.questions} />;
     case "analysis":
       return <AnalysisFromUrl c={c} />;
+    case "progress":
+      return <ProgressView key={exam} exam={c.exam} syllabus={c.syllabus} questions={c.questions.map(({ id, subject, answer }) => ({ id, subject, answer }))} />;
   }
 }
 

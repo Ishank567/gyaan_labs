@@ -10,6 +10,7 @@ import { useProgress } from "@/lib/progress/provider";
 import { hasSupabase } from "@/lib/supabase/env";
 import { EASE, prefersReducedMotion } from "@/lib/motion";
 import { Icon, type IconName } from "./Icons";
+import { haptic, hapticsOn, setHapticsOn } from "@/lib/haptics";
 
 type Tab = { href: string; label: string; short?: string; icon: IconName };
 const TABS: Tab[] = [
@@ -24,6 +25,7 @@ const TABS: Tab[] = [
 /* Phones get a thumb-reach dock with the four daily destinations; the rest live in the "More" sheet. */
 const DOCK = ["/", "/notes", "/practice", "/mock"];
 const MORE: Tab[] = [
+  { href: "/progress", label: "Your progress", icon: "chart" },
   { href: "/daily", label: "Daily quiz", icon: "quiz" },
   { href: "/revise", label: "Revise mistakes", icon: "review" },
   ...TABS.filter((t) => !DOCK.includes(t.href)),
@@ -35,6 +37,10 @@ export function Header() {
   const { exam, setExam, pending } = useExam();
   const { toast, user } = useProgress();
   const [sheet, setSheet] = useState(false);
+  const [buzz, setBuzz] = useState(true);
+  // eslint-disable-next-line react-hooks/set-state-in-effect
+  useEffect(() => setBuzz(hapticsOn()), [sheet]);
+  const toggleBuzz = () => { const on = !buzz; setHapticsOn(on); setBuzz(on); if (on) haptic("success"); };
   const dlg = useRef<HTMLDialogElement>(null);
   const panel = useRef<HTMLDivElement>(null);
   const active = (href: string) => (href === "/" ? path === "/" : path.startsWith(href));
@@ -151,6 +157,16 @@ export function Header() {
                 <span className="li-t">About Gyaan Labs</span>
                 <Icon name="chevron" size={18} className="li-chev" />
               </Link>
+            </li>
+          </ul>
+          <h3 className="sheet-sub">Settings</h3>
+          <ul className="list">
+            <li>
+              <button type="button" className="li li-btn" role="switch" aria-checked={buzz} onClick={toggleBuzz}>
+                <span className="li-ic"><Icon name="vibrate" size={22} /></span>
+                <span className="li-t">Vibration feedback<small>A light buzz on taps, right and wrong answers and timer warnings</small></span>
+                <span className="switch" aria-hidden="true"><i /></span>
+              </button>
             </li>
           </ul>
         </div>

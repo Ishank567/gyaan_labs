@@ -2,6 +2,7 @@
 import { createContext, useCallback, useContext, useEffect, useMemo, useRef, useState, type ReactNode } from "react";
 import type { User } from "@supabase/supabase-js";
 import { browserClient } from "@/lib/supabase/client";
+import { haptic } from "@/lib/haptics";
 import { dayKey, emptyProgress, mergeProgress, sanitizeProgress, type Progress } from "@/lib/stats";
 import type { Attempt } from "@/lib/scoring";
 
@@ -110,7 +111,11 @@ export function ProgressProvider({ children }: { children: ReactNode }) {
 
   const touchDay = useCallback(() => {
     const d = dayKey();
-    update((p) => (p.days.includes(d) ? p : { ...p, days: [...p.days, d] }));
+    update((p) => {
+      if (p.days.includes(d)) return p;
+      haptic("streak"); // first study action of the day keeps the streak alive
+      return { ...p, days: [...p.days, d] };
+    });
   }, [update]);
 
   const recordAttempt = useCallback(

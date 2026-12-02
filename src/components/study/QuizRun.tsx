@@ -4,6 +4,7 @@ import type { Question } from "@/lib/content/types";
 import { useProgress } from "@/lib/progress/provider";
 import { QuestionCard } from "@/components/QuestionCard";
 import "@/styles/study.css";
+import { haptic } from "@/lib/haptics";
 
 export interface QuizResult { id: string; ok: boolean }
 
@@ -12,8 +13,10 @@ export interface QuizResult { id: string; ok: boolean }
  * Each answer is reported as it happens (so leaving halfway still counts), and the end screen
  * lists what was right and wrong.
  */
-export function QuizRun({ questions, onAnswer, onFinish, summary }: {
+export function QuizRun({ questions, onAnswer, onFinish, summary, flash }: {
   questions: Question[];
+  /** Flashcard look: each question deals in like a card from a stack. */
+  flash?: boolean;
   onAnswer: (r: QuizResult) => void;
   onFinish?: (results: QuizResult[]) => void;
   summary?: (results: QuizResult[]) => ReactNode;
@@ -30,6 +33,7 @@ export function QuizRun({ questions, onAnswer, onFinish, summary }: {
     if (!q || pick !== null) return;
     setPick(choice);
     const r = { id: q.id, ok: choice === q.answer };
+    haptic(r.ok ? "success" : "error");
     setResults((rs) => [...rs, r]);
     onAnswer(r);
   };
@@ -84,7 +88,15 @@ export function QuizRun({ questions, onAnswer, onFinish, summary }: {
           })}
         </ol>
       </div>
-      <QuestionCard key={q.id} q={q} pick={pick} reveal saved={!!progress.saved[q.id]} onPick={answer} onToggleSave={() => toggleSave(q.id)} />
+      {flash ? (
+        <div className={`flash-stack${questions.length - i > 2 ? " deep" : questions.length - i > 1 ? " one" : ""}`}>
+          <div className="flash-card" key={q.id}>
+            <QuestionCard q={q} pick={pick} reveal saved={!!progress.saved[q.id]} onPick={answer} onToggleSave={() => toggleSave(q.id)} />
+          </div>
+        </div>
+      ) : (
+        <QuestionCard key={q.id} q={q} pick={pick} reveal saved={!!progress.saved[q.id]} onPick={answer} onToggleSave={() => toggleSave(q.id)} />
+      )}
       {pick !== null && (
         <div className="row actions">
           <button type="button" className="btn primary" onClick={next}>{i < questions.length - 1 ? "Next question" : "See result"}</button>
