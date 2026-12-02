@@ -17,7 +17,7 @@ export function NativeShell() {
       ]);
       const dark = matchMedia("(prefers-color-scheme: dark)").matches;
       StatusBar.setStyle({ style: dark ? Style.Dark : Style.Light }).catch(() => {});
-      StatusBar.setBackgroundColor({ color: dark ? "#120A2E" : "#FFFFFF" }).catch(() => {});
+      StatusBar.setBackgroundColor({ color: dark ? "#0B0718" : "#F4F2F9" }).catch(() => {});
       SplashScreen.hide().catch(() => {});
       const h = await App.addListener("backButton", ({ canGoBack }) => {
         if (canGoBack && location.pathname !== "/") router.back();

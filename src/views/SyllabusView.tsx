@@ -24,6 +24,22 @@ export function SyllabusView({ exam, syllabus, practiced }: { exam: Exam; syllab
         <h1>Syllabus tracker</h1>
         <p className="muted">Tick a topic when you have studied it. Open the full notes for a topic, or practise its questions.</p>
       </section>
+      {(() => {
+        const done = syllabus.filter((t) => progress.done[topicKey(exam.id, t.subject, t.topic)]).length;
+        const pct = syllabus.length ? Math.round((done / syllabus.length) * 100) : 0;
+        return (
+          <div className="card widget">
+            <div className="row" style={{ justifyContent: "space-between", alignItems: "flex-end" }}>
+              <div>
+                <p className="eyebrow">Overall</p>
+                <p className="w-lab" style={{ marginTop: 6 }}>{done} of {syllabus.length} topics studied</p>
+              </div>
+              <span className="dot-num w-num" aria-hidden="true">{pct}<small>%</small></span>
+            </div>
+            <div className="bar accent" role="progressbar" aria-label="Syllabus progress" aria-valuenow={pct} aria-valuemin={0} aria-valuemax={100}><i style={{ width: `${pct}%` }} /></div>
+          </div>
+        );
+      })()}
       <div>
         {[...groups.entries()].map(([subject, topics]) => {
           const d = topics.filter((t) => progress.done[topicKey(exam.id, subject, t.topic)]).length;
