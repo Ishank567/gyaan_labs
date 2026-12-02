@@ -37,14 +37,14 @@ async function drawCard(a: Attempt, exam: string): Promise<Blob | null> {
   const dot = `"Doto", ${sans}`;
 
   const bg = g.createLinearGradient(0, 0, W, H);
-  bg.addColorStop(0, "#120A2E"); bg.addColorStop(1, "#2A1670");
+  bg.addColorStop(0, "#0F1A2E"); bg.addColorStop(1, "#1E2D4D");
   g.fillStyle = bg; g.fillRect(0, 0, W, H);
   // dot-matrix texture
   g.fillStyle = "rgba(255,255,255,.05)";
   for (let y = 30; y < H; y += 36) for (let x = 30; x < W; x += 36) { g.beginPath(); g.arc(x, y, 2.5, 0, 7); g.fill(); }
   // glow
   const glow = g.createRadialGradient(W / 2, 560, 40, W / 2, 560, 520);
-  glow.addColorStop(0, "rgba(124,77,255,.55)"); glow.addColorStop(1, "rgba(124,77,255,0)");
+  glow.addColorStop(0, "rgba(46,67,112,.55)"); glow.addColorStop(1, "rgba(46,67,112,0)");
   g.fillStyle = glow; g.fillRect(0, 0, W, H);
 
   const logo = await loadImg("/icons/gyaan-logo-horizontal-dark.png");
@@ -55,7 +55,7 @@ async function drawCard(a: Attempt, exam: string): Promise<Blob | null> {
   else { g.fillStyle = "#FBEBD3"; g.font = `700 64px ${sans}`; g.textAlign = "center"; g.fillText("ज्ञान Labs", W / 2, 150); }
 
   g.textAlign = "center";
-  g.fillStyle = "#B5A9D6"; g.font = `600 36px ${sans}`;
+  g.fillStyle = "#A4A4AB"; g.font = `600 36px ${sans}`;
   g.fillText((a.name.startsWith(exam) ? a.name : `${exam} · ${a.name}`).slice(0, 48), W / 2, 280);
 
   // ring
@@ -63,7 +63,7 @@ async function drawCard(a: Attempt, exam: string): Promise<Blob | null> {
   g.lineWidth = 34; g.lineCap = "round";
   g.strokeStyle = "rgba(255,255,255,.12)"; g.beginPath(); g.arc(cx, cy, r, 0, Math.PI * 2); g.stroke();
   const ring = g.createLinearGradient(cx - r, cy - r, cx + r, cy + r);
-  ring.addColorStop(0, "#7C4DFF"); ring.addColorStop(1, "#FFB547");
+  ring.addColorStop(0, "#2E4370"); ring.addColorStop(1, "#FFB547");
   g.strokeStyle = ring; g.beginPath(); g.arc(cx, cy, r, -Math.PI / 2, -Math.PI / 2 + (Math.PI * 2 * Math.max(0.01, a.pct)) / 100); g.stroke();
   // Doto's "%" reads like an X, so the sign is set in the UI font.
   g.fillStyle = "#FBEBD3"; g.font = `800 150px ${dot}`;
@@ -74,7 +74,7 @@ async function drawCard(a: Attempt, exam: string): Promise<Blob | null> {
   g.font = `800 150px ${dot}`; g.fillText(String(a.pct), cx - (nw + pw + 8) / 2, cy + 40);
   g.font = `700 64px ${sans}`; g.fillText("%", cx - (nw + pw + 8) / 2 + nw + 8, cy + 40);
   g.textAlign = "center";
-  g.fillStyle = "#B5A9D6"; g.font = `600 38px ${sans}`;
+  g.fillStyle = "#A4A4AB"; g.font = `600 38px ${sans}`;
   g.fillText(`${a.score.toFixed(2)} / ${a.max}`, cx, cy + 110);
 
   // tier badge
@@ -83,14 +83,14 @@ async function drawCard(a: Attempt, exam: string): Promise<Blob | null> {
   const tw = g.measureText(t.label).width + 90;
   g.fillStyle = "#FFB547";
   g.beginPath(); g.roundRect((W - tw) / 2, 880, tw, 84, 42); g.fill();
-  g.fillStyle = "#120A2E"; g.fillText(t.label, W / 2, 937);
+  g.fillStyle = "#0F1A2E"; g.fillText(t.label, W / 2, 937);
 
   // stats
   const stats: [string, string][] = [[String(a.correct), "correct"], [String(a.wrong), "wrong"], [String(a.accuracy), "% accuracy"]];
   stats.forEach(([v, l], k) => {
     const x = W / 2 + (k - 1) * 300;
     g.fillStyle = "#FBEBD3"; g.font = `800 76px ${dot}`; g.fillText(v, x, 1100);
-    g.fillStyle = "#B5A9D6"; g.font = `500 32px ${sans}`; g.fillText(l, x, 1148);
+    g.fillStyle = "#A4A4AB"; g.font = `500 32px ${sans}`; g.fillText(l, x, 1148);
   });
 
   g.fillStyle = "#FFB547"; g.font = `600 34px ${sans}`;

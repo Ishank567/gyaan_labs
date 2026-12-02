@@ -13,7 +13,8 @@ const ALIAS: Record<string, string> = {
 export type SceneName = "plan" | "test" | "progress" | "emptySaved" | "emptyWeak" | "emptyMock";
 const SCENES = art.scenes as Record<SceneName, string>;
 
-/** Gradient subject tile drawn in the Gyaan Labs palette. Decorative: the subject name is always shown next to it. */
+/** Subject tile: one calm, near-black tile for every subject with the subject glyph in greyscale
+    (no per-subject colour coding). Decorative: the subject name is always shown next to it. */
 export function Cover({ subject, size = 44 }: { subject: string; size?: number }) {
   const a = SUBJECTS[subject] ?? SUBJECTS[ALIAS[subject] ?? ""] ?? SUBJECTS["General Awareness"];
   const id = useId().replace(/:/g, "");
@@ -21,17 +22,16 @@ export function Cover({ subject, size = 44 }: { subject: string; size?: number }
     <svg className="cover" width={size} height={size} viewBox="0 0 64 64" aria-hidden="true">
       <defs>
         <linearGradient id={id} x1="0" y1="0" x2="1" y2="1">
-          <stop offset="0" stopColor={a[0]} />
-          <stop offset="1" stopColor={a[1]} />
+          <stop offset="0" stopColor="#2A2438" />
+          <stop offset="1" stopColor="#120E1E" />
         </linearGradient>
-        <radialGradient id={`${id}h`} cx=".25" cy=".15" r=".8">
-          <stop offset="0" stopColor="#fff" stopOpacity=".28" />
-          <stop offset="1" stopColor="#fff" stopOpacity="0" />
-        </radialGradient>
+        <filter id={`${id}g`} colorInterpolationFilters="sRGB">
+          <feColorMatrix type="saturate" values="0" />
+          <feComponentTransfer><feFuncR type="linear" slope="1.25" /><feFuncG type="linear" slope="1.25" /><feFuncB type="linear" slope="1.25" /></feComponentTransfer>
+        </filter>
       </defs>
       <rect width="64" height="64" rx="16" fill={`url(#${id})`} />
-      <rect width="64" height="64" rx="16" fill={`url(#${id}h)`} />
-      <g dangerouslySetInnerHTML={{ __html: a[2] }} />
+      <g filter={`url(#${id}g)`} dangerouslySetInnerHTML={{ __html: a[2] }} />
     </svg>
   );
 }

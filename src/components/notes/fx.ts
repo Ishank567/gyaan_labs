@@ -86,7 +86,7 @@ export function reveal(els: HTMLElement[], groupOf?: (el: HTMLElement) => Elemen
 /** A short burst of brand-coloured confetti inside a box (used when a quiz is all right). */
 export function burst(box: HTMLElement) {
   if (reduced()) return;
-  const cols = ["#7C4DFF", "#FF9B3D", "#E8506B", "#4CC17E", "#FFB547"];
+  const cols = ["#2E4370", "#FF9B3D", "#E8506B", "#4CC17E", "#FFB547"];
   const layer = document.createElement("div");
   layer.setAttribute("aria-hidden", "true");
   layer.style.cssText = "position:absolute;inset:0;pointer-events:none;overflow:hidden;border-radius:inherit";
