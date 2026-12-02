@@ -88,7 +88,7 @@ tests/, e2e/        Vitest and Playwright suites
 - GitHub Actions (`.github/workflows/android.yml`) builds the APK on pull requests that touch the app and, when a change reaches `main`, publishes a GitHub release named after `versionName` (once per version) with the APK attached. Publishing a release or pushing a `v*` tag by hand also works.
 - Bump `versionCode` and `versionName` in `android/app/build.gradle` for each release.
 
-The release APK is signed with a throwaway debug key, which is fine for testing and sideloading. For Google Play you need a Play Console account, an upload keystore (store it as GitHub secrets, never in the repo) and an `.aab` from `./gradlew bundleRelease`. Choose the final `appId` in `capacitor.config.ts` before the first Play upload; it cannot change afterwards.
+Release APKs are signed with one permanent key held in GitHub secrets, so updates install over the previous version; see [docs/android-signing.md](docs/android-signing.md). Without the secrets the workflow falls back to a debug key. For Google Play you also need a Play Console account and an `.aab` from `./gradlew bundleRelease` (the same key can be the upload key). Choose the final `appId` in `capacitor.config.ts` before the first Play upload; it cannot change afterwards.
 
 ## Before launch
 

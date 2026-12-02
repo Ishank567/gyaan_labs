@@ -55,16 +55,34 @@ jobs:
           java-version: 21
           cache: gradle
       - run: npx cap sync android
+      # With the signing secrets set (docs/android-signing.md), every APK is a release build signed with
+      # the same permanent key, so a new version installs over the old one and keeps the student's progress.
       - name: Build APK
         working-directory: android
-        run: chmod +x gradlew && ./gradlew assembleDebug --no-daemon --stacktrace
+        env:
+          KEYSTORE_B64: ${{ secrets.ANDROID_KEYSTORE_BASE64 }}
+          GYAAN_KEYSTORE_PASSWORD: ${{ secrets.ANDROID_KEYSTORE_PASSWORD }}
+          GYAAN_KEY_ALIAS: ${{ secrets.ANDROID_KEY_ALIAS }}
+        run: |
+          chmod +x gradlew
+          if [ -n "$KEYSTORE_B64" ]; then
+            echo "$KEYSTORE_B64" | base64 -d > "$RUNNER_TEMP/gyaan-release.jks"
+            export GYAAN_KEYSTORE="$RUNNER_TEMP/gyaan-release.jks"
+            ./gradlew assembleRelease --no-daemon --stacktrace
+            cp app/build/outputs/apk/release/app-release.apk "$RUNNER_TEMP/app.apk"
+            rm -f "$RUNNER_TEMP/gyaan-release.jks"
+          else
+            echo "::warning::Signing secrets are not set, so this APK is signed with a throwaway debug key and will not install over an earlier build."
+            ./gradlew assembleDebug --no-daemon --stacktrace
+            cp app/build/outputs/apk/debug/app-debug.apk "$RUNNER_TEMP/app.apk"
+          fi
       - name: Name the APK and pick the release
         run: |
           VERSION=$(sed -n 's/.*versionName "\(.*\)".*/\1/p' android/app/build.gradle)
           if [ "$GITHUB_REF_TYPE" = "tag" ]; then TAG="$GITHUB_REF_NAME"; NAME="${TAG#v}";
           elif [ "$GITHUB_REF" = "refs/heads/main" ]; then TAG="v$VERSION"; NAME="$VERSION";
           else TAG=""; NAME="dev-${GITHUB_SHA::7}"; fi
-          cp android/app/build/outputs/apk/debug/app-debug.apk "gyaan-labs-$NAME.apk"
+          cp "$RUNNER_TEMP/app.apk" "gyaan-labs-$NAME.apk"
           echo "APK=gyaan-labs-$NAME.apk" >> "$GITHUB_ENV"
           echo "TAG=$TAG" >> "$GITHUB_ENV"
       - uses: actions/upload-artifact@v4

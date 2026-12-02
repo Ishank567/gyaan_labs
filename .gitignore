@@ -11,3 +11,8 @@ test-results
 next-env.d.ts
 .vercel
 out
+
+# Android signing keys never go in the repo (docs/android-signing.md)
+*.jks
+*.keystore
+keystore-secrets.txt
