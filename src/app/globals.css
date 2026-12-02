@@ -554,3 +554,10 @@ p.score-big{margin:8px 0 0;display:flex;align-items:baseline;gap:8px}
 #an-pick{max-width:100%;min-width:0;flex:1 1 220px;text-overflow:ellipsis}
 .card.row:has(#an-pick){flex-wrap:wrap;overflow:hidden}
 .card.row:has(#an-pick) .res-pills{margin-left:0!important;flex-wrap:wrap}
+/* Exam date: a clear "Pick a date" button; the native date input sits invisibly on top so a tap opens the picker. */
+.cd-pick{position:relative;display:inline-flex;align-items:center;gap:8px;min-height:var(--tap);padding:0 18px;border-radius:999px;background:var(--accent);color:var(--on-accent);font-weight:600;font-size:14px}
+.cd-pick input{position:absolute;inset:0;width:100%;height:100%;opacity:0;cursor:pointer;border:0;padding:0}
+.cd-pick:focus-within{outline:2px solid var(--ink);outline-offset:3px}
+/* Native app: reserve the status-bar inset in the flow so the sticky header never covers the first card. */
+body{padding-top:env(safe-area-inset-top,0px)}
+.cd-set{display:grid;gap:10px;margin-bottom:12px}

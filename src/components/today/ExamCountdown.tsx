@@ -47,7 +47,11 @@ export function ExamCountdown({ exam }: { exam: Exam }) {
           <div className="cd-set">
             <label htmlFor={id} className="w-lab">{days === null && !editing ? `When is your ${exam.name} exam?` : "Exam date"}</label>
             <div className="row" style={{ gap: 8 }}>
-              <input id={id} type="date" className="input" style={{ width: "auto" }} defaultValue={date ?? ""} min={dayKey(today)} onChange={(e) => e.target.value && save(e.target.value)} />
+              <span className="cd-pick">
+                <Icon name="calendar" size={18} />
+                <span aria-hidden="true">{date ? "Change date" : "Pick a date"}</span>
+                <input id={id} type="date" defaultValue={date ?? ""} min={dayKey(today)} onChange={(e) => e.target.value && save(e.target.value)} onClick={(e) => { try { (e.currentTarget as HTMLInputElement & { showPicker?: () => void }).showPicker?.(); } catch { /* not supported */ } }} />
+              </span>
               {date && <button type="button" className="btn ghost" onClick={() => setEditing(false)}>Cancel</button>}
             </div>
           </div>
