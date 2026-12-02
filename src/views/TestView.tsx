@@ -9,7 +9,9 @@ import type { Exam, Mock, Question } from "@/lib/content/types";
 import { QuestionCard } from "@/components/QuestionCard";
 import { Ring, confetti } from "@/components/Charts";
 import { CountUp } from "@/components/CountUp";
+import { haptic } from "@/lib/haptics";
 import { MockAnalysis } from "@/components/study/MockAnalysis";
+import { ScoreShare } from "@/components/study/ScoreShare";
 
 const L = "ABCD";
 const LIVE = "gyaan-live-test";
@@ -86,6 +88,7 @@ export function TestView({ exam, mock: given, drill, drillFrom, questions }: Pro
     clockOut();
     const r = scoreTest({ exam: exam.id, mock, questions: qs, answers: ansRef.current, times: times.current, timeUsedMs: mock.minutes * 60000 - (end - Date.now()) });
     recordAttempt(r);
+    haptic(r.pct >= 40 ? "success" : "warning");
     const answered = qs.filter((q) => ansRef.current[q.id] !== undefined).map((q) => ({ id: q.id, ok: ansRef.current[q.id] === q.answer }));
     update((p) => ({ ...p, review: recordAnswers(p.review, answered) }));
     setResult(r);
@@ -107,7 +110,7 @@ export function TestView({ exam, mock: given, drill, drillFrom, questions }: Pro
         if (left < m * 60000 && warned.current !== m && mock.minutes > m) {
           warned.current = m;
           const msg = `${m} minute${m > 1 ? "s" : ""} left`;
-          announce(msg); toast(msg);
+          announce(msg); toast(msg); haptic("warning");
         }
       }
     }, 500);
@@ -209,6 +212,7 @@ export function TestView({ exam, mock: given, drill, drillFrom, questions }: Pro
             <p className="muted" style={{ fontSize: 13, margin: "12px 0 0" }}>
               Accuracy {result.accuracy}% · Time used {fmtClock(result.timeUsedMs)} · Negative marks lost {(result.wrong * mock.negative).toFixed(2)}
             </p>
+            <ScoreShare attempt={result} examName={exam.name} />
           </div>
           <div className="card">
             <p className="eyebrow">By section</p>

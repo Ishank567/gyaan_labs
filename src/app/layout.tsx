@@ -6,6 +6,7 @@ import { Header } from "@/components/Header";
 import { Intro } from "@/components/Intro";
 import { PageEnter } from "@/components/PageEnter";
 import { MotionEffects } from "@/components/MotionEffects";
+import { ContinuePill } from "@/components/ContinuePill";
 import { AppChrome } from "@/components/AppChrome";
 import { ProgressProvider } from "@/lib/progress/provider";
 import { WebExamProvider } from "@/lib/exam/web";
@@ -35,8 +36,8 @@ export const viewport: Viewport = {
   initialScale: 1,
   viewportFit: "cover",
   themeColor: [
-    { media: "(prefers-color-scheme: light)", color: "#F4F2F9" },
-    { media: "(prefers-color-scheme: dark)", color: "#0B0718" },
+    { media: "(prefers-color-scheme: light)", color: "#F4F4F5" },
+    { media: "(prefers-color-scheme: dark)", color: "#0A0A0B" },
   ],
 };
 
@@ -60,7 +61,7 @@ export default async function RootLayout({ children }: { children: React.ReactNo
         {/* eslint-disable-next-line @next/next/no-page-custom-font */}
         <link
           rel="stylesheet"
-          href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600;700&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@500;600&family=Outfit:wght@500;600;700;800&family=Poppins:wght@500;600;700&family=Noto+Serif:wght@400;600&family=Doto:wght@700;800&display=swap"
+          href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600;700&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@500;600&family=Outfit:wght@500;600;700;800&family=Poppins:wght@500;600;700&family=Noto+Serif:wght@400;600&family=Doto:wght@700;800&family=Noto+Serif+Devanagari:wght@500;600&display=swap"
         />
         <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd).replace(/</g, "\\u003c") }} />
       </head>
@@ -85,6 +86,7 @@ export default async function RootLayout({ children }: { children: React.ReactNo
           </footer>
           <Intro />
           <MotionEffects />
+          <ContinuePill />
           <AppChrome />
           </WebExamProvider>
         </ProgressProvider>

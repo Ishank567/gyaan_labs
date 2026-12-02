@@ -2,19 +2,19 @@
    so the notes styles and the app styles never touch each other. */
 /* Layout: sticky syllabus rail on the left (top chips on phones), topic cards down the right, each card = notes + one live diagram */
 .nb-sci{
-  --bg:#0E0822; --surface:#171033; --surface2:#20174A; --line:#33275F;
-  --fg:#F4EEFF; --muted:#B9A9E0; --accent:#FF9B3D; --violet:#8B5CF6; --lilac:#B9A2FF;
+  --bg:#0D0D0F; --surface:#0F1622; --surface2:#182236; --line:#22304C;
+  --fg:#F4EEFF; --muted:#ACB2BB; --accent:#FF9B3D; --violet:#3A5080; --lilac:#C9D3E6;
   --ok:#3BB273; --bad:#E5484D; --sea:#1E3A8A; --warm:#E5484D;
   --display:"Outfit",system-ui,sans-serif; --body:"Inter",system-ui,sans-serif;
   color-scheme:dark;
 }
 @media (prefers-color-scheme: light){:root:not([data-theme="dark"]) .nb-sci{
-  --bg:#F7F4FF; --surface:#FFFFFF; --surface2:#EFE9FF; --line:#DCD2F7;
-  --fg:#1B1238; --muted:#5E5382; --accent:#D96A00; --violet:#6A3DF0; --lilac:#7A5CE0;
+  --bg:#F7F4FF; --surface:#FFFFFF; --surface2:#EFE9FF; --line:#D5D7DC;
+  --fg:#161F31; --muted:#5E5382; --accent:#D96A00; --violet:#46639C; --lilac:#5273B1;
   --sea:#3B6FD8; color-scheme:light}}
 :root[data-theme="light"] .nb-sci{
-  --bg:#F7F4FF; --surface:#FFFFFF; --surface2:#EFE9FF; --line:#DCD2F7;
-  --fg:#1B1238; --muted:#5E5382; --accent:#D96A00; --violet:#6A3DF0; --lilac:#7A5CE0;
+  --bg:#F7F4FF; --surface:#FFFFFF; --surface2:#EFE9FF; --line:#D5D7DC;
+  --fg:#161F31; --muted:#5E5382; --accent:#D96A00; --violet:#46639C; --lilac:#5273B1;
   --sea:#3B6FD8; color-scheme:light}
 .nb-sci{background:var(--bg);color:var(--fg);font-family:var(--body);font-size:16px;line-height:1.6;margin:0}
 .nb-sci .n-wrap{max-width:1180px;margin:0 auto;padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px));padding-block:0 64px}
@@ -62,7 +62,7 @@
 
 /* units and topics */
 .nb-sci .n-unit{margin-bottom:40px;scroll-margin-top:90px}
-.nb-sci .n-photo{margin:12px 0 18px;border-radius:16px;overflow:hidden;position:relative;box-shadow:0 10px 30px rgba(14,8,34,.35)}.nb-sci .n-photo img{display:block;width:100%;height:auto;aspect-ratio:16/9;object-fit:cover}.nb-sci .n-photo figcaption{position:absolute;right:10px;bottom:8px;font-size:12px;padding:3px 8px;border-radius:999px;background:rgba(14,8,34,.7);color:#E9E2FF}
+.nb-sci .n-photo{margin:12px 0 18px;border-radius:16px;overflow:hidden;position:relative;box-shadow:0 10px 30px rgba(13,13,15,.35)}.nb-sci .n-photo img{display:block;width:100%;height:auto;aspect-ratio:16/9;object-fit:cover}.nb-sci .n-photo figcaption{position:absolute;right:10px;bottom:8px;font-size:12px;padding:3px 8px;border-radius:999px;background:rgba(13,13,15,.7);color:#E9E2FF}
 .nb-sci .n-uhead{display:grid;gap:6px;margin-bottom:16px}
 .nb-sci .n-syl{font-size:12px;letter-spacing:.1em;text-transform:uppercase;color:var(--accent);font-weight:600}
 .nb-sci .n-uhead h2{font-size:30px}
@@ -92,7 +92,7 @@
 .nb-sci .n-viz .n-cap{font-size:13px;color:var(--muted)}
 .nb-sci .n-viz .n-ctl{display:flex;gap:8px;flex-wrap:wrap}
 .nb-sci .n-viz .n-ctl button{border:1px solid var(--line);background:var(--surface);color:var(--fg);font:600 13px var(--body);padding:6px 12px;border-radius:99px;cursor:pointer}
-.nb-sci .n-viz .n-ctl button[aria-pressed="true"]{background:var(--accent);color:#1B1238;border-color:var(--accent)}
+.nb-sci .n-viz .n-ctl button[aria-pressed="true"]{background:var(--accent);color:#161F31;border-color:var(--accent)}
 .nb-sci svg text{font-family:var(--body)} .nb-sci svg text:not([fill]):not([class]){fill:var(--fg)}
 .nb-sci svg .n-mut{fill:var(--muted)}
 .nb-sci svg .n-acc{fill:var(--accent)}
@@ -146,9 +146,9 @@
 .nb-sci .n-anim-paused *{animation-play-state:paused!important}
 
 /* ---- UX pass: WCAG AA contrast, 44px touch targets, readable type, clear focus ---- */
-.nb-sci{--accent-text:#FFB067;--fill:#6A3DF0;--ok-fill:#1F7A47;--bad-fill:#B4232C}
-@media (prefers-color-scheme: light){:root:not([data-theme="dark"]) .nb-sci{--accent-text:#A34E00;--fill:#5B2FD9}}
-:root[data-theme="light"] .nb-sci{--accent-text:#A34E00;--fill:#5B2FD9}
+.nb-sci{--accent-text:#FFB067;--fill:#46639C;--ok-fill:#1F7A47;--bad-fill:#B4232C}
+@media (prefers-color-scheme: light){:root:not([data-theme="dark"]) .nb-sci{--accent-text:#A34E00;--fill:#3C5586}}
+:root[data-theme="light"] .nb-sci{--accent-text:#A34E00;--fill:#3C5586}
 .nb-sci .n-syl,.nb-sci .n-news b,.nb-sci .n-tag.n-m,.nb-sci svg .n-acc,.nb-sci .n-alab{color:var(--accent-text)}
 .nb-sci svg .n-acc{fill:var(--accent-text)}
 .nb-sci .n-seg button,.nb-sci .n-done,.nb-sci .n-viz .n-ctl button,.nb-sci .n-opts button,.nb-sci #sci-q{min-height:44px}

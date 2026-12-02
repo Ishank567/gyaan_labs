@@ -59,7 +59,7 @@ export async function syncReminders(pref: ReminderPref, doneToday: boolean, stre
       title: "Today's Gyaan quiz is ready",
       body,
       smallIcon: "ic_stat_gyaan",
-      iconColor: "#6236E8",
+      iconColor: "#16233F",
       // A study nudge does not need to be exact, so we never ask for the exact-alarm permission.
       isExactNotification: false,
       schedule: { at, allowWhileIdle: true },

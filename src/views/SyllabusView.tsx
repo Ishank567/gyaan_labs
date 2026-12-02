@@ -17,6 +17,15 @@ export function SyllabusView({ exam, syllabus, practiced }: { exam: Exam; syllab
     if (on) { touchDay(); toast("Marked as studied"); }
   };
 
+  const jump = (subject: string) => {
+    const el = document.getElementById(`subj-${subject.replace(/\W/g, "")}`) as HTMLDetailsElement | null;
+    if (!el) return;
+    el.open = true;
+    const reduce = matchMedia("(prefers-reduced-motion: reduce)").matches;
+    el.scrollIntoView({ behavior: reduce ? "auto" : "smooth", block: "start" });
+    el.querySelector("summary")?.focus({ preventScroll: true });
+  };
+
   return (
     <>
       <section className="hero">
@@ -40,13 +49,27 @@ export function SyllabusView({ exam, syllabus, practiced }: { exam: Exam; syllab
           </div>
         );
       })()}
+      <nav className="subj-grid" aria-label="Subjects">
+        {[...groups.entries()].map(([subject, topics]) => {
+          const d = topics.filter((t) => progress.done[topicKey(exam.id, subject, t.topic)]).length;
+          const pct = Math.round((d / topics.length) * 100);
+          return (
+            <button type="button" key={subject} className="subj-card" onClick={() => jump(subject)} aria-label={`${subject}: ${d} of ${topics.length} topics studied`}>
+              <Cover subject={subject} size={36} />
+              <span className="sc-name">{subject}</span>
+              <span className="dot-num sc-num" aria-hidden="true">{d}<small>/{topics.length}</small></span>
+              <span className="bar" aria-hidden="true"><i style={{ width: `${pct}%` }} /></span>
+            </button>
+          );
+        })}
+      </nav>
       <div>
         {[...groups.entries()].map(([subject, topics]) => {
           const d = topics.filter((t) => progress.done[topicKey(exam.id, subject, t.topic)]).length;
           const pct = Math.round((d / topics.length) * 100);
           const slug = subject.replace(/\W/g, "");
           return (
-            <details className="subj" key={subject} open={d < topics.length}>
+            <details className="subj" id={`subj-${slug}`} key={subject} open={d < topics.length}>
               <summary>
                 <Cover subject={subject} size={40} />
                 <h2 className="h3" style={{ fontSize: "var(--t-md)", marginRight: "auto" }}>{subject}</h2>

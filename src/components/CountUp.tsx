@@ -9,8 +9,9 @@ export function CountUp({ to, decimals = 0, suffix = "" }: { to: number; decimal
     const el = ref.current;
     if (!el || !to || prefersReducedMotion()) return;
     const o = { v: 0 };
-    const a = anime({ targets: o, v: to, duration: 1100, easing: "easeOutExpo", update: () => { el.textContent = o.v.toFixed(decimals) + suffix; } });
+    const a = anime({ targets: o, v: to, duration: 1100, easing: "easeOutExpo", update: () => { el.textContent = o.v.toFixed(decimals); } });
     return () => a.pause();
   }, [to, decimals, suffix]);
-  return <span ref={ref}>{to.toFixed(decimals) + suffix}</span>;
+  // The suffix (e.g. "%") is set in the UI font: Doto's "%" reads like an X.
+  return <><span ref={ref}>{to.toFixed(decimals)}</span>{suffix && <small className="cu-suf">{suffix}</small>}</>;
 }

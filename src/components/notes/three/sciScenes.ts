@@ -201,7 +201,7 @@ export function mountOrbits(host: HTMLElement, reduce: () => boolean) {
     root.add(atmosphere(1.78, 0x5fa8ff));
     stars(scene, 1800, 40);
     const deg = PI / 180;
-    const orbs = ([[2.3, 51.6, "#FFB067", 1.5], [3.5, 55, "#B9A2FF", 0.5], [4.8, 0, "#E8E0FF", 0.17]] as [number, number, string, number][]).map(([r, inc, c, sp], k) => {
+    const orbs = ([[2.3, 51.6, "#FFB067", 1.5], [3.5, 55, "#C9D3E6", 0.5], [4.8, 0, "#E8E0FF", 0.17]] as [number, number, string, number][]).map(([r, inc, c, sp], k) => {
       const g = new THREE.Group(); g.rotation.x = inc * deg; g.rotation.y = k * 1.1; root.add(g);
       const pts: THREE.Vector3[] = [];
       for (let i = 0; i <= 128; i++) { const a = (i / 128) * PI * 2; pts.push(new THREE.Vector3(Math.cos(a) * r, 0, Math.sin(a) * r)); }

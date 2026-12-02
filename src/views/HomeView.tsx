@@ -1,7 +1,7 @@
 "use client";
 import Link from "next/link";
 import { useProgress } from "@/lib/progress/provider";
-import { coverage, dayKey, dueReviews, nextTopic, streak, weakTopics, type QRef } from "@/lib/stats";
+import { coverage, dueReviews, nextTopic, streak, weakTopics, type QRef } from "@/lib/stats";
 import type { Exam, SyllabusTopic } from "@/lib/content/types";
 import { notesHref } from "@/lib/notes/links";
 import { Hero3D } from "@/components/hero3d/Hero3D";
@@ -10,20 +10,14 @@ import { Spark } from "@/components/Charts";
 import { EmptyState } from "@/components/Art";
 import { Icon, type IconName } from "@/components/Icons";
 import { TodayCards } from "@/components/study/TodayCards";
+import { ExamCountdown } from "@/components/today/ExamCountdown";
+import { DailyVerse } from "@/components/today/DailyVerse";
 
 const greeting = () => {
   const h = new Date().getHours();
   return h < 5 ? "Late night study" : h < 12 ? "Good morning" : h < 17 ? "Good afternoon" : "Good evening";
 };
 
-function lastWeek(days: string[]) {
-  const set = new Set(days);
-  return Array.from({ length: 7 }, (_, k) => {
-    const d = new Date();
-    d.setDate(d.getDate() - (6 - k));
-    return { key: dayKey(d), on: set.has(dayKey(d)), today: k === 6, label: d.toLocaleDateString("en-IN", { weekday: "short" }) };
-  });
-}
 
 export function HomeView({ exam, syllabus, questions }: { exam: Exam; syllabus: SyllabusTopic[]; questions: QRef[] }) {
   const { progress, ready, user } = useProgress();
@@ -34,7 +28,6 @@ export function HomeView({ exam, syllabus, questions }: { exam: Exam; syllabus: 
   const weak = weakTopics(exam.id, questions, progress);
   const next = nextTopic(exam.id, syllabus, progress.done);
   const st = streak(progress.days);
-  const week = lastWeek(progress.days);
   const due = exam.id === "upsc" ? dueReviews(progress.review).length : 0;
   const practiceHref = (t: SyllabusTopic) =>
     questions.some((q) => q.topic === t.topic) ? `/practice?topic=${encodeURIComponent(t.topic)}` : `/practice?subject=${encodeURIComponent(t.subject)}`;
@@ -62,7 +55,9 @@ export function HomeView({ exam, syllabus, questions }: { exam: Exam; syllabus: 
         </div>
       </section>
 
+      <ExamCountdown exam={exam} />
       <TodayCards exam={exam.id} questionIds={questions.map((q) => q.id)} />
+      <DailyVerse />
       <div className="bento" key={ready ? "r" : "l"}>
         <div className="card widget stat-w">
           <p className="eyebrow">Streak</p>
@@ -74,9 +69,7 @@ export function HomeView({ exam, syllabus, questions }: { exam: Exam; syllabus: 
             </svg>
           </div>
           <p className="w-lab">{st === 1 ? "1 day" : `${st} days`} in a row</p>
-          <div className="week" role="img" aria-label={`Studied on ${week.filter((d) => d.on).length} of the last 7 days`}>
-            {week.map((d) => <i key={d.key} className={`${d.on ? "on" : ""}${d.today ? " today" : ""}`} title={d.label} />)}
-          </div>
+          <Link href="/progress" className="w-link">See progress</Link>
         </div>
         <div className="card widget stat-w">
           <p className="eyebrow">Syllabus</p>
