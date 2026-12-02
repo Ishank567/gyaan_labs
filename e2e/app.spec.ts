@@ -1,6 +1,6 @@
 import { expect, test } from "@playwright/test";
 import AxeBuilder from "@axe-core/playwright";
-import { prepare, settle } from "./helpers";
+import { openSection, prepare, settle } from "./helpers";
 
 const PAGES = ["/", "/syllabus", "/practice", "/mock", "/affairs", "/saved", "/about", "/login", "/privacy", "/notes", "/notes/gs", "/notes/gs/polity", "/notes/gs/geography", "/notes/epw", "/notes/science"];
 
@@ -44,9 +44,9 @@ test("practice: answer, see the solution, save for revision", async ({ page }) =
   await expect(page.getByText("A shirt's price is raised by 20%")).toBeVisible();
   await page.getByRole("button", { name: /Option C: 4% decrease/ }).click();
   await expect(page.locator(".exp")).toContainText("Correct.");
-  await page.getByRole("button", { name: "☆ Save" }).click();
-  await expect(page.getByRole("button", { name: "★ Saved" })).toBeVisible();
-  await page.getByRole("link", { name: "Saved" }).click();
+  await page.getByRole("button", { name: "Save", exact: true }).click();
+  await expect(page.getByRole("button", { name: "Saved", exact: true })).toHaveAttribute("aria-pressed", "true");
+  await openSection(page, "Saved");
   await expect(page.getByRole("heading", { name: "Saved for revision" })).toBeVisible();
   await expect(page.getByText("Answer: 4% decrease")).toBeVisible();
 });

@@ -15,17 +15,23 @@ export function MockListView({ exam, mocks }: { exam: Exam; mocks: Mock[] }) {
       </section>
       <div className="mocklist">
         {mocks.map((m) => {
-          const best = hist.filter((h) => h.mockId === m.id).sort((a, b) => b.pct - a.pct)[0];
+          const tries = hist.filter((h) => h.mockId === m.id);
+          const best = tries.slice().sort((a, b) => b.pct - a.pct)[0];
           return (
-            <div className="card mock" key={m.id}>
-              <div className="info">
-                <h2 className="h3">{m.name}</h2>
-                <p className="muted" style={{ margin: "4px 0 0", fontSize: 13.5 }}>
-                  {m.questionIds.length} questions · {m.minutes} min · +{m.positive} / −{m.negative}
-                </p>
+            <div className="card mock lift" key={m.id}>
+              <div className="row">
+                <h2 className="h3 info">{m.name}</h2>
+                {best ? <span className="pill good">Best {best.pct}%</span> : <span className="pill hot">New</span>}
               </div>
-              {best ? <span className="pill good">Best {best.pct}%</span> : <span className="pill hot">Not attempted</span>}
-              <Link className="btn primary" href={`/mock/${m.id}`} aria-label={`Start ${m.name}`}>Start test</Link>
+              <div className="mock-stats">
+                <div><b className="dot-num">{m.questionIds.length}</b><span>Questions</span></div>
+                <div><b className="dot-num">{m.minutes}</b><span>Minutes</span></div>
+                <div><b className="dot-num">+{m.positive}</b><span>−{m.negative} wrong</span></div>
+              </div>
+              <div className="row">
+                <span className="muted" style={{ fontSize: 13 }}>{tries.length ? `${tries.length} attempt${tries.length > 1 ? "s" : ""}` : "Not attempted yet"}</span>
+                <Link className="btn primary" href={`/mock/${m.id}`} aria-label={`Start ${m.name}`}>{tries.length ? "Retake" : "Start test"}</Link>
+              </div>
             </div>
           );
         })}

@@ -27,7 +27,7 @@ export function PageEnter({ children }: { children: ReactNode }) {
     if (prefersReducedMotion()) return;
     const kids = [...el.children] as HTMLElement[];
     const a = animate(kids, { opacity: [0, 1], y: [18, 0] }, { duration: 0.55, delay: stagger(0.06), ease: EASE });
-    const tiles = el.querySelectorAll<HTMLElement>(".grid3>*,.mocklist>*");
+    const tiles = el.querySelectorAll<HTMLElement>(".bento>*,.grid3>*,.mocklist>*");
     const b = tiles.length ? animate([...tiles], { opacity: [0, 1], scale: [0.94, 1] }, { duration: 0.5, delay: stagger(0.07, { startDelay: 0.15 }), ease: EASE }) : null;
     el.classList.add("enter", "motion");
     return () => {

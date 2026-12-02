@@ -31,7 +31,7 @@ export function AffairsView({ affairs }: { affairs: Affair[] }) {
                 <h2 className="h3" id={`ca-${x.id}`} style={{ fontSize: "var(--t-md)", margin: "var(--s1) 0" }}>{x.title}</h2>
                 <p style={{ margin: "0 0 10px", maxWidth: "65ch" }}>{x.body}</p>
                 <p style={{ margin: "0 0 6px", fontWeight: 500, fontSize: 14 }} id={`caq-${x.id}`}>{x.check.question}</p>
-                <div className="row" role="group" aria-labelledby={`caq-${x.id}`}>
+                <div className="row ca-opts" role="group" aria-labelledby={`caq-${x.id}`}>
                   {x.check.options.map((o, j) => {
                     const right = done && j === x.check.answer;
                     const wrong = done && j === p && p !== x.check.answer;

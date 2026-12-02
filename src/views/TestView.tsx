@@ -96,6 +96,13 @@ export function TestView({ exam, mock: given, drill, questions }: Props) {
   }, [started, result]);
   useEffect(() => () => { try { sessionStorage.removeItem(LIVE); } catch { /* ignore */ } }, []);
 
+  // Live test: hide the dock so the hall is distraction free (and the action bar sits at the bottom edge).
+  useEffect(() => {
+    if (!started || result) return;
+    document.body.dataset.immersive = "1";
+    return () => { delete document.body.dataset.immersive; };
+  }, [started, result]);
+
   const toggleSave = (id: string) => {
     const on = !progress.saved[id];
     update((p) => ({ ...p, saved: { ...p.saved, [id]: on } }));
@@ -120,6 +127,11 @@ export function TestView({ exam, mock: given, drill, questions }: Props) {
           <p className="muted">Read the instructions, then start when you are ready.</p>
         </section>
         <div className="card">
+          <div className="mock-stats" style={{ marginBottom: "var(--s3)" }}>
+            <div><b className="dot-num">{qs.length}</b><span>Questions</span></div>
+            <div><b className="dot-num">{mock.minutes}</b><span>Minutes</span></div>
+            <div><b className="dot-num">+{mock.positive}</b><span>−{mock.negative} wrong</span></div>
+          </div>
           <ul style={{ margin: 0, paddingLeft: "1.2em", display: "grid", gap: 6 }}>
             <li>{qs.length} questions, {mock.minutes} minutes. The test submits itself when time runs out.</li>
             <li>+{mock.positive} for a correct answer, −{mock.negative} for a wrong one. Skipped questions score zero.</li>
@@ -140,7 +152,7 @@ export function TestView({ exam, mock: given, drill, questions }: Props) {
       <>
         <section className="hero"><p className="eyebrow">Result</p><h1>{result.name}</h1></section>
         <div className="grid2">
-          <div className="card">
+          <div className="card result-hero">
             <p className="eyebrow">Score</p>
             <div className="row" style={{ gap: 16, marginTop: 6, flexWrap: "nowrap" }}>
               <Ring pct={result.pct} />
@@ -208,9 +220,14 @@ export function TestView({ exam, mock: given, drill, questions }: Props) {
   const left = end - now;
   return (
     <>
-      <div className="row">
-        <h1 style={{ fontSize: 20, marginRight: "auto" }}>{mock.name}</h1>
-        <span className={`timer${left < 60000 ? " low" : ""}`} role="timer" aria-label="Time left">{fmtClock(left)}</span>
+      <div className="testbar">
+        <div className="row">
+          <h1>{mock.name}</h1>
+          <span className={`timer${left < 60000 ? " low" : ""}`} role="timer" aria-label="Time left">{fmtClock(left)}</span>
+        </div>
+        <div className="bar accent" role="progressbar" aria-label="Answered" aria-valuenow={answered} aria-valuemin={0} aria-valuemax={qs.length}>
+          <i style={{ width: `${(answered / qs.length) * 100}%`, transition: "width .4s var(--ease)" }} />
+        </div>
       </div>
       <div className="hall">
         <div style={{ display: "grid", gap: 14, minWidth: 0 }}>
@@ -225,11 +242,11 @@ export function TestView({ exam, mock: given, drill, questions }: Props) {
               ))}
             </div>
           </div>
-          <div className="row actions">
+          <div className="actionbar">
             <button type="button" className="btn" disabled={i === 0} onClick={() => setI(i - 1)}>Previous</button>
             <button type="button" className="btn" onClick={() => setAns((s) => { const n = { ...s }; delete n[q.id]; return n; })}>Clear</button>
             <button type="button" className="btn" aria-pressed={!!mark[q.id]} onClick={() => setMark((m) => ({ ...m, [q.id]: !m[q.id] }))}>{mark[q.id] ? "Unmark" : "Mark for review"}</button>
-            <button type="button" className="btn primary" style={{ marginLeft: "auto" }} onClick={() => (i === qs.length - 1 ? setConfirm(true) : setI(i + 1))}>
+            <button type="button" className="btn primary" onClick={() => (i === qs.length - 1 ? setConfirm(true) : setI(i + 1))}>
               {i === qs.length - 1 ? "Review" : "Save & next"}
             </button>
           </div>
