@@ -35,6 +35,11 @@ android {
         checkReleaseBuilds false
     }
     buildTypes {
+        // GYAAN_SIGN_DEBUG=1 signs a local debug build with the release key, so it installs over (and
+        // can later be updated by) release APKs while still allowing `adb run-as` for data backup.
+        debug {
+            if (keystorePath && System.getenv("GYAAN_SIGN_DEBUG") == "1") signingConfig signingConfigs.release
+        }
         release {
             if (keystorePath) signingConfig signingConfigs.release
             minifyEnabled false
