@@ -34,7 +34,7 @@ export function EpwView() {
           <div className="n-legend">
             <span>(No X) = EPW issue</span>
             <span>Tick &ldquo;Revised&rdquo; to track progress</span>
-            <span><span className="n-verify" style={{ borderColor: "#FF8A80", color: "#FF8A80", background: "#1A0B33" }}>verify</span> check against official data</span>
+            <span><span className="n-verify" style={{ borderColor: "#FF8A80", color: "#FF8A80", background: "#0E141F" }}>verify</span> check against official data</span>
           </div>
         </div>
       </header>

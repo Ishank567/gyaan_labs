@@ -41,6 +41,8 @@ test("EPW: tabs switch papers, flip cards and the self-test work", async ({ page
   await q.locator(".n-opt").first().click();
   await expect(q.locator(".n-why")).toBeVisible();
   await settle(page);
+  // The panel entrance is an anime.js stagger (not Web Animations), so settle() can't see it: wait for it to finish.
+  await page.waitForFunction(() => [...document.querySelectorAll<HTMLElement>(".n-q")].filter((el) => el.offsetParent).every((el) => getComputedStyle(el).opacity === "1"), null, { timeout: 8000 });
   const axe = await new AxeBuilder({ page }).withTags(["wcag2a", "wcag2aa", "wcag21aa"]).analyze();
   expect(axe.violations.map((v) => v.id)).toEqual([]);
 });

@@ -7,7 +7,7 @@ type Cleanup = () => void;
 
 const ORBIT_LEGEND =
   '<div class="n-lgd" aria-hidden="true"><span style="color:#FFB067">● LEO ~400 km · 51.6° tilt (like the ISS) · 90 min</span><br>' +
-  '<span style="color:#B9A2FF">● MEO ~20,200 km · 55° (GPS) · 12 h</span><br><span style="color:#E8E0FF">● GEO 35,786 km · equator · 24 h</span></div>';
+  '<span style="color:#C9D3E6">● MEO ~20,200 km · 55° (GPS) · 12 h</span><br><span style="color:#E8E0FF">● GEO 35,786 km · equator · 24 h</span></div>';
 const ORBIT_CAP =
   "3D, drag to turn. Sunlight comes from one side, so you see day, night and city lights. LEO satellites race round on tilted paths; GEO satellites sit over the equator and keep pace with Earth's spin. Satellites and orbit gaps are enlarged so you can see them.";
 

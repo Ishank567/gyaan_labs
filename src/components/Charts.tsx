@@ -65,7 +65,7 @@ export function confetti() {
   if (!x) return cv.remove();
   const W = (cv.width = innerWidth), H = (cv.height = innerHeight);
   const cs = getComputedStyle(document.documentElement);
-  const cols = [cs.getPropertyValue("--accent"), cs.getPropertyValue("--yellow"), "#FF9B3D", "#B9A2FF", "#FBEBD3"].map((c) => c.trim());
+  const cols = [cs.getPropertyValue("--accent"), cs.getPropertyValue("--yellow"), "#FF9B3D", "#C9D3E6", "#FBEBD3"].map((c) => c.trim());
   const ps = Array.from({ length: 120 }, () => ({
     x: W / 2 + (Math.random() - 0.5) * 80, y: H * 0.35, vx: (Math.random() - 0.5) * 11, vy: -Math.random() * 11 - 4,
     s: Math.random() * 6 + 4, r: Math.random() * 6, vr: (Math.random() - 0.5) * 0.3, c: cols[Math.floor(Math.random() * cols.length)],

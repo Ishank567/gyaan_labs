@@ -20,13 +20,13 @@ function pageCanvas(left: boolean, seed: number) {
     gut.addColorStop(0, "rgba(80,55,25,.35)"); gut.addColorStop(1, "rgba(80,55,25,0)"); g.fillStyle = gut; g.fillRect(0, 0, w, h);
     let r = seed; const rnd = () => (r = (r * 9301 + 49297) % 233280) / 233280;
     const x0 = left ? 48 : 72, x1 = left ? w - 72 : w - 48;
-    g.fillStyle = "#3A2A55"; g.font = "bold 30px Georgia,serif"; g.fillText(left ? "Indian Polity" : "Fundamental Rights", x0, 70);
+    g.fillStyle = "#23324F"; g.font = "bold 30px Georgia,serif"; g.fillText(left ? "Indian Polity" : "Fundamental Rights", x0, 70);
     g.fillStyle = "#C27400"; g.fillRect(x0, 84, 90, 4);
     let y = 120;
     for (let i = 0; i < 22; i++) {
       if (!left && i === 8) {
-        g.strokeStyle = "#6236E8"; g.lineWidth = 3; g.beginPath(); g.arc(x0 + 70, y + 60, 52, 0, PI * 2); g.stroke();
-        g.fillStyle = "rgba(98,54,232,.25)"; g.beginPath(); g.moveTo(x0 + 70, y + 60); g.arc(x0 + 70, y + 60, 52, -PI / 2, PI * 0.4); g.fill();
+        g.strokeStyle = "#16233F"; g.lineWidth = 3; g.beginPath(); g.arc(x0 + 70, y + 60, 52, 0, PI * 2); g.stroke();
+        g.fillStyle = "rgba(22,35,63,.25)"; g.beginPath(); g.moveTo(x0 + 70, y + 60); g.arc(x0 + 70, y + 60, 52, -PI / 2, PI * 0.4); g.fill();
         for (let k = 0; k < 4; k++) { g.fillStyle = "rgba(40,30,60,.55)"; g.fillRect(x0 + 150, y + 20 + k * 24, (x1 - x0 - 150) * (0.5 + rnd() * 0.5), 8); }
         y += 140; continue;
       }

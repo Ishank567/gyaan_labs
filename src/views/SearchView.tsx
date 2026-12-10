@@ -88,7 +88,7 @@ export function SearchView({ items }: { items: SearchItem[] }) {
               </>
             ) : (
               <>
-                <Link className="st-hit-title" href={item.href}><Marked text={item.title} q={dq} /></Link>
+                <Link className="st-hit-title" href={item.href}><span><Marked text={item.title} q={dq} /></span></Link>
                 {item.text && <p className="muted st-note"><Marked text={snippet(item.text, dq)} q={dq} /></p>}
               </>
             )}

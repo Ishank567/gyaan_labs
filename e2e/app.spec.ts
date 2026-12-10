@@ -2,7 +2,7 @@ import { expect, test } from "@playwright/test";
 import AxeBuilder from "@axe-core/playwright";
 import { openSection, prepare, settle } from "./helpers";
 
-const PAGES = ["/", "/syllabus", "/practice", "/mock", "/affairs", "/saved", "/about", "/login", "/privacy", "/notes", "/notes/gs", "/notes/gs/polity", "/notes/gs/geography", "/notes/epw", "/notes/science", "/daily", "/revise", "/analysis", "/search", "/search?q=rights"];
+const PAGES = ["/", "/syllabus", "/practice", "/mock", "/affairs", "/saved", "/about", "/login", "/privacy", "/notes", "/notes/gs", "/notes/gs/polity", "/notes/gs/geography", "/notes/epw", "/notes/science", "/daily", "/revise", "/analysis", "/search", "/search?q=rights", "/progress"];
 
 test.describe("every page", () => {
   for (const path of PAGES) {
